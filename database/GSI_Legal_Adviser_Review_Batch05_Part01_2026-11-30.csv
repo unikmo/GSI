@@ -1,0 +1,9 @@
+master_record_id,review_status,qualification
+"GSI-2020-AUG-002","NAMED_COUNSEL_FOUND","Transaction-specific source supports appointment; complete roster not certified"
+"GSI-2020-SEP-001","NAMED_COUNSEL_FOUND","Transaction-specific source supports appointment; complete roster not certified"
+"GSI-2020-SEP-002","NAMED_COUNSEL_FOUND","Transaction-specific source supports appointment; complete roster not certified"
+"GSI-2021-JAN-004","NAMED_COUNSEL_FOUND","Transaction-specific source supports appointment; complete roster not certified"
+"GSI21M05-003","NAMED_COUNSEL_FOUND","Transaction-specific source supports appointment; complete roster not certified"
+"GSI-2020-NOV-004","NAMED_COUNSEL_FOUND","Transaction-specific source supports appointment; complete roster not certified"
+"GSI-2020-NOV-006","NO_RECORDS_IN_INITIAL_SEARCH","Targeted search returned transaction announcement but no counsel"
+"GSI-2020-06-003","NO_RECORDS_IN_INITIAL_SEARCH","Revisited; results concerning other Jio investors not attributed to PIF"
