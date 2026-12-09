@@ -1,0 +1,36 @@
+name: GSI internal runtime QA
+on:
+  push:
+    branches:
+      - research/v9-8-historical-and-consortium-2026-11-15
+permissions:
+  contents: read
+jobs:
+  runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - name: Production internal route denial
+        run: |
+          npm run start -- --hostname 127.0.0.1 --port 3100 > /tmp/gsi-prod.log 2>&1 &
+          for i in $(seq 1 60); do curl -fsS http://127.0.0.1:3100/ >/dev/null && break; sleep 2; done
+          for p in internal internal/investments internal/people internal/client internal/relationships internal/intelligence; do
+            test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:3100/$p)" = 404
+          done
+      - name: Development route smoke
+        run: |
+          export GSI_INTERNAL_PREVIEW=1
+          export GSI_PREVIEW_TOKEN=$(openssl rand -hex 32)
+          npm run dev -- --hostname 127.0.0.1 --port 3101 > /tmp/gsi-dev.log 2>&1 &
+          for i in $(seq 1 60); do curl -fsS http://127.0.0.1:3101/ >/dev/null && break; sleep 2; done
+          for p in internal internal/investments internal/people internal/client internal/relationships internal/intelligence; do
+            test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:3101/$p)" = 404
+            curl -fsS -H "Authorization: Bearer $GSI_PREVIEW_TOKEN" http://127.0.0.1:3101/$p >/dev/null
+          done
+          curl -fsS -H "Authorization: Bearer $GSI_PREVIEW_TOKEN" 'http://127.0.0.1:3101/internal/client?run=1&sector=AI_DIGITAL&amount=50&currency=USD' | grep -q 'Historical leads'
