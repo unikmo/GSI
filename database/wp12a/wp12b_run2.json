@@ -1,0 +1,148 @@
+{
+  "status": "CLOSED_BOUNDED_REVIEW_WITH_EXCEPTIONS",
+  "rows": [
+    {
+      "id": "WP12B-2-001",
+      "parent": "QIA",
+      "actor": "Doha Investment",
+      "canonical_id": null,
+      "stage": "OPERATING_PLATFORM",
+      "claim": "Domestic national champion growth and private sector participation",
+      "source": "https://www.qia.qa/en/portfolio/Pages/default.aspx",
+      "statement_date": null,
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-002",
+      "parent": "QIA",
+      "actor": "New Kigali International Airport",
+      "canonical_id": null,
+      "stage": "CONSTRUCTION_PARTNERSHIP",
+      "claim": "QIA reports acquisition closing and partnership with ATL to complete airport construction",
+      "source": "https://www.qia.qa/en/Newsroom/pages/default.aspx",
+      "statement_date": "2026-06-01",
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-003",
+      "parent": "QIA",
+      "actor": "Brookfield",
+      "canonical_id": "SUB-0138",
+      "stage": "EXPLORATORY_MOU",
+      "claim": "Combined EUR 15bn investment aim in German critical industries; not committed capital",
+      "source": "https://qia.qa/en/Newsroom/Pages/QIA-and-Brookfield-Announce-Initiative-to-Invest-in-Germany%E2%80%99s-Critical-Industries.aspx",
+      "statement_date": "2026-11-20",
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-004",
+      "parent": "ADIA",
+      "actor": "Transgrid",
+      "canonical_id": null,
+      "stage": "OPERATING_ASSET",
+      "claim": "High voltage transmission network; potential grid technology relevance is hypothesis",
+      "source": "https://www.adia.ae/en/investments/infrastructure",
+      "statement_date": null,
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-005",
+      "parent": "ADIA",
+      "actor": "Sempra Infrastructure",
+      "canonical_id": null,
+      "stage": "OPERATING_ASSET",
+      "claim": "Energy infrastructure portfolio example; no procurement demand verified",
+      "source": "https://www.adia.ae/en/investments/infrastructure",
+      "statement_date": null,
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-006",
+      "parent": "OIA",
+      "actor": "OQ",
+      "canonical_id": "SUB-0033",
+      "stage": "SUPPLIER_CHANNEL",
+      "claim": "Capital project vendor prequalification and Tawreed e-tendering; some categories restricted to Omani companies",
+      "source": "https://oq.com/en/vendors",
+      "statement_date": null,
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-007",
+      "parent": "OIA",
+      "actor": "Asyad Drydock",
+      "canonical_id": null,
+      "stage": "OPERATING_CAPABILITY",
+      "claim": "Ship repair, conversion, engineering and steel fabrication; supplier service portal exists",
+      "source": "https://drydockservices.asyad.om/AboutDrydock.aspx",
+      "statement_date": null,
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-008",
+      "parent": "Mumtalakat",
+      "actor": "Aluminium Bahrain",
+      "canonical_id": null,
+      "stage": "SUPPLIER_CHANNEL",
+      "claim": "SAP Ariba vendor registration and qualification; public page shows no tender notices",
+      "source": "https://www.albasmelter.com/en/category/procurement",
+      "statement_date": null,
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-009",
+      "parent": "Mumtalakat",
+      "actor": "BENEFIT",
+      "canonical_id": null,
+      "stage": "EXPLORATORY_PARTNERSHIP",
+      "claim": "Digital payments and fintech cooperation exploration",
+      "source": "https://www.mumtalakat.bh/news-media/press-releases",
+      "statement_date": "2026-11-02",
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    },
+    {
+      "id": "WP12B-2-010",
+      "parent": "Mumtalakat",
+      "actor": "Brookfield",
+      "canonical_id": "SUB-0138",
+      "stage": "STRATEGIC_PARTNERSHIP",
+      "claim": "Technology investment partnership announced; specific purchasing requirements unknown",
+      "source": "https://www.mumtalakat.bh/news-media/press-releases",
+      "statement_date": "2026-11-02",
+      "review_date": "2026-12-09",
+      "open_tender": "NOT_VERIFIED",
+      "decision_grade": false
+    }
+  ],
+  "exceptions": [
+    {
+      "parent": "KIA",
+      "status": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "scope": "No additional operating development established in returned sources"
+    }
+  ],
+  "limitations": [
+    "Parent grouping is research context not newly verified ownership",
+    "No current tender or purchasing demand verified",
+    "No exhaustive company coverage",
+    "Run 1 retained unchanged"
+  ]
+}
