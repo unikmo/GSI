@@ -1,0 +1,44 @@
+{
+  "status": "DATA_INTEGRATION_TESTED_BUILD_PENDING",
+  "checks": {
+    "five": true,
+    "allMatch": true,
+    "allTransactionLinks": true,
+    "allRoleLinks": true,
+    "noDecisionGrade": true,
+    "allSource": true,
+    "renderShape": true,
+    "roleIntegrity": true
+  },
+  "scenarios": [
+    {
+      "name": "European AI infrastructure",
+      "matched": 14,
+      "shortlist": 10
+    },
+    {
+      "name": "Renewables",
+      "matched": 26,
+      "shortlist": 10
+    },
+    {
+      "name": "Healthcare growth",
+      "matched": 5,
+      "shortlist": 5
+    },
+    {
+      "name": "Logistics infrastructure",
+      "matched": 8,
+      "shortlist": 8
+    },
+    {
+      "name": "Private equity LP",
+      "matched": 6,
+      "shortlist": 6
+    }
+  ],
+  "limitations": [
+    "No Next.js build or HTTP/browser execution",
+    "No production authentication or live signal ingestion acceptance"
+  ]
+}
