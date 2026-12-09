@@ -34,3 +34,36 @@ jobs:
             curl -fsS -H "Authorization: Bearer $GSI_PREVIEW_TOKEN" http://127.0.0.1:3101/$p >/dev/null
           done
           curl -fsS -H "Authorization: Bearer $GSI_PREVIEW_TOKEN" 'http://127.0.0.1:3101/internal/client?run=1&sector=AI_DIGITAL&amount=50&currency=USD' | grep -q 'Historical leads'
+      - name: Browser navigation and monitoring fixture
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+          export GSI_INTERNAL_PREVIEW=1
+          export GSI_PREVIEW_TOKEN=$(openssl rand -hex 32)
+          mkdir -p database/wp09rc/signals
+          trap 'rm -f database/wp09rc/signals/ci-fixture.json' EXIT
+          node -e 'const s={kind:"transaction",entity_id:"CI_TEST",event_id:"CI_TEST",field:"status",status:"SIGNED",source_url:"https://example.com",publication_date:"2026-12-09",identity_status:"RESOLVED",material:true};require("fs").writeFileSync("database/wp09rc/signals/ci-fixture.json",JSON.stringify([s,s]))'
+          npm run dev -- --hostname 127.0.0.1 --port 3102 > /tmp/gsi-browser.log 2>&1 &
+          for i in $(seq 1 60); do curl -s http://127.0.0.1:3102/internal >/dev/null && break; sleep 2; done
+          node --input-type=module <<'JS'
+          import {chromium} from "playwright";
+          import assert from "node:assert/strict";
+          const browser=await chromium.launch({headless:true});
+          try {
+            const context=await browser.newContext({extraHTTPHeaders:{Authorization:"Bearer "+process.env.GSI_PREVIEW_TOKEN}});
+            const page=await context.newPage();
+            const base="http://127.0.0.1:3102";
+            assert.equal((await page.goto(base+"/internal")).status(),200);
+            for(const label of ["Investment explorer","Professional explorer","Adviser relationships","Client intelligence","Monitoring"]){
+              await page.goto(base+"/internal");
+              await page.getByRole("link",{name:label,exact:true}).click();
+              await page.waitForURL(/\/internal\/.+/);
+              assert.equal(await page.locator("h1").count(),1);
+            }
+            await page.goto(base+"/internal/intelligence");
+            assert.equal(await page.getByText("transaction — SIGNED",{exact:true}).count(),1);
+            assert.equal(await page.getByText("CI_TEST",{exact:false}).count()>0,true);
+            const anonymous=await browser.newPage();
+            assert.equal((await anonymous.goto(base+"/internal/people")).status(),404);
+          } finally {await browser.close()}
+          JS
