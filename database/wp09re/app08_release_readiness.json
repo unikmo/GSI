@@ -5,44 +5,44 @@
     "status": "PASSED"
   },
   "browser_fixture": {
-    "run": 48355714961,
-    "status": "IN_PROGRESS_AT_CHECK"
+    "run": 48362485124,
+    "status": "PASSED_SYNTHETIC_MONITORING_AND_BROWSER"
   },
   "gates": [
     {
       "id": "R01",
       "name": "Internal browser acceptance",
-      "status": "PENDING_CI"
+      "status": "PASSED"
     },
     {
       "id": "R02",
       "name": "Institutional identity and tenant persistence",
-      "status": "NOT_IMPLEMENTED"
+      "status": "SCHEMA_ADAPTER_PREPARED_IDP_PENDING"
     },
     {
       "id": "R03",
       "name": "Server enforced membership and revocation",
-      "status": "POLICY_ONLY"
+      "status": "SERVICE_TESTED_DATABASE_PENDING"
     },
     {
       "id": "R04",
       "name": "Confidential assessment POST and storage",
-      "status": "NOT_IMPLEMENTED"
+      "status": "SERVICE_TESTED_HTTP_AND_DATABASE_PENDING"
     },
     {
       "id": "R05",
       "name": "Persistent audit trail",
-      "status": "NOT_IMPLEMENTED"
+      "status": "SCHEMA_ADAPTER_PREPARED_DATABASE_PENDING"
     },
     {
       "id": "R06",
       "name": "Live monitoring ingestion and reconciliation",
-      "status": "NOT_ACCEPTED"
+      "status": "SYNTHETIC_PASSED_LIVE_NOT_ACCEPTED"
     },
     {
       "id": "R07",
       "name": "Approved client projection and production security",
-      "status": "NOT_ACCEPTED"
+      "status": "PROJECTION_UNIT_TESTED_PRODUCTION_PENDING"
     },
     {
       "id": "R08",
@@ -50,7 +50,7 @@
       "status": "NOT_GRANTED"
     }
   ],
-  "next": "Implement R02-R05 with founder-approved hosting and identity architecture; verify R01 and R06; no deployment or payment activation",
+  "next": "Select authorized PostgreSQL host and OIDC provider; apply schema with least privilege, integrate verified identity and HTTP endpoints, execute database and live monitoring acceptance.",
   "constraints": [
     "No new historical research",
     "No Supabase changes",
