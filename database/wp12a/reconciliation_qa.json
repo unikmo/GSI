@@ -1,0 +1,51 @@
+{
+  "status": "RECONCILED_EXISTING_REGISTER_SCOPE",
+  "qa": {
+    "canonical": 422,
+    "unique_ids": 422,
+    "categories": {
+      "CONTROLLED_ENTITY_RECORDED": 127,
+      "PORTFOLIO_HOLDING_RECORDED": 65,
+      "ADVISER_COUNTERPARTY": 49,
+      "UNRESOLVED": 46,
+      "OTHER_PARENT_COUNTERPARTY": 36,
+      "RELATIONSHIP_LEAD_ONLY": 33,
+      "STATE_OR_PUBLIC_ENTITY": 21,
+      "SOVEREIGN_ROOT": 10,
+      "HISTORICAL_RETAIN": 10,
+      "HISTORICAL_RELATIONSHIP_ONLY": 10,
+      "TRANSACTION_PENDING_OR_UNCONFIRMED": 7,
+      "IDENTITY_SPLIT_REQUIRED": 4,
+      "JOINT_VENTURE": 2,
+      "PORTFOLIO_HOLDING": 1,
+      "HISTORICAL_INSTITUTION": 1
+    },
+    "chains": {
+      "NOT_CONTROL_CHAIN": 270,
+      "SOVEREIGN_CHAIN_RECORDED": 73,
+      "UPSTREAM_CONTROL_NOT_ESTABLISHED": 53,
+      "STATE_GROUP_CHAIN_RECORDED": 18,
+      "RELATIONSHIP_RECORDED": 8
+    },
+    "edge_types": {
+      "RECORDED_CONTROL": 123,
+      "RELATIONSHIP_ONLY": 105,
+      "RECORDED_INVESTMENT": 65
+    },
+    "edge_child_missing": 0,
+    "edge_parent_missing": 0,
+    "edge_parent_blank": 199,
+    "portfolio_scope": {
+      "PORTFOLIO_RELATIONSHIP_CONFIRMED_EVENT_UNVERIFIED": 136,
+      "EXISTING_MASTER_RELATIONSHIP": 38,
+      "DIRECTORY_LEAD_NOT_TRANSACTION_VERIFIED": 24,
+      "ROLE_NOT_VERIFIED": 9,
+      "PUBLIC_IDENTITY_NOT_VERIFIABLE": 1,
+      "VENTURE_STUDIO_RELATIONSHIP_ONLY": 1,
+      "ADVISORY_ONLY": 1
+    }
+  },
+  "source_snapshot": "database/wp12a/ecosystem_source_snapshots.json",
+  "operating_needs": "NOT_ESTABLISHED_BY_OWNERSHIP_REGISTER",
+  "next": "WP-12B targeted operating ecosystem enrichment; preserve canonical IDs; no blanket ownership research"
+}
