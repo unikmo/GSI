@@ -1,0 +1,25 @@
+{
+  "status": "PROTOTYPE_COMPONENT_TESTED_NOT_END_TO_END",
+  "inputs": [
+    "wp10a/wp10b_run1.json",
+    "wp10a/wp10b_run2.json",
+    "wp12a/wp12b_run1.json",
+    "wp12a/wp12b_run2.json",
+    "wp13a/opportunities_run1.json",
+    "wp13a/opportunities_run2.json"
+  ],
+  "checks": {
+    "dedup": true,
+    "expired": true,
+    "no_active": true,
+    "unknown_appetite": true,
+    "no_blank_access": true,
+    "unrelated": true
+  },
+  "limitations": [
+    "Capital matcher stubbed in component tests",
+    "No live app integration",
+    "WP10A historical evidence and full canonical people adapter not yet wired",
+    "No geography eligibility enforcement"
+  ]
+}
