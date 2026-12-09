@@ -28,6 +28,8 @@ jobs:
         run: |
           export GSI_INTERNAL_PREVIEW=1
           export GSI_PREVIEW_TOKEN=$(openssl rand -hex 32)
+          umask 077
+          printf '%s' "$GSI_PREVIEW_TOKEN" > /tmp/gsi-preview-token
           npm run dev -- --hostname 127.0.0.1 --port 3101 > /tmp/gsi-dev.log 2>&1 &
           for i in $(seq 1 60); do curl -fsS http://127.0.0.1:3101/ >/dev/null && break; sleep 2; done
           for p in internal internal/investments internal/people internal/client internal/relationships internal/intelligence; do
@@ -37,28 +39,24 @@ jobs:
           curl -fsS -H "Authorization: Bearer $GSI_PREVIEW_TOKEN" 'http://127.0.0.1:3101/internal/client?run=1&sector=AI_DIGITAL&amount=50&currency=USD' | grep -q 'Historical leads'
       - name: Browser navigation and monitoring fixture
         run: |
-          npm install --no-save --package-lock=false playwright
-          npx playwright install --with-deps chromium
+          npm install --prefix /tmp/gsi-browser-tools --no-save playwright
+          /tmp/gsi-browser-tools/node_modules/.bin/playwright install --with-deps chromium
           export GSI_INTERNAL_PREVIEW=1
           export GSI_PREVIEW_TOKEN=$(openssl rand -hex 32)
           mkdir -p database/wp09rc/signals
-          trap 'rm -f database/wp09rc/signals/ci-fixture.json' EXIT
+          trap 'rm -f database/wp09rc/signals/ci-fixture.json /tmp/gsi-preview-token' EXIT
           node -e 'const s={kind:"transaction",entity_id:"CI_TEST",event_id:"CI_TEST",field:"status",status:"SIGNED",source_url:"https://example.com",publication_date:"2026-12-09",identity_status:"RESOLVED",material:true};require("fs").writeFileSync("database/wp09rc/signals/ci-fixture.json",JSON.stringify([s,s]))'
-          mkdir -p /tmp/gsi-browser-app
-          git archive HEAD | tar -x -C /tmp/gsi-browser-app
-          cp database/wp09rc/signals/ci-fixture.json /tmp/gsi-browser-app/database/wp09rc/signals/ci-fixture.json 2>/dev/null || { mkdir -p /tmp/gsi-browser-app/database/wp09rc/signals; cp database/wp09rc/signals/ci-fixture.json /tmp/gsi-browser-app/database/wp09rc/signals/; }
-          ln -s "$PWD/node_modules" /tmp/gsi-browser-app/node_modules
-          (cd /tmp/gsi-browser-app && npm run dev -- --hostname 127.0.0.1 --port 3102) > /tmp/gsi-browser.log 2>&1 &
-          for i in $(seq 1 60); do curl -s http://127.0.0.1:3102/internal >/dev/null && break; sleep 2; done
-          curl -s -o /dev/null http://127.0.0.1:3102/internal || { cat /tmp/gsi-browser.log; exit 1; }
+          # Reuse the already validated development server and its token.
+          export GSI_PREVIEW_TOKEN=$(cat /tmp/gsi-preview-token)
+          curl -fsS -H "Authorization: Bearer $GSI_PREVIEW_TOKEN" http://127.0.0.1:3101/internal >/dev/null || { cat /tmp/gsi-dev.log; exit 1; }
           node --input-type=module <<'JS'
-          import {chromium} from "playwright";
+          import {chromium} from "/tmp/gsi-browser-tools/node_modules/playwright/index.mjs";
           import assert from "node:assert/strict";
           const browser=await chromium.launch({headless:true});
           try {
             const context=await browser.newContext({extraHTTPHeaders:{Authorization:"Bearer "+process.env.GSI_PREVIEW_TOKEN}});
             const page=await context.newPage();
-            const base="http://127.0.0.1:3102";
+            const base="http://127.0.0.1:3101";
             assert.equal((await page.goto(base+"/internal")).status(),200);
             for(const label of ["Investment explorer","Professional explorer","Adviser relationships","Client intelligence","Monitoring"]){
               await page.goto(base+"/internal");
