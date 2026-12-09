@@ -1,0 +1,60 @@
+{
+  "status": "COMMERCIAL_RELEASE_BLOCKED",
+  "internal_runtime": {
+    "run": 48355503499,
+    "status": "PASSED"
+  },
+  "browser_fixture": {
+    "run": 48355714961,
+    "status": "IN_PROGRESS_AT_CHECK"
+  },
+  "gates": [
+    {
+      "id": "R01",
+      "name": "Internal browser acceptance",
+      "status": "PENDING_CI"
+    },
+    {
+      "id": "R02",
+      "name": "Institutional identity and tenant persistence",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R03",
+      "name": "Server enforced membership and revocation",
+      "status": "POLICY_ONLY"
+    },
+    {
+      "id": "R04",
+      "name": "Confidential assessment POST and storage",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R05",
+      "name": "Persistent audit trail",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "R06",
+      "name": "Live monitoring ingestion and reconciliation",
+      "status": "NOT_ACCEPTED"
+    },
+    {
+      "id": "R07",
+      "name": "Approved client projection and production security",
+      "status": "NOT_ACCEPTED"
+    },
+    {
+      "id": "R08",
+      "name": "Founder publication approval",
+      "status": "NOT_GRANTED"
+    }
+  ],
+  "next": "Implement R02-R05 with founder-approved hosting and identity architecture; verify R01 and R06; no deployment or payment activation",
+  "constraints": [
+    "No new historical research",
+    "No Supabase changes",
+    "No main merge",
+    "No payment activation"
+  ]
+}
