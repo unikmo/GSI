@@ -1,0 +1,47 @@
+{
+  "status": "CLOSED_INTERNAL_PROTOTYPE_WITH_EXCEPTIONS",
+  "baseline": 651,
+  "scenarios": 5,
+  "briefs": [
+    {
+      "path": "database/wp09re/briefs/scenario_1.md",
+      "commit": "83234fc1949e9139d8697c5e5ea639a115440a19",
+      "exact": true
+    },
+    {
+      "path": "database/wp09re/briefs/scenario_2.md",
+      "commit": "34a26dbda91522d1495b59c638ff1b66c45206a4",
+      "exact": true
+    },
+    {
+      "path": "database/wp09re/briefs/scenario_3.md",
+      "commit": "f685579a66d4a1a1acc2e67687350b7a922fe80b",
+      "exact": true
+    },
+    {
+      "path": "database/wp09re/briefs/scenario_4.md",
+      "commit": "364cfeac458ef9ba689173d7053f78fb44cb571e",
+      "exact": true
+    },
+    {
+      "path": "database/wp09re/briefs/scenario_5.md",
+      "commit": "cc2c824f6d3492dd92034eb2dd31029a38724683",
+      "exact": true
+    }
+  ],
+  "capital": {
+    "unique_records": 44,
+    "ledger_linked": 18,
+    "recorded_amounts": 5,
+    "certified_ticket_comparisons": 0
+  },
+  "limitations": [
+    "Dossier-level reconciliation not executed",
+    "No verified current mandates or appetite",
+    "Exact role linkage limited",
+    "No independent commercial validation",
+    "Live monitoring acceptance outstanding"
+  ],
+  "release": "NOT_APPROVED",
+  "next": "Integrated application and internal pilot; no broad historical research"
+}
