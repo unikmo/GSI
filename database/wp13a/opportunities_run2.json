@@ -1,0 +1,149 @@
+{
+  "status": "CLOSED_BOUNDED_REVIEW_WITH_EXCEPTIONS",
+  "run1": "database/wp13a/opportunities_run1.json",
+  "rows": [
+    {
+      "id": "WP13B-001",
+      "actor": "OQ",
+      "country": "Oman",
+      "type": "SUPPLIER_CHANNEL",
+      "source": "https://assets.oq.com/en/vendors",
+      "claim": "Capital-project approved vendor list; Tawreed; quality and HSE requirements",
+      "canonical_id": "SUB-0033",
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-002",
+      "actor": "OQ",
+      "country": "Oman",
+      "type": "EXPIRED_TENDER_SAMPLE",
+      "source": "https://tawreed.oq.com/esop/oma-host/public/oq/rfpList.jsp?deType=1&rfpType=InFlight",
+      "claim": "September 2026 deadlines elapsed; maintenance, software, spares, warehouse services; not active",
+      "canonical_id": "SUB-0033",
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-003",
+      "actor": "Asyad",
+      "country": "Oman",
+      "type": "SUPPLIER_CHANNEL",
+      "source": "https://www.asyad.com/WorkWithUs",
+      "claim": "Vendor registration; free-zone business pathways; specific eligibility not verified",
+      "canonical_id": null,
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-004",
+      "actor": "Aluminium Bahrain",
+      "country": "Bahrain",
+      "type": "SUPPLIER_CHANNEL",
+      "source": "https://www.albasmelter.com/en/category/procurement",
+      "claim": "Ariba registration; public page states no tender notices",
+      "canonical_id": null,
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-005",
+      "actor": "ADNOC",
+      "country": "UAE",
+      "type": "SUPPLIER_CHANNEL",
+      "source": "https://supplierhub.adnoc.ae/services/registration",
+      "claim": "Central registration and product prequalification; integrity due diligence",
+      "canonical_id": "SUB-0188",
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-006",
+      "actor": "ADNOC",
+      "country": "UAE",
+      "type": "ELIGIBILITY_RULE",
+      "source": "https://supplierhub.adnoc.ae/faqs",
+      "claim": "Overseas manufacturers require Abu Dhabi agent and attested agreement",
+      "canonical_id": "SUB-0188",
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-007",
+      "actor": "ADNOC",
+      "country": "UAE",
+      "type": "ELIGIBILITY_RULE",
+      "source": "https://supplierhub.adnoc.ae/services/prequalification",
+      "claim": "Minimum three completed projects in past five years; quality and applicable HSE documentation",
+      "canonical_id": "SUB-0188",
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-008",
+      "actor": "ADNOC",
+      "country": "UAE",
+      "type": "LOCALISATION_RULE",
+      "source": "https://supplierhub.adnoc.ae/services/tendering",
+      "claim": "ICV score competitive advantage; certificate not required to participate",
+      "canonical_id": "SUB-0188",
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-009",
+      "actor": "QatarEnergy",
+      "country": "Qatar",
+      "type": "SUPPLIER_CHANNEL",
+      "source": "https://www.qatarenergy.qa/en/SupplyManagement/Pages/Vendorregistration.aspx",
+      "claim": "Mushtaryat registration and SAP vendor code required for RFQ/ITT issuance; registration not qualification",
+      "canonical_id": "SUB-0141",
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13B-010",
+      "actor": "QatarEnergy",
+      "country": "Qatar",
+      "type": "LOCALISATION_RULE",
+      "source": "https://icv.qa/en-US/supplier-registration/",
+      "claim": "ICV scorecard and plan certification portal; tender-specific requirements unverified",
+      "canonical_id": "SUB-0141",
+      "review_date": "2026-12-09",
+      "ownership": "NOT_INFERRED",
+      "active_tender": false,
+      "decision_grade": false
+    }
+  ],
+  "qa": {
+    "run1_records": 10,
+    "run2_records": 10,
+    "run2_linked": 8,
+    "active_tenders_verified": 0
+  },
+  "limitations": [
+    "No current tender verified; expired sample retained only as historical demand evidence",
+    "No JV terms verified",
+    "ADNOC and QatarEnergy included as state-sector commercial routes, not inferred sovereign fund subsidiaries",
+    "No exhaustive catalogue ingestion",
+    "Matching integration pending WP17"
+  ]
+}
