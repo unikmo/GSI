@@ -1,0 +1,14 @@
+{
+  "status": "POLICY_PROTOTYPE_NOT_ACCOUNT_SYSTEM",
+  "roles": [
+    "ADMIN",
+    "ANALYST",
+    "CLIENT"
+  ],
+  "production": "DISABLED",
+  "preview": "Development only; explicit flag and bearer token minimum 32 characters",
+  "membership": "Policy only; no identity provider, persistence, billing or client routes",
+  "audit": "Metadata event shape only; no persistent sink",
+  "assessment": "Confidential submission not enabled",
+  "release": "NOT_APPROVED"
+}
