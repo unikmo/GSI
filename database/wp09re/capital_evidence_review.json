@@ -1,0 +1,471 @@
+{
+  "status": "SOURCE_FIELDS_RECONCILED_NOT_AMOUNT_CERTIFIED",
+  "evidence": [
+    {
+      "id": "GSI24A08-003",
+      "master_amount": null,
+      "master_scope": "MUBADALA_AMOUNT_UNDISCLOSED",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI25M08-002",
+      "master_amount": "35",
+      "master_scope": "Mubadala amount in a USD 55m Series C; 12.8% stake per UK notice as reported",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI25M08-002",
+          "amount": "35",
+          "scope": "Mubadala amount in a USD 55m Series C; 12.8% stake per UK notice as reported",
+          "currency": "USD",
+          "source": "UK government notice cited by press (not read directly)"
+        }
+      ]
+    },
+    {
+      "id": "GSI23M08-001",
+      "master_amount": null,
+      "master_scope": "MUBADALA_MINORITY_STAKE_AMOUNT_AND_PERCENT_UNDISCLOSED",
+      "currency": "USD",
+      "ledger": []
+    },
+    {
+      "id": "GSI26B04-002",
+      "master_amount": "100",
+      "master_scope": "INVESTOR_REPORTED_PARTICIPATION_NOT_SETTLEMENT",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI26M07-001",
+          "amount": "100",
+          "scope": "Mubadala USD 100m per its own release as reported; round USD 800m",
+          "currency": "USD",
+          "source": "Mubadala release (listed in search; not opened)"
+        }
+      ]
+    },
+    {
+      "id": "GSI25M09-004",
+      "master_amount": null,
+      "master_scope": "USD 1.6bn is the combined GIC and ADIA investment. ADIA share not stated",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI25M09-004",
+          "amount": "",
+          "scope": "USD 1.6bn is the combined GIC and ADIA investment. ADIA share not stated",
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250910577256/en (listed in search; not opened)"
+        }
+      ]
+    },
+    {
+      "id": "GSI25M10-001",
+      "master_amount": null,
+      "master_scope": "Not computed. USD 40bn is enterprise value for the whole consortium; MGX share not stated",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI25M10-001",
+          "amount": "",
+          "scope": "Not computed. USD 40bn is enterprise value for the whole consortium; MGX share not stated",
+          "currency": "USD",
+          "source": "Not read (WAM closing release listed in search)"
+        }
+      ]
+    },
+    {
+      "id": "GSI09M09-099",
+      "master_amount": "1800",
+      "master_scope": "Approx USD 1.8bn total equity purchase consideration based on SGD 2.5bn issuer/SEC scheme announcement; total enterprise value approx USD 3.9bn including liabilities is NOT additional capital. ATIC was sole buyer, amount is deal equity value, not a precise cash disbursement.",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI09M09-099",
+          "amount": "1800",
+          "scope": "Approx USD 1.8bn total equity purchase consideration based on SGD 2.5bn issuer/SEC scheme announcement; total enterprise value approx USD 3.9bn including liabilities is NOT additional capital. ATIC was sole buyer, amount is deal equity value, not a precise cash disbursement.",
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1095270/000095012309041446/u00364exv99w1.htm"
+        }
+      ]
+    },
+    {
+      "id": "GSI23M11-099",
+      "master_amount": null,
+      "master_scope": "Stake and incremental share amount confirmed; no investor-specific cash price published",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI23M11-099",
+          "amount": "",
+          "scope": "Investor-specific transaction consideration not disclosed",
+          "currency": "USD",
+          "source": "https://www.digitalbridge.com/news/2024-04-02-adia-completes-acquisition-of-40-stake-in-landmark-dividend-alongside-digitalbridge"
+        }
+      ]
+    },
+    {
+      "id": "GSI24S09-001",
+      "master_amount": null,
+      "master_scope": "USD30BN_INITIAL_EQUITY_FUNDRAISING_TARGET_USD100BN_LEVERAGED_POTENTIAL_NOT_MGX_SPECIFIC",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI25A04-001",
+      "master_amount": null,
+      "master_scope": "IFS_ENTERPRISE_VALUATION_OVER_EUR15000M_NOT_ADIA_INVESTMENT",
+      "currency": "EUR",
+      "ledger": []
+    },
+    {
+      "id": "GSI25M05-002",
+      "master_amount": null,
+      "master_scope": "NO_REPORTED_PAID_IN_CAPITAL_OR_CASH",
+      "currency": null,
+      "ledger": [
+        {
+          "id": "GSI25M05-002",
+          "amount": "",
+          "scope": "NO_REPORTED_PAID_IN_CAPITAL_OR_CASH",
+          "currency": "",
+          "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2025/hrh-crown-prince-launches-humain-as-global-ai-powerhouse/"
+        },
+        {
+          "id": "GSI25M05-006",
+          "amount": "",
+          "scope": "UP_TO_USD10000M_COMBINED_OVER_FIVE_YEARS_NOT_PIF_CHEQUE",
+          "currency": "USD",
+          "source": "https://ir.amd.com/news-events/press-releases/detail/1250/amd-and-humain-form-strategic-10b-collaboration-to-advance-global-ai"
+        },
+        {
+          "id": "GSI25M05-007",
+          "amount": "",
+          "scope": "500MW_PROJECTED_CAPACITY_NO_MAY_CASH_PROOF",
+          "currency": "",
+          "source": "https://investor.nvidia.com/news/press-release-details/2025/HUMAIN-and-NVIDIA-Announce-Strategic-Partnership-to-Build-AI-Factories-of-the-Future-in-Saudi-Arabia/default.aspx"
+        }
+      ]
+    },
+    {
+      "id": "GSI25M06-001",
+      "master_amount": null,
+      "master_scope": "KIA contribution not disclosed. Partnership headline of USD 30bn equity / USD 100bn with debt is NOT KIA's amount",
+      "currency": null,
+      "ledger": [
+        {
+          "id": "GSI25M06-001",
+          "amount": "",
+          "scope": "KIA contribution not disclosed. Partnership headline of USD 30bn equity / USD 100bn with debt is NOT KIA's amount",
+          "currency": "",
+          "source": "https://www.businesswire.com/news/home/20250602921713/en/"
+        }
+      ]
+    },
+    {
+      "id": "GSI25M11-002",
+      "master_amount": null,
+      "master_scope": "HUMAIN amount undisclosed. USD 900m is the round headline",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI25M11-002",
+          "amount": "",
+          "scope": "HUMAIN amount undisclosed. USD 900m is the round headline",
+          "currency": "USD",
+          "source": "None found"
+        }
+      ]
+    },
+    {
+      "id": "GSI-2020-DEC-004",
+      "master_amount": null,
+      "master_scope": "TAQA + Masdar collectively 60%; individual equity allocations and cash amount unverified",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI-2020-SEP-005",
+      "master_amount": null,
+      "master_scope": "CLOSED_ACQUISITION_AMOUNT_UNDISCLOSED",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI-2021-APR-004",
+      "master_amount": null,
+      "master_scope": "Project investment value SAR 3.4bn, not PIF investor-specific cash",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI-2021-FEB-001",
+      "master_amount": null,
+      "master_scope": "50% stake portfolio agreement announced in 2020; February first close only, not a separate new equity deal. Cash price undisclosed.",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI26M06-004",
+      "master_amount": null,
+      "master_scope": "EUR 849m is the portfolio valuation as reported; Masdar share not stated; USD conversions differ (925m to 985m)",
+      "currency": "EUR",
+      "ledger": [
+        {
+          "id": "GSI26M06-004",
+          "amount": "",
+          "scope": "EUR 849m is the portfolio valuation as reported; Masdar share not stated; USD conversions differ (925m to 985m)",
+          "currency": "EUR",
+          "source": "https://www.repsol.com/en/press-room/press-releases/2026/repsol-masdar-partner-849-million-renewables-portfolio-spain/index.cshtml (listed; not opened)"
+        }
+      ]
+    },
+    {
+      "id": "GSI-2020-OCT-005",
+      "master_amount": null,
+      "master_scope": "UNDISCLOSED_EQUITY",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI-2021-JAN-002",
+      "master_amount": null,
+      "master_scope": "800MW is project capacity, not investment amount",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI12M08-001",
+      "master_amount": null,
+      "master_scope": "Fund-level: INR 720m (about USD 13m). SGRF is half of the fund, so its own share is about half; not confirmed, so the investor amount is left blank. Fund exited the whole 4.28% in 2015 for a little over INR 2.4bn",
+      "currency": "INR",
+      "ledger": [
+        {
+          "id": "GSI12M08-001",
+          "amount": "",
+          "scope": "Fund-level: INR 720m (about USD 13m). SGRF is half of the fund, so its own share is about half; not confirmed, so the investor amount is left blank. Fund exited the whole 4.28% in 2015 for a little over INR 2.4bn",
+          "currency": "INR",
+          "source": "Not found"
+        }
+      ]
+    },
+    {
+      "id": "GSI21M05-002",
+      "master_amount": null,
+      "master_scope": "Project capacity 65MW; no verified Masdar cash ticket",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI22A04-006",
+      "master_amount": null,
+      "master_scope": "USD525M_CONSORTIUM_TOTAL_NOT_MUBADALA_TICKET",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI-RESEARCH-030",
+          "amount": "",
+          "scope": "Research figure: 525000000 USD; Joint BlackRock–Mubadala amount, NOT Mubadala alone",
+          "currency": "USD",
+          "source": "https://www.mubadala.com/en/news/tata-power-create-indias-most-comprehensive-renewable-energy-platform"
+        }
+      ]
+    },
+    {
+      "id": "GSI22D12-002",
+      "master_amount": null,
+      "master_scope": "PIF_STAKE_UP_TO_9_5_PERCENT_INVESTOR_AMOUNT_UNDISCLOSED",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI22O10-003",
+      "master_amount": null,
+      "master_scope": "100_PERCENT_SKYBORN_ACQUIRED_BY_CONSORTIUM_NOT_MUBADALA_OWNERSHIP",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI-2021-JAN-005",
+      "master_amount": null,
+      "master_scope": "Six pre-existing assets; no new sovereign capital inferred",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI23M04-004",
+      "master_amount": null,
+      "master_scope": "NO_MUBADALA_CASH_CONTRIBUTION_DISCLOSED",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI24N11-008",
+      "master_amount": null,
+      "master_scope": "INDIVIDUAL_MUBADALA_INVESTMENT_NOT_DISCLOSED",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI23M06-002",
+      "master_amount": null,
+      "master_scope": "NO_DISCLOSED_INITIAL_PAID_IN_CAPITAL",
+      "currency": "SAR",
+      "ledger": []
+    },
+    {
+      "id": "GSI25M07-003",
+      "master_amount": "200",
+      "master_scope": "ADIA headline states ADIA to invest USD 200m; stake, instrument and tranche not read",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI25M07-003",
+          "amount": "200",
+          "scope": "ADIA headline states ADIA to invest USD 200m; stake, instrument and tranche not read",
+          "currency": "USD",
+          "source": "https://www.adia.ae/en/publications/news/adia-to-invest-usd-200-million-in-meril"
+        }
+      ]
+    },
+    {
+      "id": "GSI23M10-004",
+      "master_amount": null,
+      "master_scope": "EUR_81M_ENTERPRISE_VALUE_SUBSIDIARY_TRANSACTION_NOT_ADQ_CHEQUE",
+      "currency": "EUR",
+      "ledger": []
+    },
+    {
+      "id": "GSI24S09-002",
+      "master_amount": null,
+      "master_scope": "AED30BN_PLUS_COMBINED_GROSS_ASSET_VALUE_NOT_NEW_MUBADALA_CASH",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI26B04-001",
+      "master_amount": null,
+      "master_scope": "NOT_DISCLOSED",
+      "currency": null,
+      "ledger": [
+        {
+          "id": "GSI26M08-006",
+          "amount": "",
+          "scope": "Terms not disclosed",
+          "currency": "USD",
+          "source": "Not opened"
+        }
+      ]
+    },
+    {
+      "id": "V1.6_CANDIDATES-016",
+      "master_amount": null,
+      "master_scope": "EUR 70m enterprise value; NOT equity cheque / paid capital",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI10M11-001",
+      "master_amount": null,
+      "master_scope": "AUD 2.1bn is the headline for the port deal; ADIA own amount not stated, so left blank",
+      "currency": "AUD",
+      "ledger": [
+        {
+          "id": "GSI10M11-001",
+          "amount": "",
+          "scope": "AUD 2.1bn is the headline for the port deal; ADIA own amount not stated, so left blank",
+          "currency": "AUD",
+          "source": "Not found"
+        }
+      ]
+    },
+    {
+      "id": "GSI13M02-002",
+      "master_amount": null,
+      "master_scope": "USD 955m is the reported combined price for 65% with Trafigura; Mubadala own share not stated, so blank. One deal summary dates a completion to 14 Oct 2013",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI13M02-002",
+          "amount": "",
+          "scope": "USD 955m is the reported combined price for 65% with Trafigura; Mubadala own share not stated, so blank. One deal summary dates a completion to 14 Oct 2013",
+          "currency": "USD",
+          "source": "Not found"
+        }
+      ]
+    },
+    {
+      "id": "GSI15M07-099",
+      "master_amount": null,
+      "master_scope": "No directly verified purchase consideration in ABP issuer accounts. A later investor interview estimates USD 650m; not admitted as verified investor capital. 2021 issuer financials show KIA 10% in 2020 and 2021 transfer to Wren House, not a new transaction.",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI15M07-099",
+          "amount": "",
+          "scope": "No directly verified purchase consideration in ABP issuer accounts. A later investor interview estimates USD 650m; not admitted as verified investor capital. 2021 issuer financials show KIA 10% in 2020 and 2021 transfer to Wren House, not a new transaction.",
+          "currency": "USD",
+          "source": "https://www.abports.co.uk/media/z2upvgza/abpa-holdings-limited-group-financial-statements-2021.pdf"
+        }
+      ]
+    },
+    {
+      "id": "GSI23M06-007",
+      "master_amount": null,
+      "master_scope": "EUR541M_PURCHASE_CONSIDERATION_PER_ADQ_REPORT_VS_EUR660M_ENTERPRISE_VALUE_NOT_ADQ_DIRECT_CHEQUE",
+      "currency": "EUR",
+      "ledger": []
+    },
+    {
+      "id": "GSI-2020-NOV-007",
+      "master_amount": null,
+      "master_scope": "COMMITMENT_UNDISCLOSED",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI25F02-005",
+      "master_amount": null,
+      "master_scope": "USD100M_WHOLE_GGV_MENA_FUND_TARGET_NOT_OIA_ALLOCATION",
+      "currency": null,
+      "ledger": []
+    },
+    {
+      "id": "GSI25M11-001",
+      "master_amount": "1000",
+      "master_scope": "QIA commitment (40% of about USD 2.5bn) per QIA release headline; capital committed to a fund, not deployed into a target",
+      "currency": "USD",
+      "ledger": [
+        {
+          "id": "GSI25M11-001",
+          "amount": "1000",
+          "scope": "QIA commitment (40% of about USD 2.5bn) per QIA release headline; capital committed to a fund, not deployed into a target",
+          "currency": "USD",
+          "source": "https://www.qia.qa/en/Newsroom/Pages/QIA-Commits-USD-1-billion-to-Japanese-Private-Equity-Platform-with-ORIX.aspx (listed in search; not opened)"
+        }
+      ]
+    },
+    {
+      "id": "GSI24O10-006",
+      "master_amount": null,
+      "master_scope": "USD3_1BN_TOTAL_FUND_LP_COMMITMENTS_NOT_MUBADALA_OWN_CAPITAL",
+      "currency": "USD",
+      "ledger": []
+    },
+    {
+      "id": "GSI24O10-005",
+      "master_amount": null,
+      "master_scope": "USD2BN_TOTAL_FUND_TARGET_NOT_PIF_COMMITMENT",
+      "currency": "USD",
+      "ledger": []
+    },
+    {
+      "id": "GSI23F02-007",
+      "master_amount": null,
+      "master_scope": "USD1450M_FUND_FIRST_CLOSE_TOTAL;QIA_100_TO_200M_GENERIC_INVESTOR_RANGE",
+      "currency": null,
+      "ledger": []
+    }
+  ]
+}

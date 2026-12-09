@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "signals": [],
+  "status": "EMPTY_INCREMENTAL_HISTORY_INITIALIZED",
+  "baseline": {
+    "people": 2136,
+    "links": 2407,
+    "master": 651
+  },
+  "replay": {
+    "method": "Historical linkage rows projected into synthetic replay signals; not new role changes or verified source dates."
+  },
+  "rules": [
+    "Append evidence-backed signals only; never store synthetic replay records as intelligence.",
+    "Read history and staged files before each run.",
+    "Do not overwrite concurrent signal files."
+  ]
+}

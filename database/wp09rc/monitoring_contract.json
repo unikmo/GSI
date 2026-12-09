@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "status": "CONTRACT_READY_AUTOMATION_BINDING_UNVERIFIED",
+  "baseline": {
+    "branch": "research/v9-8-historical-and-consortium-2026-11-15",
+    "master": "database/GSI_Global_Research_Master_v9.8_WORKING.csv",
+    "ledger": "database/GSI_Research_Ledger_v9.8_WORKING.csv",
+    "people": "database/wp09rc/people_master.csv",
+    "roles": "database/wp09rc/people_role_evidence.csv",
+    "institutions": "database/wp09rc/canonical_label_crosswalk.json",
+    "transactions": "database/wp09rc/transaction_adviser_crosswalk.json",
+    "exceptions": "database/wp09rc/ops01c_acceptance.json"
+  },
+  "tasks": {
+    "sovereign": {
+      "id": "6af8d1f5fb388191ad05db66b47e86e9",
+      "scope": "New material transaction or institutional events only"
+    },
+    "people": {
+      "id": "6b12a93abe9c8191bf44e33fc73d6eef",
+      "scope": "New documented professional role changes only"
+    },
+    "consolidation": {
+      "id": "6af662cd10488191bd77ab645f70693b",
+      "scope": "Reconcile staged signals only; no external research"
+    }
+  },
+  "rules": [
+    "Read current branch baseline and prior signal records before each run; fail closed if unavailable.",
+    "Preserve existing IDs; stage ambiguous matches rather than inventing identity.",
+    "Capture source URL, publication date, observed date, prior and new state, evidence grade and materiality.",
+    "Distinguish announced, signed, completed and funded; never attribute total deal size to a single investor without evidence.",
+    "No notification for unchanged or immaterial findings.",
+    "No direct main writes, Supabase writes, external publication or outreach.",
+    "No automatic decision-grade promotion.",
+    "Use non-overwriting staged signal files; consolidation alone reconciles master changes after QA."
+  ],
+  "blocker": "Automation get endpoint returned 404; saved prompts and live binding not verified."
+}

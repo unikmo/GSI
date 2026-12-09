@@ -1,0 +1,753 @@
+{
+  "baseline": 651,
+  "results": [
+    {
+      "scenario": {
+        "name": "European AI infrastructure",
+        "sectors": [
+          "AI_DIGITAL"
+        ],
+        "terms": [
+          "data center",
+          "data centre",
+          "artificial intelligence"
+        ],
+        "countries": [
+          "Germany",
+          "France",
+          "United Kingdom",
+          "Netherlands"
+        ],
+        "amount_millions": 50,
+        "currency": "USD",
+        "limit": 10
+      },
+      "matched": 14,
+      "shortlist": [
+        {
+          "investor": "Mubadala Investment Company",
+          "records": [
+            {
+              "id": "GSI24A08-003",
+              "target": "Yondr Group hyperscale data centre growth investment alongside Apollo",
+              "source": "https://www.mubadala.com/en/news/mubadala-invests-in-leading-global-hyperscale-data-center-developer-yondr-group",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            },
+            {
+              "id": "GSI23M08-001",
+              "target": "Aligned Data Centers",
+              "source": "https://www.mubadala.com/en/news/mubadala-invests-in-aligned-data-centers-a-pan-american-data-center-company",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            },
+            {
+              "id": "GSI25M08-002",
+              "target": "Paragraf Series C, UK graphene semiconductor maker",
+              "source": "UK government notice cited by press (not read directly)",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            },
+            {
+              "id": "GSI26B04-002",
+              "target": "Together AI — Series C investment",
+              "source": "https://www.mubadala.com/en/news/mubadala-and-together-ai-partner-to-explore-ai-infrastructure-opportunities-in-the-uae",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 1,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Wholly owned ADIA subsidiary (with GIC affiliate)",
+          "records": [
+            {
+              "id": "GSI25M09-004",
+              "target": "Vantage Data Centers Asia-Pacific platform, USD 1.6bn equity (Johor acquisition from Yondr)",
+              "source": "https://www.businesswire.com/news/home/20250910577256/en (listed in search; not opened)",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "MGX, with AI Infrastructure Partnership (BlackRock, GIP, MGX, Microsoft, NVIDIA) and BlackRock GIP",
+          "records": [
+            {
+              "id": "GSI25M10-001",
+              "target": "Aligned Data Centers 100% equity from Macquarie Asset Management; USD 40bn enterprise value plus USD 5bn growth capital",
+              "source": "https://www.mgx.ae/news-insights/aip-mgx-and-blackrocks-gip-close-acquisition-aligned-data-centers",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "ATIC International Investment Company LLC (wholly owned subsidiary of Advanced Technology Investment Company LLC)",
+          "records": [
+            {
+              "id": "GSI09M09-099",
+              "target": "Chartered Semiconductor Manufacturing Ltd (Singapore): 100% cash acquisition by ATIC International Investment Company",
+              "source": "https://www.sec.gov/Archives/edgar/data/1095270/000095012309041446/u00364exv99w1.htm",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Platinum Compass B 2018 RSC Limited (ADIA subsidiary)",
+          "records": [
+            {
+              "id": "GSI23M11-099",
+              "target": "Landmark Dividend US digital infrastructure real estate company: ADIA acquired 40% stake alongside DigitalBridge",
+              "source": "https://www.digitalbridge.com/news/2024-04-02-adia-completes-acquisition-of-40-stake-in-landmark-dividend-alongside-digitalbridge",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "MGX (Abu Dhabi AI investment platform; trace Mubadala/G42 control)",
+          "records": [
+            {
+              "id": "GSI24S09-001",
+              "target": "Global AI Infrastructure Investment Partnership with BlackRock GIP and Microsoft",
+              "source": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-global-infrastructure-partners-microsoft-and-mgx-launch-new-ai",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "ADIA subsidiary",
+          "records": [
+            {
+              "id": "GSI25A04-001",
+              "target": "IFS industrial AI software minority stake",
+              "source": "https://www.adia.ae/media/azure/adia/media/2023/01/press-release-adia-agrees-to-invest-in-ifs.pdf",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Public Investment Fund / HUMAIN",
+          "records": [
+            {
+              "id": "GSI25M05-002",
+              "target": "HUMAIN AI operating and investing company launch",
+              "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2025/hrh-crown-prince-launches-humain-as-global-ai-powerhouse/",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Kuwait Investment Authority",
+          "records": [
+            {
+              "id": "GSI25M06-001",
+              "target": "AI Infrastructure Partnership (MGX / BlackRock / GIP / Microsoft)",
+              "source": "https://www.businesswire.com/news/home/20250602921713/en/",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "HUMAIN",
+          "records": [
+            {
+              "id": "GSI25M11-002",
+              "target": "Luma AI: financing of USD 900m led by HUMAIN, with AMD Ventures participating",
+              "source": "None found",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": {
+        "name": "Renewables",
+        "sectors": [
+          "ENERGY"
+        ],
+        "terms": [
+          "renewable",
+          "solar",
+          "wind power"
+        ],
+        "amount_millions": 150,
+        "currency": "USD",
+        "limit": 10
+      },
+      "matched": 26,
+      "shortlist": [
+        {
+          "investor": "Masdar / TAQA / EDF / JinkoPower",
+          "records": [
+            {
+              "id": "GSI-2020-DEC-004",
+              "target": "Al Dhafra 2GW solar PV — financial close",
+              "source": "https://masdar.ae/en/news/newsroom/taqa-and-masdarled-consortium-announce-financial-closing-for-the-worlds-largest-solar-power-plant",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 1,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Masdar / Infinity Power",
+          "records": [
+            {
+              "id": "GSI-2020-SEP-005",
+              "target": "Infinity 50 solar project equity acquisition from ib vogt",
+              "source": "https://masdar.ae/en/news/newsroom/masdar-acquires-solar-power-plant-in-egypt",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 1,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "ACWA Power and Badeel (PIF portfolio companies)",
+          "records": [
+            {
+              "id": "GSI-2021-APR-004",
+              "target": "Sudair Solar PV 25-year PPA and development",
+              "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/solar-pv-project/",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 2,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Masdar",
+          "records": [
+            {
+              "id": "GSI-2021-FEB-001",
+              "target": "EDF Renewables North America eight-project 1.6GW portfolio: phase-one close",
+              "source": "https://masdar.ae/en/news/newsroom/masdar-achieves-first-close-on-clean-energy-portfolio-in-united-states-from-edf-renewables",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            },
+            {
+              "id": "GSI26M06-004",
+              "target": "Repsol 705 MW operating Spanish renewables portfolio: 49.99% stake (EUR 849m for the portfolio)",
+              "source": "https://www.repsol.com/en/press-room/press-releases/2026/repsol-masdar-partner-849-million-renewables-portfolio-spain/index.cshtml (listed; not opened)",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            },
+            {
+              "id": "GSI-2020-OCT-005",
+              "target": "Maryvale Energy from Waste project — equity partnership",
+              "source": "https://masdar.ae/en/news/newsroom/maryvale-energy-from-waste-project-moving-forward",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Unidentified QIA subsidiary",
+          "records": [
+            {
+              "id": "GSI-2021-JAN-002",
+              "target": "Enel Green Power Africa JV; acquire 50% of EGP stake in approximately 800MW renewable portfolio",
+              "source": "https://www.enel.com/media/explore/search-press-releases/press/2021/01/enel-and-qatar-investment-authority-join-forces-to-develop-renewables-in-sub-saharan-africa-",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 1,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Oman India Joint Investment Fund I (50-50 joint venture of SGRF and State Bank of India)",
+          "records": [
+            {
+              "id": "GSI12M08-001",
+              "target": "Solar Industries India (listed explosives maker): 4.28% of the enlarged capital by preferential allotment",
+              "source": "Not found",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Masdar–Taaleri Generation (MTG)",
+          "records": [
+            {
+              "id": "GSI21M05-002",
+              "target": "65 MW solar photovoltaic development agreement, Viotia, Greece",
+              "source": "https://masdar.ae/en/news/newsroom/masdar-makes-first-investment-in-greece-by-developing-solar-plant-with-taaleri-energia",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala with BlackRock Real Assets-led consortium",
+          "records": [
+            {
+              "id": "GSI22A04-006",
+              "target": "Tata Power Renewable Energy Limited investment binding agreement",
+              "source": "https://www.mubadala.com/en/news/tata-power-create-indias-most-comprehensive-renewable-energy-platform",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 1,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Public Investment Fund",
+          "records": [
+            {
+              "id": "GSI22D12-002",
+              "target": "Skyborn Renewables up to 9.5% interest",
+              "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2022/skyborn-renewables/",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala Investment Company with GIP",
+          "records": [
+            {
+              "id": "GSI22O10-003",
+              "target": "Skyborn Renewables stake and Bluepoint Wind indirect interest",
+              "source": "https://www.mediaoffice.abudhabi/en/energy/mubadala-invests-in-worlds-largest-private-offshore-wind-energy-developer/",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": {
+        "name": "Healthcare growth",
+        "sectors": [
+          "HEALTH"
+        ],
+        "terms": [
+          "healthcare",
+          "biotech"
+        ],
+        "amount_millions": 30,
+        "currency": "USD",
+        "limit": 10
+      },
+      "matched": 5,
+      "shortlist": [
+        {
+          "investor": "Mubadala Health",
+          "records": [
+            {
+              "id": "GSI-2021-JAN-005",
+              "target": "Consolidation of six UAE healthcare facilities under Mubadala Health",
+              "source": "https://www.mubadala.com/en/news/mubadala-inaugurates-fully-integrated-health-network",
+              "ticket": "UNKNOWN",
+              "roles": 1,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala Health and G42 Healthcare",
+          "records": [
+            {
+              "id": "GSI23M04-004",
+              "target": "Formation of M42 integrated healthcare platform",
+              "source": "https://www.mubadala.com/en/news/g42-and-mubadala-announce-the-launch-of-m42",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala Investment Company",
+          "records": [
+            {
+              "id": "GSI24N11-008",
+              "target": "Zelis healthcare technology minority investment",
+              "source": "https://www.mubadala.com/en/news/mubadala-announces-strategic-investment-in-zelis",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "PIF-owned Lifera",
+          "records": [
+            {
+              "id": "GSI23M06-002",
+              "target": "Lifera pharmaceutical manufacturing company formation",
+              "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2023/lifera/",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "ADIA (entity not stated)",
+          "records": [
+            {
+              "id": "GSI25M07-003",
+              "target": "Meril (Indian medical devices) USD 200m investment",
+              "source": "https://www.adia.ae/en/publications/news/adia-to-invest-usd-200-million-in-meril",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": {
+        "name": "Logistics infrastructure",
+        "sectors": [
+          "LOGISTICS"
+        ],
+        "terms": [
+          "logistics",
+          "port terminal"
+        ],
+        "amount_millions": 100,
+        "currency": "USD",
+        "limit": 10
+      },
+      "matched": 9,
+      "shortlist": [
+        {
+          "investor": "AD Ports Group / Noatum",
+          "records": [
+            {
+              "id": "GSI23M10-004",
+              "target": "Sesé Auto Logistics (Grupo Logístico Sesé finished vehicle business)",
+              "source": "https://www.adportsgroup.com/en/news-and-media/2023/10/03/noatum-announces-the-acquisition-agreement-of-seses-fvl",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala Investment Company",
+          "records": [
+            {
+              "id": "GSI24S09-002",
+              "target": "Aldar/Mubadala Abu Dhabi property joint ventures across retail commercial residential and logistics",
+              "source": "https://www.mubadala.com/en/news/khaled-inaugurates-aldar-and-mubadala-partnership-for-real-estate",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala Capital",
+          "records": [
+            {
+              "id": "GSI26B04-001",
+              "target": "Arrive Logistics — majority acquisition",
+              "source": "https://www.arrivelogistics.com/announcement/",
+              "ticket": "UNKNOWN",
+              "roles": 113,
+              "advisers": 1,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "AD Ports Group PJSC; acquired business to sit in Noatum Logistics",
+          "records": [
+            {
+              "id": "V1.6_CANDIDATES-016",
+              "target": "MBS Logistics core business",
+              "source": "https://www.adportsgroup.com/en/news-and-media/2026/05/18/adpg-further-consolidates-its-global-logistics-platform-with-the-acquisition-of-mbs-logistics",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 2,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Abu Dhabi Investment Authority (through Tawreed Investments)",
+          "records": [
+            {
+              "id": "GSI10M11-001",
+              "target": "Port of Brisbane (Australia): 19% stake in a consortium buying the port",
+              "source": "Not found",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala Development Company (with Trafigura)",
+          "records": [
+            {
+              "id": "GSI13M02-002",
+              "target": "Porto Sudeste (Brazil, iron ore port, MMX): 65% bought jointly with Trafigura, Mubadala 32.5%",
+              "source": "Not found",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala Development Company",
+          "records": [
+            {
+              "id": "GSI14M08-002",
+              "target": "Prumo Logistica (Brazil, owner of the Port of Acu): 10.44% (185.6m shares) transferred by Eike Batista under the same EBX debt restructuring",
+              "source": "Not found",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "Kuwait Investment Authority (later Wren House Infrastructure LP holder)",
+          "records": [
+            {
+              "id": "GSI15M07-099",
+              "target": "Associated British Ports (UK): acquisition of 10% infrastructure ownership stake",
+              "source": "https://www.abports.co.uk/media/z2upvgza/abpa-holdings-limited-group-financial-statements-2021.pdf",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        },
+        {
+          "investor": "AD Ports Group (ADQ controlled)",
+          "records": [
+            {
+              "id": "GSI23M06-007",
+              "target": "Noatum 100% acquisition effective June 30",
+              "source": "https://www.rns-pdf.londonstockexchange.com/rns/4581M_1-2024-4-29.pdf",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 0,
+              "sector": "HISTORICAL_MATCH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": {
+        "name": "Private equity LP",
+        "terms": [
+          "private equity fund",
+          "fund commitment",
+          "limited partner"
+        ],
+        "instrument": "FUND_COMMITMENT",
+        "amount_millions": 200,
+        "currency": "USD",
+        "limit": 10
+      },
+      "matched": 6,
+      "shortlist": [
+        {
+          "investor": "Jada Fund of Funds",
+          "records": [
+            {
+              "id": "GSI-2020-NOV-007",
+              "target": "Alpha Capital Saudi F&B Growth Fund commitment",
+              "source": "https://www.jada.com.sa/our-history",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "NOT_REQUESTED"
+            }
+          ]
+        },
+        {
+          "investor": "Qatar Investment Authority",
+          "records": [
+            {
+              "id": "GSI23F02-007",
+              "target": "Ariel Alternatives Project Black LP fund commitment",
+              "source": "https://thepeninsulaqatar.com/article/01/02/2023/qia-participates-in-ariel-alternatives-to-create-minority-owned-businesses-of-scale",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 1,
+              "channels": 1,
+              "sector": "NOT_REQUESTED"
+            }
+          ]
+        },
+        {
+          "investor": "Public Investment Fund",
+          "records": [
+            {
+              "id": "GSI24O10-005",
+              "target": "Brookfield Middle East Partners private equity fund strategic anchor MoU",
+              "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2024/pif-and-brookfield-sign-memorandum-of-understanding-to-expand-investment-opportunities-in-saudi-arabia-and-region/",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "NOT_REQUESTED"
+            }
+          ]
+        },
+        {
+          "investor": "Mubadala Capital",
+          "records": [
+            {
+              "id": "GSI24O10-006",
+              "target": "MIC Capital Partners IV private equity fund final close",
+              "source": "https://www.mubadalacapital.ae/newsroom-articles/mubadala-capital-closes-private-equity-fund-iv-with-total-commitments-of-dollar31-billion-surpassing-initial-target-by-over-dollar1-billion/",
+              "ticket": "UNKNOWN",
+              "roles": 113,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "NOT_REQUESTED"
+            }
+          ]
+        },
+        {
+          "investor": "Innovation Development Oman (OIA)",
+          "records": [
+            {
+              "id": "GSI25F02-005",
+              "target": "Golden Gate Ventures new MENA venture fund commitment",
+              "source": "https://oia.gov.om/en/media-center/news-details/d02y2r4gprozf1p5o1278qpe",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "NOT_REQUESTED"
+            }
+          ]
+        },
+        {
+          "investor": "Qatar Investment Authority (limited partner in OQCI Fund LP; ORIX the other LP)",
+          "records": [
+            {
+              "id": "GSI25M11-001",
+              "target": "OQCI Fund LP: commitment-based private equity fund for Japanese operating companies, about USD 2.5bn total, QIA 40% and ORIX 60%",
+              "source": "https://www.qia.qa/en/Newsroom/Pages/QIA-Commits-USD-1-billion-to-Japanese-Private-Equity-Platform-with-ORIX.aspx (listed in search; not opened)",
+              "ticket": "UNKNOWN",
+              "roles": 0,
+              "advisers": 0,
+              "channels": 1,
+              "sector": "NOT_REQUESTED"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "REPLAY_EXECUTED_NOT_COMMERCIAL_CERTIFICATION"
+}

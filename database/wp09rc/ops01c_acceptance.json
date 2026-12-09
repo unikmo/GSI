@@ -1,0 +1,839 @@
+{
+  "status": "CLOSED_WITH_EXPLICIT_EXCEPTIONS",
+  "rules": [
+    "Existing PI and master IDs are immutable.",
+    "Institution label IDs are append-only and do not certify legal identity.",
+    "Do not equate parent labels with ownership or merge aliases without evidence.",
+    "Rows with missing endpoints are transaction-linked evidence placeholders, not usable adviser-client edges.",
+    "No automatic decision-grade promotion."
+  ],
+  "counts": {
+    "usable_adviser_client_edges": 259,
+    "missing_endpoint_rows": 164,
+    "ambiguous_ledger": 2,
+    "unresolved_or_standalone_ledger": 95,
+    "unlinked_people": 34
+  },
+  "exceptions": [
+    {
+      "source_row": 207,
+      "transaction_id": "GSI-2020-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 208,
+      "transaction_id": "GSI-2020-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 209,
+      "transaction_id": "GSI-2020-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 210,
+      "transaction_id": "GSI-2020-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 211,
+      "transaction_id": "GSI-2020-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 212,
+      "transaction_id": "GSI-2020-009",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 213,
+      "transaction_id": "GSI-2020-02-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 214,
+      "transaction_id": "GSI-2020-03-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 215,
+      "transaction_id": "GSI-2020-03-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 216,
+      "transaction_id": "GSI-2020-04-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 217,
+      "transaction_id": "GSI-2020-04-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 218,
+      "transaction_id": "GSI-2020-04-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 219,
+      "transaction_id": "GSI-2020-04-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 220,
+      "transaction_id": "GSI-2020-04-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 221,
+      "transaction_id": "GSI-2020-05-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 222,
+      "transaction_id": "GSI-2020-05-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 223,
+      "transaction_id": "GSI-2020-05-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 224,
+      "transaction_id": "GSI-2020-05-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 225,
+      "transaction_id": "GSI-2020-06-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 226,
+      "transaction_id": "GSI-2020-06-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 227,
+      "transaction_id": "GSI-2020-06-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 228,
+      "transaction_id": "GSI-2020-07-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 229,
+      "transaction_id": "GSI-2020-07-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 230,
+      "transaction_id": "GSI-2020-07-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 231,
+      "transaction_id": "GSI-2020-AUG-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 232,
+      "transaction_id": "GSI-2020-AUG-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 233,
+      "transaction_id": "GSI-2020-DEC-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 234,
+      "transaction_id": "GSI-2020-NOV-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 235,
+      "transaction_id": "GSI-2020-NOV-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 236,
+      "transaction_id": "GSI-2020-NOV-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 237,
+      "transaction_id": "GSI-2020-NOV-009",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 238,
+      "transaction_id": "GSI-2020-NOV-010",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 239,
+      "transaction_id": "GSI-2020-NOV-011",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 240,
+      "transaction_id": "GSI-2020-OCT-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 241,
+      "transaction_id": "GSI-2020-OCT-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 242,
+      "transaction_id": "GSI-2020-OCT-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 243,
+      "transaction_id": "GSI-2020-OCT-009",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 244,
+      "transaction_id": "GSI-2020-SEP-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 245,
+      "transaction_id": "GSI-2020-SEP-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 246,
+      "transaction_id": "GSI-2020-SEP-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 247,
+      "transaction_id": "GSI-2020-SEP-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 248,
+      "transaction_id": "GSI-2020-SEP-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 249,
+      "transaction_id": "GSI-2020-SEP-011",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 250,
+      "transaction_id": "GSI-2020-SEP-013",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 251,
+      "transaction_id": "GSI-2020-SEP-014",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 252,
+      "transaction_id": "GSI-2021-APR-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 253,
+      "transaction_id": "GSI-2021-FEB-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 254,
+      "transaction_id": "GSI-2021-FEB-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 255,
+      "transaction_id": "GSI-2021-FEB-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 256,
+      "transaction_id": "GSI-2021-FEB-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 257,
+      "transaction_id": "GSI-2021-FEB-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 258,
+      "transaction_id": "GSI-2021-JAN-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 259,
+      "transaction_id": "GSI-2021-JAN-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 260,
+      "transaction_id": "GSI-2021-JAN-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 261,
+      "transaction_id": "GSI-2021-JAN-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 262,
+      "transaction_id": "GSI-2021-JAN-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 263,
+      "transaction_id": "GSI-2021-JAN-009",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 264,
+      "transaction_id": "GSI-2021-JAN-010",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 265,
+      "transaction_id": "GSI-2021-MAR-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 266,
+      "transaction_id": "GSI-2021-MAR-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 267,
+      "transaction_id": "GSI-2021-MAR-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 268,
+      "transaction_id": "GSI-2021-MAR-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 269,
+      "transaction_id": "GSI-2021-MAR-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 270,
+      "transaction_id": "GSI-2021-MAR-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 271,
+      "transaction_id": "GSI26B02-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 272,
+      "transaction_id": "GSI26B02-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 273,
+      "transaction_id": "GSI26B02-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 274,
+      "transaction_id": "GSI26B03-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 275,
+      "transaction_id": "GSI26B03-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 276,
+      "transaction_id": "GSI26B03-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 277,
+      "transaction_id": "GSI26B03-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 278,
+      "transaction_id": "GSI26B03-009",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 279,
+      "transaction_id": "GSI26B03-010",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 280,
+      "transaction_id": "GSI26B04-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 281,
+      "transaction_id": "GSI26B04-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 282,
+      "transaction_id": "GSI26B04-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 283,
+      "transaction_id": "GSI26B04-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 284,
+      "transaction_id": "GSI26B04-009",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 285,
+      "transaction_id": "GSI26B04-010",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 286,
+      "transaction_id": "GSI26JF-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 287,
+      "transaction_id": "GSI26JF-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 288,
+      "transaction_id": "GSI26JF-009",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 289,
+      "transaction_id": "GSI26JF-010",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 290,
+      "transaction_id": "GSI26JF-011",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 291,
+      "transaction_id": "GSI26JF-012",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 292,
+      "transaction_id": "GSI26JF2-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 293,
+      "transaction_id": "GSI26M01-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 294,
+      "transaction_id": "GSI26M02-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 295,
+      "transaction_id": "V1.3_EXCLUSIONS-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 296,
+      "transaction_id": "V1.3_EXCLUSIONS-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 297,
+      "transaction_id": "V1.3_EXCLUSIONS-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 298,
+      "transaction_id": "V1.3_EXCLUSIONS-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 299,
+      "transaction_id": "V1.4_HOLDS-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 300,
+      "transaction_id": "V1.4_HOLDS-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 301,
+      "transaction_id": "V1.5_HOLDS-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 302,
+      "transaction_id": "V1.5_HOLDS-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 303,
+      "transaction_id": "V1.5_HOLDS-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 304,
+      "transaction_id": "V1.6_CANDIDATES-018",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 305,
+      "transaction_id": "V1.6_HOLDS-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 306,
+      "transaction_id": "V1.6_HOLDS-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 307,
+      "transaction_id": "V2.0_2026-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 308,
+      "transaction_id": "GSI-2021-APR-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 309,
+      "transaction_id": "GSI21M05-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 310,
+      "transaction_id": "GSI21M05-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 311,
+      "transaction_id": "GSI21M05-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 312,
+      "transaction_id": "GSI21M05-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 313,
+      "transaction_id": "GSI21M05-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 314,
+      "transaction_id": "GSI21J06-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 315,
+      "transaction_id": "GSI21J06-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 316,
+      "transaction_id": "GSI21J06-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 317,
+      "transaction_id": "GSI21J06-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 318,
+      "transaction_id": "GSI21J06-009",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 319,
+      "transaction_id": "GSI21J07-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 320,
+      "transaction_id": "GSI21J07-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 321,
+      "transaction_id": "GSI21J07-006",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 322,
+      "transaction_id": "GSI21J07-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 323,
+      "transaction_id": "GSI21J07-010",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 324,
+      "transaction_id": "GSI21J07-011",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 325,
+      "transaction_id": "GSI21J07-012",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 326,
+      "transaction_id": "GSI21J07-014",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 327,
+      "transaction_id": "GSI21A08-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 328,
+      "transaction_id": "GSI21N11-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 329,
+      "transaction_id": "GSI21D12-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 330,
+      "transaction_id": "GSI22F02-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 331,
+      "transaction_id": "GSI22F02-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 332,
+      "transaction_id": "GSI22F02-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 333,
+      "transaction_id": "GSI22F02-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 334,
+      "transaction_id": "GSI22M03-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 335,
+      "transaction_id": "GSI22A04-008",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 336,
+      "transaction_id": "GSI22M05-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 337,
+      "transaction_id": "GSI22M05-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 338,
+      "transaction_id": "GSI22J06-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 339,
+      "transaction_id": "GSI22J06-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 340,
+      "transaction_id": "GSI22A08-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 341,
+      "transaction_id": "GSI22A08-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 342,
+      "transaction_id": "GSI22A08-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 343,
+      "transaction_id": "GSI22S09-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 344,
+      "transaction_id": "GSI22O10-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 345,
+      "transaction_id": "GSI22O10-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 346,
+      "transaction_id": "GSI22O10-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 347,
+      "transaction_id": "GSI22O10-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 348,
+      "transaction_id": "GSI22O10-007",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 349,
+      "transaction_id": "GSI22N11-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 350,
+      "transaction_id": "GSI22N11-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 351,
+      "transaction_id": "GSI22N11-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 352,
+      "transaction_id": "GSI22D12-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 353,
+      "transaction_id": "GSI22D12-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 354,
+      "transaction_id": "GSI22D12-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 355,
+      "transaction_id": "GSI22D12-005",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 356,
+      "transaction_id": "GSI23J01-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 357,
+      "transaction_id": "GSI23J01-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 358,
+      "transaction_id": "GSI23J01-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 359,
+      "transaction_id": "GSI23J01-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 360,
+      "transaction_id": "GSI23F02-001",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 361,
+      "transaction_id": "GSI23F02-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 362,
+      "transaction_id": "GSI23F02-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 363,
+      "transaction_id": "GSI23F02-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 364,
+      "transaction_id": "GSI23M03-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 365,
+      "transaction_id": "GSI23M03-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 366,
+      "transaction_id": "GSI23M04-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 367,
+      "transaction_id": "GSI23M04-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 368,
+      "transaction_id": "GSI23M05-004",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 369,
+      "transaction_id": "GSI23M06-002",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    },
+    {
+      "source_row": 370,
+      "transaction_id": "GSI23M06-003",
+      "status": "MISSING_ENDPOINT_SOURCE_DATA"
+    }
+  ]
+}

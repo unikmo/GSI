@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-09",
+  "status": "SOURCE_MIGRATION_COMPLETE_NOT_DECISION_GRADE",
+  "assets": [
+    {
+      "title": "WP09R-C Final Report and Handover",
+      "source": "https://docs.google.com/document/d/1PVdTV_z7p-ZXnVL-szOI6D8w9dun6-MIFpMz9hfsq0k/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Accessibility Pathway Notes REFINED",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Coverage and Gap Statement",
+      "source": "https://docs.google.com/document/d/17I5OlBwyar-9604UvgZ9TBjSYPI_MsZ19t0NI6AC0JM/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Unlinked People Queue",
+      "source": "https://docs.google.com/spreadsheets/d/1AO0VV61AxtpqvGlWFYkJ0aC__t10G8hcOXKSp6hw2aM/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/unlinked_people_queue.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C People to Institution Linkage",
+      "source": "https://docs.google.com/spreadsheets/d/1FGoMQYMTXriKXRccYnzcXS1RqhNECVdkFYgeDgZnz00/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/people_to_institution_linkage.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Layer 2 Core Extended",
+      "source": "https://docs.google.com/spreadsheets/d/1pja3Erykf62WWcYhyjmhutQKblTBImHey8DveJz0c1s/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/layer_2_core_extended.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Layer 1 Core Decision Maps",
+      "source": "https://docs.google.com/spreadsheets/d/1oxPr-IB7zOZZSpQXtFVEEWQZntHb6WczX8mS5Mqc3Ns/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/layer_1_core_decision_maps.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Decision Map from Role Evidence",
+      "source": "https://docs.google.com/spreadsheets/d/1WzS4S58R_CbAvMRKtD0A0UxzqqGRIHNySGDhAM-UUTo/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/decision_map_from_role_evidence.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Decision Map Core Parents",
+      "source": "https://docs.google.com/spreadsheets/d/1_FKCBAzFLbXkSgNwoMDeuNgDJ4es0TOC-HUhcjq05Ec/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/decision_map_core_parents.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "People Role Evidence.csv",
+      "source": "https://drive.google.com/file/d/1KedHm1Lv-htfk08KLRIm-IuwpEHrJfp0/view?usp=drivesdk",
+      "path": "database/wp09rc/people_role_evidence.csv",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "People Intelligence Master.csv",
+      "source": "https://drive.google.com/file/d/1d-x7wkrsfNaYLg_w8ZEy1VTjs2hwkprh/view?usp=drivesdk",
+      "path": "database/wp09rc/people_master.csv",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Named Lawyers Extract",
+      "source": "https://docs.google.com/spreadsheets/d/13_YHdbR0khM67_X-2DoTzy2P2SMczZuYcu09L-aZ3Mc/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/named_lawyers_extract.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C 04 Deliverable Templates.md",
+      "source": "https://docs.google.com/document/d/15Ug0Sg2w19SrmiL97tS_F0RPDBCeF-oOdUxAe9BND2g/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Relationship Edges Adviser Client",
+      "source": "https://docs.google.com/spreadsheets/d/1DkUTjyY3OkkmGEbp4Cqq9EpGoah6tAFmoCdqpahaT0w/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/relationship_edges_adviser_client.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Adviser Register Draft",
+      "source": "https://docs.google.com/spreadsheets/d/1TrpPxqCWYLm29eWad_Phr9UdTgnTTUiIYZPkfjIkuZE/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/adviser_register_draft.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Type These First Shortlist",
+      "source": "https://docs.google.com/spreadsheets/d/1u98SfXMTGa6UAInb0I-CoftJHlYnCDTMn5Y8hhSD1mw/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/type_these_first_shortlist.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Institution Seed List REFINED",
+      "source": "https://docs.google.com/spreadsheets/d/19bXzZwNcBNqcyG6p1bE5clyqVmbUWQZfy3O2ymvgRMQ/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/institution_seed_list_refined.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C 03 People to Institution Linkage Rules.md",
+      "source": "https://docs.google.com/document/d/1SQihv8yYbpmqh3dxKJ11ua4Az4LPnxgudD7aEpC7LnY/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C 05 Ready to Run Checklist.md",
+      "source": "https://docs.google.com/document/d/1WSN_Lq802O2gO3a-6E5tF0KKaSrkbP5iOT4HeZt3H4A/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C 02 Subsidiary Parent Register Cleanup Rules.md",
+      "source": "https://docs.google.com/document/d/1M9EFJ9k5oPaBJgRIWmieQg0kM7YzFOw6onAtSOVHUDA/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C 01 Decision Map Schema.md",
+      "source": "https://docs.google.com/document/d/1ejU4u4IzdMHnsvKrPkIGaNqxxd5p6LZ9itd85U0lFug/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Accessibility Pathway Notes Draft.md",
+      "source": "https://docs.google.com/document/d/1qnTrZIP0KFG9A3Cvsu9p-mmh4z5ia_DnLqcq3R8qti0/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Import and Merge Instructions.md",
+      "source": "https://docs.google.com/document/d/1xMVnxhDnE34GYvj2rgCYFKkZ-8ZqMkUOSvBn_EyG52c/edit?usp=drivesdk",
+      "path": "database/wp09rc/document_snapshots.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    },
+    {
+      "title": "WP09R-C Decision Map Skeleton Public Sources",
+      "source": "https://docs.google.com/spreadsheets/d/1URSyL6ug75aeStXQwEWYF3dfEoO2Uqfr0ny0pxekkIg/edit?usp=drivesdk",
+      "path": "database/wp09rc/sheets/decision_map_skeleton_public_sources.json",
+      "status": "IMPORTED_READBACK_VERIFIED"
+    }
+  ],
+  "qa": {
+    "people": 2136,
+    "role_evidence": 2554,
+    "orphan_role_person_ids": 0,
+    "people_without_role": 34
+  },
+  "limitations": [
+    "Sheets are unformatted value snapshots, not native workbook replicas; documents are paragraph text snapshots.",
+    "Cross-dataset canonical reconciliation and current-role verification remain pending.",
+    "No new research or main branch merge."
+  ]
+}

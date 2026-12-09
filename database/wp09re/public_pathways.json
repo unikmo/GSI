@@ -1,0 +1,120 @@
+{
+  "channels": [
+    {
+      "parent": "PIF",
+      "channel": "**Public channel:** https://www.pif.gov.sa/",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "note": "**Pathway note:** Official site; media and career channels are the main public routes. No general partnership inbox published for unsolicited approaches."
+    },
+    {
+      "parent": "Mubadala",
+      "channel": "**Public channel:** https://www.mubadala.com/",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "note": "**Pathway note:** Corporate site with clear leadership and media pages. Portfolio companies often have their own channels."
+    },
+    {
+      "parent": "ADIA",
+      "channel": "**Public channel:** https://www.adia.ae/",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "note": "**Pathway note:** Highly institutional; public interface is limited to official announcements and the annual review. Direct approaches are not facilitated via a public partnership form."
+    },
+    {
+      "parent": "ADQ / L'imad",
+      "channel": "**Public channel:** https://www.adq.ae/ (legacy) / L’imad announcements via Abu Dhabi Media Office",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "note": "**Pathway note:** ADQ transitioned under L’imad structure in 2026. Public communication primarily via Abu Dhabi Media Office and portfolio company channels."
+    },
+    {
+      "parent": "QIA",
+      "channel": "**Public channel:** https://www.qia.qa/",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "note": "**Pathway note:** Official site; New York and other offices exist. Public engagement is formal and typically institution-to-institution."
+    },
+    {
+      "parent": "KIA",
+      "channel": "**Public channel:** https://www.kia.gov.kw/",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "note": "**Pathway note:** Official site; KIO London is the main international execution arm. Public interface is limited."
+    },
+    {
+      "parent": "Mumtalakat",
+      "channel": "**Public channel:** https://www.mumtalakat.bh/",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "note": "**Pathway note:** Clear corporate site with board and leadership visibility. Portfolio companies (e.g. Aluminium Bahrain) have separate channels."
+    },
+    {
+      "parent": "OIA",
+      "channel": "**Public channel:** https://www.oia.gov.om/",
+      "source": "https://docs.google.com/document/d/1tCHza1Qnu4nPFa8vGr4OwMY1o8XGPKjRfPNbZpi3ROM/edit?usp=drivesdk",
+      "note": "**Pathway note:** Official site; strong domestic development mandate alongside international investments. Invest Oman is a related public-facing platform."
+    }
+  ],
+  "coverage": [
+    {
+      "parent": "Mubadala",
+      "exact_roles": 30,
+      "context_roles": 141,
+      "advisers": 49,
+      "public_channels": 1
+    },
+    {
+      "parent": "QIA",
+      "exact_roles": 35,
+      "context_roles": 8,
+      "advisers": 20,
+      "public_channels": 1
+    },
+    {
+      "parent": "OIA",
+      "exact_roles": 35,
+      "context_roles": 1,
+      "advisers": 0,
+      "public_channels": 1
+    },
+    {
+      "parent": "ADQ / L'imad",
+      "exact_roles": 0,
+      "context_roles": 34,
+      "advisers": 27,
+      "public_channels": 1
+    },
+    {
+      "parent": "ADIA",
+      "exact_roles": 63,
+      "context_roles": 0,
+      "advisers": 4,
+      "public_channels": 1
+    },
+    {
+      "parent": "Mumtalakat",
+      "exact_roles": 30,
+      "context_roles": 0,
+      "advisers": 0,
+      "public_channels": 1
+    },
+    {
+      "parent": "KIA",
+      "exact_roles": 80,
+      "context_roles": 0,
+      "advisers": 0,
+      "public_channels": 1
+    },
+    {
+      "parent": "PIF",
+      "exact_roles": 31,
+      "context_roles": 0,
+      "advisers": 10,
+      "public_channels": 1
+    }
+  ],
+  "qa": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limitation": "Imported historical notes; current channel availability not reverified."
+}
