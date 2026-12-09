@@ -1,0 +1,128 @@
+{
+  "status": "PUBLIC_STRATEGY_SOURCE_REVIEW_RUN1",
+  "profiles": [
+    {
+      "actor": "PIF",
+      "statement_date": "2026-04-15",
+      "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/chaired-by-hrh-crown-prince-pif-board-of-directors-approves-pif-2026-2030-strategy/",
+      "strategy": "Vision domestic ecosystems; Strategic global trends; Financial global direct/indirect investments",
+      "geography": "Domestic and global; six domestic ecosystems",
+      "routes": "Three portfolio routes; efficiency and value realization",
+      "limitation": "2026–2030 strategy; no blanket foreign exclusion",
+      "review_date": "2026-12-09",
+      "ticket": "PUBLIC_INFORMATION_NOT_VERIFIED",
+      "current_appetite": "NOT_ESTABLISHED",
+      "explicit_deal_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Mubadala",
+      "statement_date": "2024 reporting period",
+      "source": "https://annual2024.mubadala.com/en/our-strategy",
+      "strategy": "Private assets; energy, technology, infrastructure, health, consumer, private credit",
+      "geography": "Global",
+      "routes": "Direct meaningful minority co-investments; ADIC manager route separately described",
+      "limitation": "Historical annual report; newer strategy not checked",
+      "review_date": "2026-12-09",
+      "ticket": "PUBLIC_INFORMATION_NOT_VERIFIED",
+      "current_appetite": "NOT_ESTABLISHED",
+      "explicit_deal_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "ADIA",
+      "statement_date": null,
+      "source": "https://www.adia.ae/en/investments/strategy",
+      "strategy": "Long-term diversified allocation; PE 15–20%, infrastructure 2–7%, credit 2–7%, real estate 2–7%",
+      "geography": "Global",
+      "routes": "Departmental allocation under strategic asset allocation",
+      "limitation": "Ranges are portfolio weights, not tickets or available capital",
+      "review_date": "2026-12-09",
+      "ticket": "PUBLIC_INFORMATION_NOT_VERIFIED",
+      "current_appetite": "NOT_ESTABLISHED",
+      "explicit_deal_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "QIA",
+      "statement_date": null,
+      "source": "https://www.qia.qa/en/how-we-invest/Pages/default.aspx",
+      "strategy": "Long-term financial investor; credit, real estate, infrastructure, public/private equity, alternatives",
+      "geography": "Global",
+      "routes": "Direct and external funds; PE/real estate co-investment",
+      "limitation": "Historical hydrocarbon restriction requires separate scope verification",
+      "review_date": "2026-12-09",
+      "ticket": "PUBLIC_INFORMATION_NOT_VERIFIED",
+      "current_appetite": "NOT_ESTABLISHED",
+      "explicit_deal_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "ADQ/L'imad",
+      "statement_date": "2026-01-30",
+      "source": "https://www.mediaoffice.abudhabi/en/economy/supreme-council-for-financial-and-economic-affairs-issues-resolution-to-consolidate-the-assets-and-investments-of-limad-holding-and-abu-dhabi-developmental-holding-group/",
+      "strategy": "Consolidation under L'imad; energy, infrastructure, health, food, aviation, ports, finance, industry, technology",
+      "geography": "Abu Dhabi national champions and global investments",
+      "routes": "Direct, indirect, public/private funds and strategic partners",
+      "limitation": "Resolution establishes umbrella, not completion of every legal transfer",
+      "review_date": "2026-12-09",
+      "ticket": "PUBLIC_INFORMATION_NOT_VERIFIED",
+      "current_appetite": "NOT_ESTABLISHED",
+      "explicit_deal_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "KIA",
+      "statement_date": null,
+      "source": "https://www.kia.gov.kw/investments/",
+      "strategy": "GRF domestic development and fiscal role; FGF intergenerational savings",
+      "geography": "FGF outside Kuwait; global markets",
+      "routes": "FGF equities, bonds, PE, real estate, infrastructure",
+      "limitation": "FGF withdrawal requires law; not deal exclusion",
+      "review_date": "2026-12-09",
+      "ticket": "PUBLIC_INFORMATION_NOT_VERIFIED",
+      "current_appetite": "NOT_ESTABLISHED",
+      "explicit_deal_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "OIA",
+      "statement_date": null,
+      "source": "https://oia.gov.om/en//our-investments/future-generation-fund",
+      "strategy": "FGF international; technology, services, industrials, healthcare fund exposure",
+      "geography": "Global; North America, Europe, Asia",
+      "routes": "Direct, listed, funds; venture/growth strategies",
+      "limitation": "FGF scope only; no parent ticket inference",
+      "review_date": "2026-12-09",
+      "ticket": "PUBLIC_INFORMATION_NOT_VERIFIED",
+      "current_appetite": "NOT_ESTABLISHED",
+      "explicit_deal_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Mumtalakat",
+      "statement_date": null,
+      "source": "https://www.mumtalakat.bh/what-we-do/investment-approach",
+      "strategy": "Long-term returns; local strategic assets; diversified international portfolio",
+      "geography": "Bahrain and global",
+      "routes": "Direct active management and external managers",
+      "limitation": "Hurdle rates mentioned but numerical values not established",
+      "review_date": "2026-12-09",
+      "ticket": "PUBLIC_INFORMATION_NOT_VERIFIED",
+      "current_appetite": "NOT_ESTABLISHED",
+      "explicit_deal_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    }
+  ],
+  "qa": {
+    "actors": 8,
+    "unique_actors": 8,
+    "source_count": 8,
+    "decision_grade": 0
+  },
+  "limitations": [
+    "Source excerpts reviewed; no direct institutional confirmation",
+    "Undated pages have no established effective date",
+    "No subsidiary-level verification in this run"
+  ]
+}
