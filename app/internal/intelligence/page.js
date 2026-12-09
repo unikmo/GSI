@@ -1,0 +1,4 @@
+import {notFound} from "next/navigation";
+import {internalFeed} from "../../../lib/gsi/monitoring";
+export const dynamic="force-dynamic";
+export default function Intelligence(){if(process.env.NODE_ENV==="production"||process.env.GSI_INTERNAL_PREVIEW!=="1")notFound();const f=internalFeed();return <main><a href="/internal">Dashboard</a><h1>Intelligence monitoring</h1><p>Staged evidence only; not approved for distribution.</p><p>{f.files} staged files; {f.rows.length} eligible signals; {f.queue.length} review items.</p><p>{f.coverage}</p>{f.rows.map((s,i)=><article key={i}><h2>{s.kind} — {s.status}</h2><p>{s.publication_date} | {s.entity_id} | {s.event_id}</p><p>{s.field}: {JSON.stringify(s.value??null)}</p><p>Recorded source: {s.source_url}</p></article>)}<h2>Review queue</h2>{f.queue.map((s,i)=><p key={i}>{s.disposition} — {s.signal.event_id||"Unknown event"}</p>)}</main>}
