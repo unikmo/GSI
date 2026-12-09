@@ -1,0 +1,258 @@
+{
+  "status": "BOUNDED_SOURCE_INGESTION",
+  "rows": [
+    {
+      "id": "WP13A-1-001",
+      "actor": "Maaden",
+      "canonical_id": "SUB-0059",
+      "subject": "Calcined petroleum coke",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": [
+        120,
+        213
+      ],
+      "demand_usd_m": [
+        922,
+        922
+      ],
+      "demand_period": null,
+      "source": "https://www.pif.gov.sa/en/private-sector-hub/explore-opportunities/company-opportunities/?associatedcompany=The+National+Unified+Procurement+Company+%28nupco%29",
+      "prior_record": null,
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-002",
+      "actor": "Maaden",
+      "canonical_id": "SUB-0059",
+      "subject": "Conveyors",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": [
+        0.3,
+        0.5
+      ],
+      "demand_usd_m": [
+        70,
+        70
+      ],
+      "demand_period": null,
+      "source": "https://www.pif.gov.sa/en/private-sector-hub/explore-opportunities/company-opportunities/?associatedcompany=The+National+Unified+Procurement+Company+%28nupco%29",
+      "prior_record": null,
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-003",
+      "actor": "Maaden",
+      "canonical_id": "SUB-0059",
+      "subject": "Crushers, breakers and grinders",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": [
+        0.8,
+        1.2
+      ],
+      "demand_usd_m": [
+        54,
+        54
+      ],
+      "demand_period": null,
+      "source": "https://www.pif.gov.sa/en/private-sector-hub/explore-opportunities/industrials-and-logistics/",
+      "prior_record": null,
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-004",
+      "actor": "Maaden",
+      "canonical_id": "SUB-0059",
+      "subject": "Refractory bricks",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": [
+        88,
+        117
+      ],
+      "demand_usd_m": [
+        28,
+        28
+      ],
+      "demand_period": null,
+      "source": "https://www.pif.gov.sa/en/private-sector-hub/explore-opportunities/industrials-and-logistics/",
+      "prior_record": "WP12B-1-001",
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-005",
+      "actor": "STC",
+      "canonical_id": null,
+      "subject": "Optical transceiver assembly",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": null,
+      "demand_usd_m": [
+        213,
+        213
+      ],
+      "demand_period": "2026–2030 cumulative",
+      "source": "https://www.pif.gov.sa/en/private-sector-hub/explore-opportunities/advanced-manufacturing-and-innovation/",
+      "prior_record": "WP12B-1-003",
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-006",
+      "actor": "Alat",
+      "canonical_id": "SUB-0026",
+      "subject": "Passive circuit components",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": null,
+      "demand_usd_m": [
+        120,
+        120
+      ],
+      "demand_period": "2026–2030 cumulative",
+      "source": "https://annualreport.pif.gov.sa/en/private-sector-hub/explore-opportunities/company-opportunities/?associatedcompany=Saudi+Arabian+Mining+Company+%28Maaden%29&opportunity=%7B4727EABF-FED1-4D08-AAFB-3D77E9C15F99%7D",
+      "prior_record": null,
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-007",
+      "actor": "STC",
+      "canonical_id": null,
+      "subject": "Optical network terminals",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": null,
+      "demand_usd_m": [
+        45,
+        45
+      ],
+      "demand_period": "2026–2030 cumulative",
+      "source": "https://annualreport.pif.gov.sa/en/private-sector-hub/explore-opportunities/company-opportunities/?associatedcompany=Saudi+Arabian+Mining+Company+%28Maaden%29&opportunity=%7B4727EABF-FED1-4D08-AAFB-3D77E9C15F99%7D",
+      "prior_record": null,
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-008",
+      "actor": "STC",
+      "canonical_id": null,
+      "subject": "Outside plant optical distribution networks",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": null,
+      "demand_usd_m": [
+        106,
+        106
+      ],
+      "demand_period": "five years",
+      "source": "https://annualreport.pif.gov.sa/en/our-investments/our-portfolio/saudi-telecom-company-stc/",
+      "prior_record": null,
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-009",
+      "actor": null,
+      "canonical_id": null,
+      "subject": "Optical ground wires",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": [
+        6.7,
+        13.3
+      ],
+      "demand_usd_m": [
+        80,
+        213
+      ],
+      "demand_period": null,
+      "source": "https://www.pif.gov.sa/en/private-sector-hub/explore-opportunities/clean-energy-water-and-renewables-infrastructure/",
+      "prior_record": null,
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    },
+    {
+      "id": "WP13A-1-010",
+      "actor": null,
+      "canonical_id": null,
+      "subject": "Faucets and metallic fixtures",
+      "country": "Saudi Arabia",
+      "type": "PUBLISHED_LOCALISATION_LEAD",
+      "investment_usd_m": [
+        26,
+        40
+      ],
+      "demand_usd_m": [
+        69,
+        90
+      ],
+      "demand_period": null,
+      "source": "https://www.pif.gov.sa/en/private-sector-hub/explore-opportunities/company-opportunities/?associatedcompany=The+National+Unified+Procurement+Company+%28nupco%29",
+      "prior_record": null,
+      "review_date": "2026-12-09",
+      "access": "REGISTER_INTEREST",
+      "eligibility": "LOCAL_MANUFACTURING_OR_ASSEMBLY; OTHER CONDITIONS UNVERIFIED",
+      "tender": "NOT_VERIFIED",
+      "deadline": null,
+      "decision_grade": false
+    }
+  ],
+  "channels": [
+    {
+      "type": "SUPPLIER_DISCOVERY",
+      "source": "https://www.pif.gov.sa/en/private-sector-hub/private-sector-initiatives/musahama-program/musahama-platform/",
+      "coverage": "150+ portfolio companies",
+      "eligibility": "local suppliers; detailed qualification unverified"
+    }
+  ],
+  "limitations": [
+    "Search excerpts only; not full directory ingestion",
+    "Directory query parameters do not reliably filter company; actor taken from displayed portfolio company field",
+    "No named decision authority verified",
+    "No live tender confirmed",
+    "Do not sum demand across periods"
+  ]
+}
