@@ -1,0 +1,1048 @@
+{
+  "as_of": "2026-12-09",
+  "status": "EXISTING_MANDATE_EVIDENCE_RECONCILED_NOT_REVALIDATED",
+  "source": "https://docs.google.com/spreadsheets/d/1qbHnffN0tS5hkC17l7yOl3w4fekTAVN2HzYoWWTO25E/edit",
+  "snapshots": [
+    {
+      "sheet": "Mandate Evidence",
+      "range": "A1:H13",
+      "values": [
+        [
+          "record_id",
+          "investor_group",
+          "historical_statement",
+          "statement_date_as_recorded",
+          "source_as_recorded",
+          "status",
+          "limitation",
+          "as_of"
+        ],
+        [
+          "V1.3_EXCLUSIONS-002",
+          "UAE government",
+          "Greece €15bn intention",
+          "2026-10-22",
+          "https://www.mediaoffice.abudhabi/en/economy/on-sidelines-of-crown-prince-of-abu-dhabis-visit-uae-announces-intention-to-invest-additional-15-billion-in-greece-to-strengthen-economic-and-strategic-partnership/",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02"
+        ],
+        [
+          "GSI-2020-007",
+          "QIA",
+          "January hydrocarbon-investment policy",
+          "2020-01",
+          "https://www.qia.qa/en/About/Pages/Sustainability.aspx",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02"
+        ],
+        [
+          "GSI-2020-04-004",
+          "QIA",
+          "QIA investment focus on healthcare and technology during market dislocation",
+          "2020-04-27",
+          "https://holymolly.pages.dev/economy/2020/4/27/qatar-looking-for-investment-opportunities-in-tech-health-ft",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02"
+        ],
+        [
+          "GSI-2020-07-007",
+          "Mubadala",
+          "Masdar executive interview on prospective US renewable acquisitions",
+          "2020-07-02",
+          "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/070220-interview-uaes-masdar-eyes-us-renewable-acquisitions-to-grow-its-14-bil-portfolio",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02"
+        ],
+        [
+          "GSI-2020-AUG-005",
+          "KIA",
+          "Kuwait sovereign fund fiscal transfer / future generations law",
+          "2020-08-20",
+          "https://dev.swfinstitute.org/news?s=Kuwait+Investment+Authority&type=tag",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02"
+        ],
+        [
+          "GSI-2021-JAN-009",
+          "PIF",
+          "2021–2025 strategy; assets target and domestic investment targets",
+          "2021-01-23",
+          "https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/five-year-strategy/",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02"
+        ],
+        [
+          "GSI26M09-006",
+          "QIA",
+          "JPMorgan Asset Management partnership: USD 15bn public equities mandate plus USD 5bn private markets initiative",
+          "2026-09-21",
+          "Not opened",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02"
+        ]
+      ]
+    },
+    {
+      "sheet": "ES006 Mandate Gate",
+      "range": "A1:I13",
+      "values": [
+        [
+          "record_id",
+          "investor_group",
+          "historical_statement",
+          "statement_date_as_recorded",
+          "source_as_recorded",
+          "status",
+          "limitation",
+          "as_of",
+          "change_gate"
+        ],
+        [
+          "V1.3_EXCLUSIONS-002",
+          "UAE government",
+          "Greece €15bn intention",
+          "2026-10-22",
+          "https://www.mediaoffice.abudhabi/en/economy/on-sidelines-of-crown-prince-of-abu-dhabis-visit-uae-announces-intention-to-invest-additional-15-billion-in-greece-to-strengthen-economic-and-strategic-partnership/",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02",
+          "NO_COMPARABLE_DATED_MANDATE_VERSION"
+        ],
+        [
+          "GSI-2020-007",
+          "QIA",
+          "January hydrocarbon-investment policy",
+          "2020-01",
+          "https://www.qia.qa/en/About/Pages/Sustainability.aspx",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02",
+          "NO_COMPARABLE_DATED_MANDATE_VERSION"
+        ],
+        [
+          "GSI-2020-04-004",
+          "QIA",
+          "QIA investment focus on healthcare and technology during market dislocation",
+          "2020-04-27",
+          "https://holymolly.pages.dev/economy/2020/4/27/qatar-looking-for-investment-opportunities-in-tech-health-ft",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02",
+          "NO_COMPARABLE_DATED_MANDATE_VERSION"
+        ],
+        [
+          "GSI-2020-07-007",
+          "Mubadala",
+          "Masdar executive interview on prospective US renewable acquisitions",
+          "2020-07-02",
+          "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/070220-interview-uaes-masdar-eyes-us-renewable-acquisitions-to-grow-its-14-bil-portfolio",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02",
+          "NO_COMPARABLE_DATED_MANDATE_VERSION"
+        ],
+        [
+          "GSI-2020-AUG-005",
+          "KIA",
+          "Kuwait sovereign fund fiscal transfer / future generations law",
+          "2020-08-20",
+          "https://dev.swfinstitute.org/news?s=Kuwait+Investment+Authority&type=tag",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02",
+          "NO_COMPARABLE_DATED_MANDATE_VERSION"
+        ],
+        [
+          "GSI-2021-JAN-009",
+          "PIF",
+          "2021–2025 strategy; assets target and domestic investment targets",
+          "2021-01-23",
+          "https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/five-year-strategy/",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02",
+          "NO_COMPARABLE_DATED_MANDATE_VERSION"
+        ],
+        [
+          "GSI26M09-006",
+          "QIA",
+          "JPMorgan Asset Management partnership: USD 15bn public equities mandate plus USD 5bn private markets initiative",
+          "2026-09-21",
+          "Not opened",
+          "HISTORICAL_OR_REPORTED_POLICY_NOT_CURRENT_CONFIRMATION",
+          "Current mandate not established; no direct institutional response",
+          "2026-12-02",
+          "NO_COMPARABLE_DATED_MANDATE_VERSION"
+        ]
+      ]
+    },
+    {
+      "sheet": "WP08R-F Public Strategy",
+      "range": "A1:F41",
+      "values": [
+        [
+          "Evidence ID",
+          "Exact actor",
+          "Public strategy statement",
+          "Source URL",
+          "Application boundary",
+          "Review date"
+        ],
+        [
+          "M01",
+          "MGX",
+          "AI stack focus",
+          "https://www.mgx.ae/investment-strategy",
+          "Require AI thesis; not prohibition",
+          "2026-12-04"
+        ],
+        [
+          "M02",
+          "Wren House",
+          "OECD direct infrastructure",
+          "https://www.whinfra.com/our-investment-philosophy/",
+          "Require infrastructure asset fit",
+          "2026-12-04"
+        ],
+        [
+          "M03",
+          "Wren House",
+          "Healthcare infrastructure including hospitals and diagnostics",
+          "https://www.whinfra.com/our-investment-philosophy/community/",
+          "S03 conditional on infrastructure model",
+          "2026-12-04"
+        ],
+        [
+          "M04",
+          "Sanabil Investments",
+          "Global venture growth small buyouts",
+          "https://www.sanabil.com/en/About-Sanabil",
+          "Stage focus; ticket not established",
+          "2026-12-04"
+        ],
+        [
+          "M05",
+          "STV",
+          "MENA AI fund focus",
+          "https://stv.vc/",
+          "Require regional relevance; specific fund not entire manager",
+          "2026-12-04"
+        ],
+        [
+          "M06",
+          "Tenmou",
+          "Bahrain technology angel focus",
+          "https://tenmou.me/about/",
+          "Bahrain connection and stage review",
+          "2026-12-04"
+        ],
+        [
+          "M07",
+          "Investcorp",
+          "ITP European headquartered technology focus",
+          "https://www.investcorp.com/what-we-do/private-equity/private-equity-technology-investment/",
+          "ITP route mismatch if US headquartered; other vehicles retained",
+          "2026-12-04"
+        ],
+        [
+          "M08",
+          "Jadwa Investment",
+          "GCC PE and developed market partner opportunities",
+          "https://www.jadwa.com/en/private-equity",
+          "International partner route conditional",
+          "2026-12-04"
+        ],
+        [
+          "M09",
+          "Fajr Capital",
+          "Middle East growth sectors",
+          "https://fajrcapital.com/private-equity",
+          "UK target regional nexus unknown",
+          "2026-12-04"
+        ],
+        [
+          "M10",
+          "OIA",
+          "Future Generations Fund international arm",
+          "https://oia.gov.om/en//our-investments/future-generation-fund",
+          "International route; ticket unknown",
+          "2026-12-04"
+        ],
+        [
+          "M11",
+          "PIF",
+          "2026–2030 strategy includes global partnerships",
+          "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/chaired-by-hrh-crown-prince-pif-board-of-directors-approves-pif-2026-2030-strategy/",
+          "Domestic focus not global prohibition",
+          "2026-12-04"
+        ],
+        [
+          "M12",
+          "OIA",
+          "FFO Templewater targets $15–40m and Oman operations or JV",
+          "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "S06 $100m outside stated vehicle target; not parent exclusion",
+          "2026-12-04"
+        ],
+        [
+          "M13",
+          "QIA",
+          "Direct and external fund investment routes",
+          "https://qia.qa/en/how-we-invest/Pages/default.aspx",
+          "Fund route supported in principle",
+          "2026-12-04"
+        ],
+        [
+          "M14",
+          "ADIA",
+          "Private equity and external investment relationships",
+          "https://www.adia.ae/en/investments/private-equity",
+          "Specific ticket and stage unknown",
+          "2026-12-04"
+        ],
+        [
+          "M15",
+          "Mumtalakat",
+          "Globally diversified portfolio",
+          "https://www.mumtalakat.bh/what-we-do/investment-approach",
+          "No scenario-specific prohibition established",
+          "2026-12-04"
+        ],
+        [
+          "M16",
+          "BlueFive Capital",
+          "PE across Europe US Middle East Asia; majority/significant minority",
+          "https://bluefivecapital.com/en",
+          "Check control and board requirements; venture fit unknown",
+          "2026-12-04"
+        ],
+        [
+          "M17",
+          "Rasmal Ventures",
+          "Regional presence and selected international markets",
+          "https://www.rasmalventures.com/public/en/about",
+          "Check vehicle geography; no blanket US prohibition",
+          "2026-12-04"
+        ],
+        [
+          "M18",
+          "Shorooq",
+          "Global AI fund and venture platform",
+          "https://www.shorooq.com/what-we-do/equity-venture-capital",
+          "AI fund route conditional on thesis",
+          "2026-12-04"
+        ],
+        [
+          "M19",
+          "Masdar",
+          "Spain renewable portfolio transaction announced",
+          "https://www.repsol.com/en/press-room/press-releases/2026/repsol-masdar-partner-849-million-renewables-portfolio-spain/index.cshtml",
+          "S01 corroboration; not new availability",
+          "2026-12-04"
+        ],
+        [
+          "M20",
+          "Sanabil Investments",
+          "Local direct strategy active minority; external funds",
+          "https://www.sanabil.com/en/faq/",
+          "Local restriction not global restriction",
+          "2026-12-04"
+        ]
+      ]
+    },
+    {
+      "sheet": "WP09R-B Mandate Evidence",
+      "range": "A1:G49",
+      "values": [
+        [
+          "Reference",
+          "Actor",
+          "Statement",
+          "Statement date",
+          "Source",
+          "Gate",
+          "Limitation"
+        ],
+        [
+          "V1.3_EXCLUSIONS-002",
+          "UAE government",
+          "Greece €15bn intention",
+          "2026-10-22",
+          "https://www.mediaoffice.abudhabi/en/economy/on-sidelines-of-crown-prince-of-abu-dhabis-visit-uae-announces-intention-to-invest-additional-15-billion-in-greece-to-strengthen-economic-and-strategic-partnership/",
+          "HISTORICAL_STATEMENT",
+          "Current mandate not established; no direct institutional response"
+        ],
+        [
+          "GSI-2020-007",
+          "QIA",
+          "January hydrocarbon-investment policy",
+          "2020-01",
+          "https://www.qia.qa/en/About/Pages/Sustainability.aspx",
+          "HISTORICAL_STATEMENT",
+          "Current mandate not established; no direct institutional response"
+        ],
+        [
+          "GSI-2020-04-004",
+          "QIA",
+          "QIA investment focus on healthcare and technology during market dislocation",
+          "2020-04-27",
+          "https://holymolly.pages.dev/economy/2020/4/27/qatar-looking-for-investment-opportunities-in-tech-health-ft",
+          "HISTORICAL_STATEMENT",
+          "Current mandate not established; no direct institutional response"
+        ],
+        [
+          "GSI-2020-07-007",
+          "Mubadala",
+          "Masdar executive interview on prospective US renewable acquisitions",
+          "2020-07-02",
+          "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/070220-interview-uaes-masdar-eyes-us-renewable-acquisitions-to-grow-its-14-bil-portfolio",
+          "HISTORICAL_STATEMENT",
+          "Current mandate not established; no direct institutional response"
+        ],
+        [
+          "GSI-2020-AUG-005",
+          "KIA",
+          "Kuwait sovereign fund fiscal transfer / future generations law",
+          "2020-08-20",
+          "https://dev.swfinstitute.org/news?s=Kuwait+Investment+Authority&type=tag",
+          "HISTORICAL_STATEMENT",
+          "Current mandate not established; no direct institutional response"
+        ],
+        [
+          "GSI-2021-JAN-009",
+          "PIF",
+          "2021–2025 strategy; assets target and domestic investment targets",
+          "2021-01-23",
+          "https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/five-year-strategy/",
+          "HISTORICAL_STATEMENT",
+          "Current mandate not established; no direct institutional response"
+        ],
+        [
+          "GSI26M09-006",
+          "QIA",
+          "JPMorgan Asset Management partnership: USD 15bn public equities mandate plus USD 5bn private markets initiative",
+          "2026-09-21",
+          "Not opened",
+          "HISTORICAL_STATEMENT",
+          "Current mandate not established; no direct institutional response"
+        ],
+        [
+          "M01",
+          "MGX",
+          "AI stack focus",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.mgx.ae/investment-strategy",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Require AI thesis; not prohibition"
+        ],
+        [
+          "M02",
+          "Wren House",
+          "OECD direct infrastructure",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.whinfra.com/our-investment-philosophy/",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Require infrastructure asset fit"
+        ],
+        [
+          "M03",
+          "Wren House",
+          "Healthcare infrastructure including hospitals and diagnostics",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.whinfra.com/our-investment-philosophy/community/",
+          "RECORDED_PUBLIC_STRATEGY",
+          "S03 conditional on infrastructure model"
+        ],
+        [
+          "M04",
+          "Sanabil Investments",
+          "Global venture growth small buyouts",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.sanabil.com/en/About-Sanabil",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Stage focus; ticket not established"
+        ],
+        [
+          "M05",
+          "STV",
+          "MENA AI fund focus",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://stv.vc/",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Require regional relevance; specific fund not entire manager"
+        ],
+        [
+          "M06",
+          "Tenmou",
+          "Bahrain technology angel focus",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://tenmou.me/about/",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Bahrain connection and stage review"
+        ],
+        [
+          "M07",
+          "Investcorp",
+          "ITP European headquartered technology focus",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.investcorp.com/what-we-do/private-equity/private-equity-technology-investment/",
+          "RECORDED_PUBLIC_STRATEGY",
+          "ITP route mismatch if US headquartered; other vehicles retained"
+        ],
+        [
+          "M08",
+          "Jadwa Investment",
+          "GCC PE and developed market partner opportunities",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.jadwa.com/en/private-equity",
+          "RECORDED_PUBLIC_STRATEGY",
+          "International partner route conditional"
+        ],
+        [
+          "M09",
+          "Fajr Capital",
+          "Middle East growth sectors",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://fajrcapital.com/private-equity",
+          "RECORDED_PUBLIC_STRATEGY",
+          "UK target regional nexus unknown"
+        ],
+        [
+          "M10",
+          "OIA",
+          "Future Generations Fund international arm",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://oia.gov.om/en//our-investments/future-generation-fund",
+          "RECORDED_PUBLIC_STRATEGY",
+          "International route; ticket unknown"
+        ],
+        [
+          "M11",
+          "PIF",
+          "2026–2030 strategy includes global partnerships",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/chaired-by-hrh-crown-prince-pif-board-of-directors-approves-pif-2026-2030-strategy/",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Domestic focus not global prohibition"
+        ],
+        [
+          "M12",
+          "OIA",
+          "FFO Templewater targets $15–40m and Oman operations or JV",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "RECORDED_PUBLIC_STRATEGY",
+          "S06 $100m outside stated vehicle target; not parent exclusion"
+        ],
+        [
+          "M13",
+          "QIA",
+          "Direct and external fund investment routes",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://qia.qa/en/how-we-invest/Pages/default.aspx",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Fund route supported in principle"
+        ],
+        [
+          "M14",
+          "ADIA",
+          "Private equity and external investment relationships",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.adia.ae/en/investments/private-equity",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Specific ticket and stage unknown"
+        ],
+        [
+          "M15",
+          "Mumtalakat",
+          "Globally diversified portfolio",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.mumtalakat.bh/what-we-do/investment-approach",
+          "RECORDED_PUBLIC_STRATEGY",
+          "No scenario-specific prohibition established"
+        ],
+        [
+          "M16",
+          "BlueFive Capital",
+          "PE across Europe US Middle East Asia; majority/significant minority",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://bluefivecapital.com/en",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Check control and board requirements; venture fit unknown"
+        ],
+        [
+          "M17",
+          "Rasmal Ventures",
+          "Regional presence and selected international markets",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.rasmalventures.com/public/en/about",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Check vehicle geography; no blanket US prohibition"
+        ],
+        [
+          "M18",
+          "Shorooq",
+          "Global AI fund and venture platform",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.shorooq.com/what-we-do/equity-venture-capital",
+          "RECORDED_PUBLIC_STRATEGY",
+          "AI fund route conditional on thesis"
+        ],
+        [
+          "M19",
+          "Masdar",
+          "Spain renewable portfolio transaction announced",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.repsol.com/en/press-room/press-releases/2026/repsol-masdar-partner-849-million-renewables-portfolio-spain/index.cshtml",
+          "RECORDED_PUBLIC_STRATEGY",
+          "S01 corroboration; not new availability"
+        ],
+        [
+          "M20",
+          "Sanabil Investments",
+          "Local direct strategy active minority; external funds",
+          "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "https://www.sanabil.com/en/faq/",
+          "RECORDED_PUBLIC_STRATEGY",
+          "Local restriction not global restriction"
+        ],
+        [
+          "PIF-TRANSITION",
+          "PIF",
+          "2021–2025 to 2026–2030: sustained value creation and efficiency emphasis",
+          "2021-01-23; 2026 strategy period",
+          "https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/five-year-strategy/ ; https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/chaired-by-hrh-crown-prince-pif-board-of-directors-approves-pif-2026-2030-strategy/",
+          "PUBLIC_STRATEGY_TRANSITION_RECORDED",
+          "Not a binding deal mandate; exact current publication date/source revalidation required"
+        ]
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "actor": "UAE government",
+      "evidence": [
+        {
+          "id": "V1.3_EXCLUSIONS-002",
+          "statement": "Greece €15bn intention",
+          "date": "2026-10-22",
+          "source": "https://www.mediaoffice.abudhabi/en/economy/on-sidelines-of-crown-prince-of-abu-dhabis-visit-uae-announces-intention-to-invest-additional-15-billion-in-greece-to-strengthen-economic-and-strategic-partnership/",
+          "gate": "HISTORICAL_STATEMENT",
+          "limitation": "Current mandate not established; no direct institutional response"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "QIA",
+      "evidence": [
+        {
+          "id": "GSI-2020-007",
+          "statement": "January hydrocarbon-investment policy",
+          "date": "2020-01",
+          "source": "https://www.qia.qa/en/About/Pages/Sustainability.aspx",
+          "gate": "HISTORICAL_STATEMENT",
+          "limitation": "Current mandate not established; no direct institutional response"
+        },
+        {
+          "id": "GSI-2020-04-004",
+          "statement": "QIA investment focus on healthcare and technology during market dislocation",
+          "date": "2020-04-27",
+          "source": "https://holymolly.pages.dev/economy/2020/4/27/qatar-looking-for-investment-opportunities-in-tech-health-ft",
+          "gate": "HISTORICAL_STATEMENT",
+          "limitation": "Current mandate not established; no direct institutional response"
+        },
+        {
+          "id": "GSI26M09-006",
+          "statement": "JPMorgan Asset Management partnership: USD 15bn public equities mandate plus USD 5bn private markets initiative",
+          "date": "2026-09-21",
+          "source": "Not opened",
+          "gate": "HISTORICAL_STATEMENT",
+          "limitation": "Current mandate not established; no direct institutional response"
+        },
+        {
+          "id": "M13",
+          "statement": "Direct and external fund investment routes",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://qia.qa/en/how-we-invest/Pages/default.aspx",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Fund route supported in principle"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Mubadala",
+      "evidence": [
+        {
+          "id": "GSI-2020-07-007",
+          "statement": "Masdar executive interview on prospective US renewable acquisitions",
+          "date": "2020-07-02",
+          "source": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/070220-interview-uaes-masdar-eyes-us-renewable-acquisitions-to-grow-its-14-bil-portfolio",
+          "gate": "HISTORICAL_STATEMENT",
+          "limitation": "Current mandate not established; no direct institutional response"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "KIA",
+      "evidence": [
+        {
+          "id": "GSI-2020-AUG-005",
+          "statement": "Kuwait sovereign fund fiscal transfer / future generations law",
+          "date": "2020-08-20",
+          "source": "https://dev.swfinstitute.org/news?s=Kuwait+Investment+Authority&type=tag",
+          "gate": "HISTORICAL_STATEMENT",
+          "limitation": "Current mandate not established; no direct institutional response"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "PIF",
+      "evidence": [
+        {
+          "id": "GSI-2021-JAN-009",
+          "statement": "2021–2025 strategy; assets target and domestic investment targets",
+          "date": "2021-01-23",
+          "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/five-year-strategy/",
+          "gate": "HISTORICAL_STATEMENT",
+          "limitation": "Current mandate not established; no direct institutional response"
+        },
+        {
+          "id": "M11",
+          "statement": "2026–2030 strategy includes global partnerships",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/chaired-by-hrh-crown-prince-pif-board-of-directors-approves-pif-2026-2030-strategy/",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Domestic focus not global prohibition"
+        },
+        {
+          "id": "PIF-TRANSITION",
+          "statement": "2021–2025 to 2026–2030: sustained value creation and efficiency emphasis",
+          "date": "2021-01-23; 2026 strategy period",
+          "source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/five-year-strategy/ ; https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/chaired-by-hrh-crown-prince-pif-board-of-directors-approves-pif-2026-2030-strategy/",
+          "gate": "PUBLIC_STRATEGY_TRANSITION_RECORDED",
+          "limitation": "Not a binding deal mandate; exact current publication date/source revalidation required"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "MGX",
+      "evidence": [
+        {
+          "id": "M01",
+          "statement": "AI stack focus",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.mgx.ae/investment-strategy",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Require AI thesis; not prohibition"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Wren House",
+      "evidence": [
+        {
+          "id": "M02",
+          "statement": "OECD direct infrastructure",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.whinfra.com/our-investment-philosophy/",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Require infrastructure asset fit"
+        },
+        {
+          "id": "M03",
+          "statement": "Healthcare infrastructure including hospitals and diagnostics",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.whinfra.com/our-investment-philosophy/community/",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "S03 conditional on infrastructure model"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Sanabil Investments",
+      "evidence": [
+        {
+          "id": "M04",
+          "statement": "Global venture growth small buyouts",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.sanabil.com/en/About-Sanabil",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Stage focus; ticket not established"
+        },
+        {
+          "id": "M20",
+          "statement": "Local direct strategy active minority; external funds",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.sanabil.com/en/faq/",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Local restriction not global restriction"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "STV",
+      "evidence": [
+        {
+          "id": "M05",
+          "statement": "MENA AI fund focus",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://stv.vc/",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Require regional relevance; specific fund not entire manager"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Tenmou",
+      "evidence": [
+        {
+          "id": "M06",
+          "statement": "Bahrain technology angel focus",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://tenmou.me/about/",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Bahrain connection and stage review"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Investcorp",
+      "evidence": [
+        {
+          "id": "M07",
+          "statement": "ITP European headquartered technology focus",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.investcorp.com/what-we-do/private-equity/private-equity-technology-investment/",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "ITP route mismatch if US headquartered; other vehicles retained"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Jadwa Investment",
+      "evidence": [
+        {
+          "id": "M08",
+          "statement": "GCC PE and developed market partner opportunities",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.jadwa.com/en/private-equity",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "International partner route conditional"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Fajr Capital",
+      "evidence": [
+        {
+          "id": "M09",
+          "statement": "Middle East growth sectors",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://fajrcapital.com/private-equity",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "UK target regional nexus unknown"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "OIA",
+      "evidence": [
+        {
+          "id": "M10",
+          "statement": "Future Generations Fund international arm",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://oia.gov.om/en//our-investments/future-generation-fund",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "International route; ticket unknown"
+        },
+        {
+          "id": "M12",
+          "statement": "FFO Templewater targets $15–40m and Oman operations or JV",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "S06 $100m outside stated vehicle target; not parent exclusion"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "ADIA",
+      "evidence": [
+        {
+          "id": "M14",
+          "statement": "Private equity and external investment relationships",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.adia.ae/en/investments/private-equity",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Specific ticket and stage unknown"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Mumtalakat",
+      "evidence": [
+        {
+          "id": "M15",
+          "statement": "Globally diversified portfolio",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.mumtalakat.bh/what-we-do/investment-approach",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "No scenario-specific prohibition established"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "BlueFive Capital",
+      "evidence": [
+        {
+          "id": "M16",
+          "statement": "PE across Europe US Middle East Asia; majority/significant minority",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://bluefivecapital.com/en",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Check control and board requirements; venture fit unknown"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Rasmal Ventures",
+      "evidence": [
+        {
+          "id": "M17",
+          "statement": "Regional presence and selected international markets",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.rasmalventures.com/public/en/about",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "Check vehicle geography; no blanket US prohibition"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Shorooq",
+      "evidence": [
+        {
+          "id": "M18",
+          "statement": "Global AI fund and venture platform",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.shorooq.com/what-we-do/equity-venture-capital",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "AI fund route conditional on thesis"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "actor": "Masdar",
+      "evidence": [
+        {
+          "id": "M19",
+          "statement": "Spain renewable portfolio transaction announced",
+          "date": "NOT_ESTABLISHED; reviewed 2026-12-04",
+          "source": "https://www.repsol.com/en/press-room/press-releases/2026/repsol-masdar-partner-849-million-renewables-portfolio-spain/index.cshtml",
+          "gate": "RECORDED_PUBLIC_STRATEGY",
+          "limitation": "S01 corroboration; not new availability"
+        }
+      ],
+      "current_appetite": "NOT_ESTABLISHED",
+      "current_ticket": "NOT_ESTABLISHED",
+      "explicit_exclusions": "NOT_ESTABLISHED",
+      "decision_grade": false
+    }
+  ],
+  "qa": {
+    "unique_evidence": 28,
+    "actors": 20,
+    "public_strategy": 20,
+    "historical": 7,
+    "transition": 1
+  },
+  "limitations": [
+    "No source reopened; dates and statements preserved as recorded",
+    "Actor labels not legal entity resolution",
+    "Masdar M19 is transaction evidence, not mandate",
+    "OIA M12 vehicle-specific ticket not parent range",
+    "CA005 Repeat Mandates concerns legal advisers, excluded from investment mandate register"
+  ]
+}
