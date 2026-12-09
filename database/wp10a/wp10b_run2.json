@@ -1,0 +1,93 @@
+{
+  "status": "CLOSED_BOUNDED_PUBLIC_STRATEGY_REVIEW",
+  "profiles": [
+    {
+      "actor": "Sanabil",
+      "source": "https://www.sanabil.com/en/faq/",
+      "scope": "Active minority private investments; no direct Saudi listed equity, Saudi private placements, Saudi private equity auctions or direct Saudi real estate; no placement agents for fund investments",
+      "ticket_usd_millions": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "reviewed": "2026-12-09",
+      "appetite": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "decision_grade": false
+    },
+    {
+      "actor": "MGX",
+      "source": "https://www.mgx.ae/investment-strategy",
+      "scope": "AI stack; approximately 70% North America allocation, remainder UAE Western Europe selected APAC; allocation not eligibility",
+      "ticket_usd_millions": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "reviewed": "2026-12-09",
+      "appetite": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "decision_grade": false
+    },
+    {
+      "actor": "Wren House",
+      "source": "https://www.whinfra.com/our-investment-philosophy/",
+      "scope": "Direct OECD infrastructure focus; energy transition, natural systems, community, mobility, digital",
+      "ticket_usd_millions": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "reviewed": "2026-12-09",
+      "appetite": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "decision_grade": false
+    },
+    {
+      "actor": "QIA",
+      "source": "https://www.qia.qa/en/About/Pages/Sustainability.aspx",
+      "scope": "January 2020 no new hydrocarbon investments announcement remains on public sustainability page; scope and exceptions not established",
+      "ticket_usd_millions": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "reviewed": "2026-12-09",
+      "appetite": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "decision_grade": false
+    },
+    {
+      "actor": "Future Fund Oman",
+      "source": "https://oia.gov.om/en/our-investments/future-fund-oman",
+      "scope": "Direct local projects exclude oil, gas and real estate; Oman economic development",
+      "ticket_usd_millions": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "reviewed": "2026-12-09",
+      "appetite": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "decision_grade": false
+    },
+    {
+      "actor": "IDG Oman Sustainable Fund",
+      "source": "https://oia.gov.om/en/our-investments/future-fund-oman",
+      "scope": "Oman deployment; advanced manufacturing and cleantech",
+      "ticket_usd_millions": [
+        30,
+        60
+      ],
+      "reviewed": "2026-12-09",
+      "appetite": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "decision_grade": false
+    },
+    {
+      "actor": "eWTP Oman Sustainable Fund",
+      "source": "https://oia.gov.om/en/our-investments/future-fund-oman",
+      "scope": "Oman deployment; digital infrastructure, manufacturing, renewables, tourism, agriculture",
+      "ticket_usd_millions": [
+        10,
+        30
+      ],
+      "reviewed": "2026-12-09",
+      "appetite": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "decision_grade": false
+    },
+    {
+      "actor": "Templewater Oman Localization Fund",
+      "source": "https://oia.gov.om/en/our-investments/future-fund-oman",
+      "scope": "Oman operations or JV; industrial localisation",
+      "ticket_usd_millions": [
+        15,
+        40
+      ],
+      "reviewed": "2026-12-09",
+      "appetite": "PUBLIC_INFORMATION_NOT_VERIFIABLE_WITHIN_REVIEW",
+      "decision_grade": false
+    }
+  ],
+  "limitations": [
+    "No direct institutional confirmation",
+    "No exhaustive subsidiary coverage",
+    "No automatic exclusion or parent inheritance",
+    "Matching engine integration outstanding",
+    "Run 1 source verification not independently repeated"
+  ]
+}
