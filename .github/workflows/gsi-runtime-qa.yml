@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - run: node --test lib/gsi/account-service.test.mjs lib/gsi/assessment-service.test.mjs
       - run: npm run build
       - name: Production internal route denial
         run: |
@@ -43,8 +44,13 @@ jobs:
           mkdir -p database/wp09rc/signals
           trap 'rm -f database/wp09rc/signals/ci-fixture.json' EXIT
           node -e 'const s={kind:"transaction",entity_id:"CI_TEST",event_id:"CI_TEST",field:"status",status:"SIGNED",source_url:"https://example.com",publication_date:"2026-12-09",identity_status:"RESOLVED",material:true};require("fs").writeFileSync("database/wp09rc/signals/ci-fixture.json",JSON.stringify([s,s]))'
-          npm run dev -- --hostname 127.0.0.1 --port 3102 > /tmp/gsi-browser.log 2>&1 &
+          mkdir -p /tmp/gsi-browser-app
+          git archive HEAD | tar -x -C /tmp/gsi-browser-app
+          cp database/wp09rc/signals/ci-fixture.json /tmp/gsi-browser-app/database/wp09rc/signals/ci-fixture.json 2>/dev/null || { mkdir -p /tmp/gsi-browser-app/database/wp09rc/signals; cp database/wp09rc/signals/ci-fixture.json /tmp/gsi-browser-app/database/wp09rc/signals/; }
+          ln -s "$PWD/node_modules" /tmp/gsi-browser-app/node_modules
+          (cd /tmp/gsi-browser-app && npm run dev -- --hostname 127.0.0.1 --port 3102) > /tmp/gsi-browser.log 2>&1 &
           for i in $(seq 1 60); do curl -s http://127.0.0.1:3102/internal >/dev/null && break; sleep 2; done
+          curl -s -o /dev/null http://127.0.0.1:3102/internal || { cat /tmp/gsi-browser.log; exit 1; }
           node --input-type=module <<'JS'
           import {chromium} from "playwright";
           import assert from "node:assert/strict";
