@@ -7,9 +7,9 @@ function compatibility(c,r){
  const mandate=(c.documentedMandates??[]).some(m=>norm(m.investing_entity)===norm(r.investing_entity)&&m.source_url&&m.as_of&&m.sectors?.some(x=>requested.includes(x)))?"DOCUMENTED_MATCH":"UNKNOWN";
  const type=norm(r.event_type);const instrument=/loan|debt|credit/.test(type)?"DEBT":/equity|stake|share|acquisition/.test(type)?"EQUITY":/fund.commitment|lp.commitment/.test(type)?"FUND_COMMITMENT":"UNKNOWN";
  const instrument_fit=!c.instrument?"NOT_REQUESTED":instrument==="UNKNOWN"?"UNKNOWN":instrument===c.instrument?"HISTORICAL_MATCH":"HISTORICAL_DIFFERENCE";
- const amount=Number(r.investor_amount_millions||r.investor_specific_amount),scope=norm(r.amount_scope),basis=norm(r.amount_basis);
- const attributable=Number.isFinite(amount)&&amount>0&&/investor.specific|individual.commitment|individual.allocation/.test(scope+" "+basis)&&!/unsplit|unattributed|headline|total.deal|unknown|undisclosed/.test(scope+" "+basis);
- const ticket=!c.amount_millions?"NOT_REQUESTED":!attributable||norm(c.currency)!==norm(r.currency)?"UNKNOWN":amount>=c.amount_millions?"HISTORICAL_TICKET_AT_LEAST_REQUEST":"HISTORICAL_TICKET_BELOW_REQUEST";
+ const amount=Number(r.investor_amount_millions),scope=norm(r.amount_scope),basis=norm(r.amount_basis);
+ const attributable=Number.isFinite(amount)&&amount>0&&/investor.specific|individual.commitment|individual.allocation/.test(scope+" "+basis)&&!/unsplit|unattributed|headline|total.deal|unknown|undisclosed|disposal|sale.proceeds|seller.consideration|ceiling|up to|non.binding|estimated|not.new.capital/.test(scope+" "+basis);
+ const ticket=!(Number.isFinite(c.amount_millions)&&c.amount_millions>0)?"NOT_REQUESTED":!attributable||!norm(c.currency)||norm(c.currency)!==norm(r.currency)?"UNKNOWN":amount>=c.amount_millions?"HISTORICAL_TICKET_AT_LEAST_REQUEST":"HISTORICAL_TICKET_BELOW_REQUEST";
  return {sector,tags,mandate,instrument,instrument_fit,ticket,historical_amount:attributable?amount:null,currency:attributable?r.currency:null,stage_fit:"UNKNOWN",current_appetite:"UNKNOWN",decision_grade:false};
 }
 export {sectors,compatibility};
