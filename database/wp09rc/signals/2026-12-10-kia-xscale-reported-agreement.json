@@ -1,0 +1,39 @@
+{
+  "observed_date": "2026-12-10",
+  "publication_date": "2026-11-27",
+  "parent": "KIA",
+  "vehicle": "Wren House Infrastructure Management",
+  "target": "European Equinix xScale JV",
+  "related_master_id": "GSI26B03-005",
+  "prior_state": "RUMORED_ACQUISITION",
+  "state": "REPORTED_AGREEMENT_PRIMARY_PENDING",
+  "seller": "GIC",
+  "stake_pct": 80,
+  "retained_partner": "Equinix",
+  "retained_stake_pct": 20,
+  "expected_close": "2027-Q1",
+  "geographies": [
+    "Ireland",
+    "Germany",
+    "United Kingdom",
+    "France"
+  ],
+  "reported_price_eur": 700000000,
+  "price_status": "Earlier September media estimate not confirmed transaction consideration",
+  "capital_committed": null,
+  "capital_funded": null,
+  "capital_deployed": null,
+  "revenue": null,
+  "ebitda": null,
+  "cash_flow": null,
+  "debt": null,
+  "valuation": null,
+  "source_urls": [
+    "https://www.datacenterdynamics.com/en/news/kuwait-wealth-fund-backed-investment-firm-purchases-gics-majority-stake-in-xscale/",
+    "https://www.dcmarketinsights.com/news/wren-house-takes-gics-80-of-equinixs-first-xscale-jv-for-about-eur700m-2x-book-pure-dc-bids-are-next"
+  ],
+  "primary_url": "https://www.whinfra.com/wren-house-infrastructure-management-acquires-an-80-interest-in-a-joint-venture-with-equinix/",
+  "primary_access": "INACCESSIBLE",
+  "contradiction": "Headlines imply completion but expected closing Q1 2027; no completion or funding established",
+  "qa": "PENDING_NOT_DECISION_GRADE"
+}
