@@ -1,0 +1,33 @@
+{
+  "observed_date": "2026-12-10",
+  "publication_date": "2026-12-07",
+  "type": "EXTERNAL_ASSET_MANAGEMENT_MANDATE",
+  "prior_state": "NOT_FOUND_IN_CURRENT_MASTER_LEDGER_OR_SIGNAL_REGISTER",
+  "state": "SIGNED",
+  "manager": "Mubadala Capital",
+  "parent": "Mubadala Investment Company",
+  "capital_provider": "Erth Zayed Philanthropies",
+  "instrument": "Separately managed account",
+  "mandate_usd": 500000000,
+  "sovereign_own_capital": null,
+  "capital_funded": null,
+  "capital_deployed": null,
+  "strategies": [
+    "credit",
+    "solutions"
+  ],
+  "geographies": null,
+  "stake": null,
+  "valuation": null,
+  "revenue": null,
+  "ebitda": null,
+  "cash_flow": null,
+  "debt": null,
+  "co_investors": null,
+  "source_url": "https://www.mediaoffice.abudhabi/en/community/theyab-bin-mohamed-bin-zayed-witnesses-signing-of-investment-partnership-between-erth-zayed-philanthropies-and-mubadala-capital/",
+  "secondary_source": "https://www.wam.ae/en/article/c3mriov-theyab-bin-mohamed-bin-zayed-witnesses-signing",
+  "independent_corroboration": "NOT_ESTABLISHED_SHARED_ANNOUNCEMENT",
+  "qa": "PENDING_NOT_DECISION_GRADE",
+  "materiality": "New third-party private markets mandate; not sovereign balance-sheet deployment",
+  "verification": "Confirm funding, deployment and exact contracting legal entity; no existing IDs altered."
+}
