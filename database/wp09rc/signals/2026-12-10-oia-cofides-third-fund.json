@@ -1,0 +1,34 @@
+{
+  "publication_date": "2026-12-05",
+  "observed_date": "2026-12-10",
+  "parent": "OIA",
+  "vehicle": null,
+  "target": "Third Spain Oman Private Equity Fund",
+  "prior_state": "Not found in master or ledger under COFIDES/OIA",
+  "state": "SIGNED_FORMATION_AGREEMENT_REPORTED_OFFICIAL_LAUNCH",
+  "currency": "EUR",
+  "target_fund_size": 204000000,
+  "investor_specific_amount": null,
+  "capital_funded": null,
+  "capital_deployed": null,
+  "co_investors": [
+    "COFIDES"
+  ],
+  "geographies": [
+    "Spain",
+    "Oman"
+  ],
+  "instrument": "Private equity fund",
+  "stake": null,
+  "valuation": null,
+  "revenue": null,
+  "ebitda": null,
+  "cash_flow": null,
+  "debt": null,
+  "source_urls": [
+    "https://www.oia.gov.om/en/media-center/news",
+    "https://cdn-7.timesofoman.com/article/179961-oman-spain-launch-third-investment-fund-worth-omr863-million"
+  ],
+  "verification": "Confirm legal vehicle, partner commitments, first close and funding; secondary coverage may derive from same announcement.",
+  "qa": "PENDING_NOT_DECISION_GRADE"
+}
