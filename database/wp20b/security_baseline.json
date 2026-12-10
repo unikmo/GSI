@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "Internal research preview and future multi-tenant client service",
+  "verified": {
+    "internal_layout": "Bearer token required via previewAllowed; timing-safe comparison; production disabled",
+    "preview_routes": "App routes are nested under internal layout; route handlers not identified in inspected tree",
+    "production_routes": "CI checks production 404 for internal routes",
+    "identity_service": "Verified issuer/subject required; hashed random session token; one-hour expiry; revocation and active-account check",
+    "authorization": "Role-based grants and organisation boundary checks",
+    "client_assessments": "Private pending-review records; orgId server-derived; allowlisted approved projection; audit events",
+    "data_storage": "In-memory test doubles inspected; production persistence and database RLS not verified",
+    "secrets": "No secrets inspected or copied"
+  },
+  "known_gaps": [
+    "No production identity provider binding verified",
+    "No production database adapter or Supabase RLS proof",
+    "No tenant-isolation integration test against production database",
+    "No rate limiting or abuse monitoring verified",
+    "No encrypted backup/restore test",
+    "No security headers or CSP review",
+    "Client thesis UI currently uses GET query parameters and explicitly prohibits confidential input",
+    "Internal research preview token is shared environment secret, not per-user identity",
+    "No independent penetration test"
+  ],
+  "release_gate": {
+    "production_client_access": false,
+    "internal_research_preview_only": true,
+    "required_before_client_pilot": [
+      "OIDC/SAML provider integration and MFA policy",
+      "Persistent session store with revocation",
+      "Database RLS and cross-tenant integration tests",
+      "POST-only confidential thesis submission; no URL/log leakage",
+      "Audit retention and admin review",
+      "Rate limiting and security headers",
+      "Backup restore and incident response exercise",
+      "Independent security review"
+    ]
+  },
+  "status": "INTERNAL_PREVIEW_GUARDED_NOT_PRODUCTION_CERTIFIED"
+}
