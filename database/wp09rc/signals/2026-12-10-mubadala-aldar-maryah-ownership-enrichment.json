@@ -1,0 +1,40 @@
+{
+  "parent": "Mubadala Investment Company",
+  "partner": "Aldar",
+  "target": "Al Maryah Island expansion",
+  "related_signal": "2026-12-10-mubadala-aldar-maryah-expansion.json",
+  "prior_state": "ANNOUNCED; stake and vehicle unknown in staged record",
+  "state": "ANNOUNCED; existing JV ownership officially disclosed; development start planned 2027",
+  "publication_date": "2026-12-07",
+  "observed_date": "2026-12-10",
+  "original_jv_announcement_date": "2025-12-08",
+  "vehicle": null,
+  "vehicle_description": "Mubadala/Aldar development joint venture; legal name undisclosed",
+  "mubadala_stake_pct": 40,
+  "aldar_stake_pct": 60,
+  "geography": "Abu Dhabi UAE",
+  "development_value_aed_min": 60000000000,
+  "capital_committed": null,
+  "capital_funded": null,
+  "capital_deployed": null,
+  "revenue": null,
+  "ebitda": null,
+  "cash_flow": null,
+  "debt": null,
+  "valuation": null,
+  "operating_context": {
+    "existing_four_adgm_office_towers_occupancy_pct": 99,
+    "al_maryah_tower_occupancy_pct": 98,
+    "al_maryah_tower_preleased_pct": 86,
+    "one_maryah_place_office_sqm": 98000,
+    "one_maryah_place_expected_open": "2028-H1"
+  },
+  "source_urls": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027",
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-announce-expansion-of-abu-dhabis-financial-district-on-al-maryah-island"
+  ],
+  "evidence_grade": "Official participant disclosure; no independent funding corroboration",
+  "materiality": "Ownership and demand evidence missing from prior staged signal; not a new stake acquisition or newly announced JV",
+  "verification": "Do not multiply development value by ownership to estimate investor commitment; confirm legal entity and funding",
+  "qa": "PENDING_NOT_DECISION_GRADE"
+}
