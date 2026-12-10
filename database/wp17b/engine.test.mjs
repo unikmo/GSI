@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync,readdirSync} from "node:fs";
+import {loadIntegrated,assess,phrase,currentRole} from "./engine.mjs";
+const dir="database/wp09rc/signals";
+const snapshot=loadIntegrated(p=>readFileSync(p,"utf8"),readdirSync(dir).filter(p=>p.endsWith(".json")).map(p=>dir+"/"+p));
+test("real canonical datasets and staged signals",()=>{assert.ok(snapshot.db.records.length>0);assert.ok(snapshot.db.people.length>0);assert.ok(snapshot.db.roles.length>0);assert.ok(snapshot.signals.length>0);assert.equal(snapshot.layers.length,6);});
+test("alias boundary and stale role gates",()=>{assert.equal(phrase("QIAGEN","QIA"),false);assert.equal(currentRole({Role:"CEO 2024","Temporal status":"CURRENT","Source URL as recorded":"https://example.com"}),false);assert.equal(currentRole({Role:"Counsel","Temporal status":"CURRENT","Source URL as recorded":"https://example.com"}),false);});
+test("actual data matching preserves unknowns and exact roles",()=>{const r=assess({terms:["infrastructure","technology","AI"],sectors:["AI_DIGITAL"],currency:"USD",amount_millions:50,limit:10000},snapshot);assert.ok(r.matched>0);const byId=new Map(snapshot.db.records.map(x=>[x.master_record_id,x]));let blanks=0;for(const g of r.shortlist)for(const x of g.records){const raw=byId.get(x.record_id);assert.equal(x.current_appetite,"NOT_ESTABLISHED");if(!String(raw.investor_amount_millions??"").trim()){assert.equal(x.ticket,null);blanks++;}for(const p of x.access.roles)assert.equal(p.institution.toLowerCase(),raw.investing_entity.toLowerCase());assert.equal(x.access.advisers.length,0);assert.equal(x.parent_context.length,0);}assert.ok(blanks>0);});
+test("unsupported thesis returns no capital recommendations",()=>{assert.equal(assess({terms:["zzunsupportedthesiszz"],currency:"USD",amount_millions:50},snapshot).matched,0);});
