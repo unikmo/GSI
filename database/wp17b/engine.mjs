@@ -1,5 +1,6 @@
 import {loadSnapshot} from "../../lib/gsi/snapshot-core.mjs";
 import {corrected} from "../wp09re/corrected_match.mjs";
+import {enrichCommercial} from "../wp13c/commercial.mjs";
 import {accessIntelligence,regionalCoverage} from "../wp17d/access.mjs";
 import {eligibility,exclusion} from "../wp17c/eligibility.mjs";
 import {route} from "../wp17a/integrated_match.mjs";
@@ -22,7 +23,8 @@ export function assess(client,snapshot){
  const professional=accessIntelligence(r.investing_entity,db);
  return {...x,professional,eligibility:eligibility(client,r,x,profiles),ticket:String(r.investor_amount_millions??"").trim()?x.ticket:null,current_appetite:"NOT_ESTABLISHED",parent_context:[],access:{...x.access,roles:professional.roles,parentRoles:[],advisers:[],access:"NOT_ESTABLISHED"},transaction_advisers:x.transaction_advisers,decision_grade:false};});
  return records.length?[{...g,records}]:[];}).slice(0,client.limit??10);
- const commercial=terms.length?route(client,db,layers,()=>({shortlist:[],matched:0})):{customers:[],partnerships:[],accessibility:[],capital:{mandates:[]}};
+ let commercial=terms.length?route(client,db,layers,()=>({shortlist:[],matched:0})):{customers:[],partnerships:[],accessibility:[],capital:{mandates:[]}};
+ commercial=enrichCommercial(client,commercial,signals);
  commercial.capital.mandates=commercial.capital.mandates.filter(m=>!exclusion(client,m.actor,profiles));
  const names=shortlist.map(g=>g.investor);
  const related=s=>names.some(n=>norm(n)===norm(s.parent)||norm(n)===norm(s.vehicle))||terms.some(t=>phrase([s.target,s.claim,s.geography].join(" "),t));
