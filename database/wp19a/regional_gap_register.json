@@ -1,0 +1,134 @@
+{
+  "as_of": "2026-12-10",
+  "master_blob": "3ad274ddedf259a6728e541f235a04e0533c6cfe",
+  "master_rows": 651,
+  "inventory": [
+    {
+      "actor": "Investcorp",
+      "exact_investor_records": [],
+      "mention_records": [
+        {
+          "id": "GSI16M07-001",
+          "investor": "Mubadala Development Company",
+          "target": "Investcorp: 20% stake, 9.99% immediately and the rest after regulatory approval",
+          "source": "https://www.investcorp.com/investcorp-strengthens-shareholder-base-with-agreed-investment-from-mubadala-development-company/ (listed; not opened)",
+          "amount": null
+        },
+        {
+          "id": "GSI14M10-098",
+          "investor": "Bahrain Mumtalakat Holding Company",
+          "target": "PRO Unlimited US: Mumtalakat co-invested in workforce software buyout alongside Investcorp",
+          "source": "https://www.mumtalakat.bh/ar/news-media/press-releases/mumtalakat-to-retain-minority-stake-in-pro-unlimited",
+          "amount": null
+        },
+        {
+          "id": "GSI15M03-099",
+          "investor": "Bahrain Mumtalakat Holding Company",
+          "target": "Nobel Learning Communities US: Mumtalakat co-invested alongside Investcorp in acquisition from Leeds Equity Partners",
+          "source": "https://www.investcorp.com/investcorp-acquires-nobel-learning-communities-a-network-of-176-schools-in-the-us/",
+          "amount": null
+        }
+      ],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Gulf Capital",
+      "exact_investor_records": [],
+      "mention_records": [
+        {
+          "id": "GSI22D12-004",
+          "investor": "Mubadala Petroleum and Petrochemicals Holding / ADNOC",
+          "target": "OMV 24.9% shareholding sale agreement",
+          "source": "https://www.adnoc.ae/media-center/news/2022/12/adnoc-acquires-stake-in-omv",
+          "amount": null
+        },
+        {
+          "id": "GSI23M03-002",
+          "investor": "Kuwait Investment Authority",
+          "target": "Mercedes-Benz Group AG 20 million share secondary disposal",
+          "source": "https://www.marketscreener.com/quote/stock/MERCEDES-BENZ-GROUP-AG-436541/news/Kuwait-s-sovereign-wealth-fund-sells-Mercedes-shares-for-1-4-billion-43365390/",
+          "amount": null
+        }
+      ],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "NBK Capital",
+      "exact_investor_records": [],
+      "mention_records": [],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Waha Capital",
+      "exact_investor_records": [],
+      "mention_records": [],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Jadwa Investment",
+      "exact_investor_records": [],
+      "mention_records": [],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Arcapita",
+      "exact_investor_records": [],
+      "mention_records": [],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Fajr Capital",
+      "exact_investor_records": [],
+      "mention_records": [
+        {
+          "id": "GSI14M10-001",
+          "investor": "Mumtalakat Holding Company (with Fajr Capital and Blackstone Tactical Opportunities funds)",
+          "target": "GEMS Education (emerging markets business covering the Middle East, North Africa and Asia): significant minority stake",
+          "source": "https://www.blackstone.com/news/press/fajr-capital-mumtalakat-and-blackstone-acquire-significant-minority-stake-in-gems-education/ (listed; not opened)",
+          "amount": null
+        }
+      ],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Aliph Capital",
+      "exact_investor_records": [],
+      "mention_records": [],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Shorooq",
+      "exact_investor_records": [],
+      "mention_records": [
+        {
+          "id": "GSI26M02-005",
+          "investor": "Qatar Investment Authority",
+          "target": "Shorooq GCC late-stage growth fund (USD 200m): QIA as backer",
+          "source": "Semafor exclusive (not opened)",
+          "amount": null
+        }
+      ],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Raed Ventures",
+      "exact_investor_records": [],
+      "mention_records": [],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "Global Ventures",
+      "exact_investor_records": [],
+      "mention_records": [],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    },
+    {
+      "actor": "BECO Capital",
+      "exact_investor_records": [],
+      "mention_records": [],
+      "status": "COVERAGE_GAP_NOT_ZERO_ACTIVITY"
+    }
+  ],
+  "policy": "Existing sovereign records are not automatically attributed to regional managers. No new amounts inferred. Separate manager, fund vehicle, LP and target roles.",
+  "verification": "Existing master reconciliation only; external verification not performed"
+}
