@@ -1,5 +1,6 @@
 import {loadSnapshot} from "../../lib/gsi/snapshot-core.mjs";
 import {corrected} from "../wp09re/corrected_match.mjs";
+import {eligibility,exclusion} from "../wp17c/eligibility.mjs";
 import {route} from "../wp17a/integrated_match.mjs";
 const norm=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 export const phrase=(text,term)=>!!norm(term)&&(" "+norm(text)+" ").includes(" "+norm(term)+" ");
@@ -11,14 +12,16 @@ export function assess(client,snapshot){
  const terms=(client.terms??[]).filter(t=>norm(t).length>=3);
  const people=new Map(db.people.map(p=>[p["Person ID"],p]));
  const byId=new Map(db.records.map(r=>[r.master_record_id,r]));
+ const profiles=layers.slice(0,2).flatMap(x=>x.profiles);
  const historical=corrected({...client,limit:10000},db);
  const shortlist=historical.shortlist.flatMap(g=>{
- const records=g.records.filter(x=>{const r=byId.get(x.record_id);return (terms.some(t=>phrase(r.target_or_event,t))||x.fit.sector==="HISTORICAL_MATCH")&&x.geography!=="OUTSIDE_OR_UNKNOWN"&&x.fit.instrument_fit!=="HISTORICAL_DIFFERENCE";}).map(x=>{
+ const records=g.records.filter(x=>{const r=byId.get(x.record_id);return (terms.some(t=>phrase(r.target_or_event,t))||x.fit.sector==="HISTORICAL_MATCH")&&x.geography!=="OUTSIDE_OR_UNKNOWN"&&eligibility(client,r,x,profiles).status!=="EXCLUDED";}).map(x=>{
  const r=byId.get(x.record_id);
  const roles=db.roles.filter(p=>norm(p["Institution label"])===norm(r.investing_entity)&&people.has(p["Person ID"])&&currentRole(p)).map(p=>({person_id:p["Person ID"],name:p.Name,role:p.Role,institution:p["Institution label"],source:p["Source URL as recorded"],temporal_status:p["Temporal status"],authority:"NOT_ESTABLISHED"}));
- return {...x,ticket:String(r.investor_amount_millions??"").trim()?x.ticket:null,current_appetite:"NOT_ESTABLISHED",parent_context:[],access:{...x.access,roles,parentRoles:[],advisers:[],access:"NOT_ESTABLISHED"},transaction_advisers:x.transaction_advisers,decision_grade:false};});
+ return {...x,eligibility:eligibility(client,r,x,profiles),ticket:String(r.investor_amount_millions??"").trim()?x.ticket:null,current_appetite:"NOT_ESTABLISHED",parent_context:[],access:{...x.access,roles,parentRoles:[],advisers:[],access:"NOT_ESTABLISHED"},transaction_advisers:x.transaction_advisers,decision_grade:false};});
  return records.length?[{...g,records}]:[];}).slice(0,client.limit??10);
  const commercial=terms.length?route(client,db,layers,()=>({shortlist:[],matched:0})):{customers:[],partnerships:[],accessibility:[],capital:{mandates:[]}};
+ commercial.capital.mandates=commercial.capital.mandates.filter(m=>!exclusion(client,m.actor,profiles));
  const names=shortlist.map(g=>g.investor);
  const related=s=>names.some(n=>norm(n)===norm(s.parent)||norm(n)===norm(s.vehicle))||terms.some(t=>phrase([s.target,s.claim,s.geography].join(" "),t));
  const timing=signals.flatMap(({path,data})=>(Array.isArray(data)?data:[data]).filter(s=>related(s)&&s.publication_date&&(s.source_urls?.length||s.source_url)).map(s=>({path,publication_date:s.publication_date,target:s.target??null,state:s.state??s.status,source:s.source_urls??[s.source_url],classification:"STAGED_PENDING_QA",decision_grade:false})));
