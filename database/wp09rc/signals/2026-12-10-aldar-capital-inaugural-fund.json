@@ -1,0 +1,39 @@
+{
+  "observed_date": "2026-12-10",
+  "capital_committed": null,
+  "capital_funded": null,
+  "capital_deployed": null,
+  "revenue": null,
+  "ebitda": null,
+  "cash_flow": null,
+  "debt": null,
+  "valuation": null,
+  "stake": null,
+  "qa": "PENDING_NOT_DECISION_GRADE",
+  "parent": "Mubadala Capital",
+  "manager": "Aldar Capital Limited",
+  "partner": "Aldar Properties",
+  "target": "Inaugural UAE real estate fund",
+  "publication_date": "2026-12-08",
+  "state": "ANNOUNCED_AGREED_ANCHOR_COMMITMENTS_PRE_FIRST_CLOSE",
+  "prior_state": "Previously unstaged verification lead",
+  "anchor_commitments_usd": 400000000,
+  "target_fund_size_usd": 1000000000,
+  "seed_assets_agreed_price_usd": 219000000,
+  "seed_assets": [
+    "6 Falak Dubai",
+    "Yas Residential Village Abu Dhabi"
+  ],
+  "seed_asset_state": "TERMS_AGREED_SUBJECT_TO_COMPLETION",
+  "target_asset_count": [
+    12,
+    14
+  ],
+  "geography": "UAE",
+  "source_urls": [
+    "https://www.adx.ae/en/main-market/company-profile/aldar/disclosures",
+    "https://www.zawya.com/en/press-release/aldar-capital-announces-inaugural-real-estate-fund-with-usd-400mln-in-agreed-anchor-commitments-and-terms-agreed-on-two-seed-assets-2857908"
+  ],
+  "evidence_grade": "Exchange disclosure index plus reproduced issuer release; no independent funding evidence",
+  "materiality": "Third-party fundraising and seed asset pipeline, not sovereign capital deployment"
+}
