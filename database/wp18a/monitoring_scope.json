@@ -1,0 +1,61 @@
+{
+  "status": "SCOPE_DEFINED_LIVE_BINDING_UNVERIFIED",
+  "observation_window": {
+    "start": "2026-12-10",
+    "end": "2027-01-09",
+    "target_detection": 0.95,
+    "target_precision": 0.95,
+    "denominator": "Independently reviewed material events from enumerated official sources during window; inaccessible sources separately recorded"
+  },
+  "cohorts": [
+    {
+      "category": "SOVEREIGN",
+      "actors": [
+        "PIF",
+        "Mubadala",
+        "ADIA",
+        "ADQ",
+        "QIA",
+        "KIA",
+        "OIA"
+      ]
+    },
+    {
+      "category": "REGIONAL_PRIVATE_MARKETS",
+      "actors": [
+        "Investcorp",
+        "Gulf Capital",
+        "NBK Capital",
+        "Waha Capital",
+        "Jadwa Investment",
+        "Arcapita",
+        "Fajr Capital",
+        "Aliph Capital",
+        "Shorooq",
+        "Raed Ventures",
+        "Global Ventures",
+        "BECO Capital"
+      ]
+    },
+    {
+      "category": "PORTFOLIO_AND_SUBSIDIARIES",
+      "selection": "Canonical ownership and investment relationships; no inferred control"
+    }
+  ],
+  "source_policy": "Official institution announcements, investee releases, regulator filings; exact source URL and retrieval outcome per check; source enumeration incomplete",
+  "event_types": [
+    "TRANSACTION",
+    "MANDATE",
+    "PERSONNEL",
+    "COMMERCIAL_REQUIREMENT"
+  ],
+  "run_states": [
+    "COMPLETED_WITH_CHANGES",
+    "COMPLETED_NO_CHANGE",
+    "PARTIAL_SOURCE_FAILURE",
+    "FAILED",
+    "NOT_RUN"
+  ],
+  "metrics_status": "NOT_MEASURED",
+  "automation_binding": "GET_ENDPOINT_404"
+}
