@@ -1,0 +1,33 @@
+{
+  "observed_date": "2026-12-10",
+  "capital_committed": null,
+  "capital_funded": null,
+  "capital_deployed": null,
+  "revenue": null,
+  "ebitda": null,
+  "cash_flow": null,
+  "debt": null,
+  "valuation": null,
+  "stake": null,
+  "qa": "PENDING_NOT_DECISION_GRADE",
+  "parent": "OIA",
+  "vehicle": "Oman Food Capital (Nitaj)",
+  "target": "JBS OFC Meats joint venture",
+  "publication_date": "2026-12-03",
+  "state": "COMPLETED_OFFICIAL_CLAIM_FINANCING_AGREEMENTS_SIGNED",
+  "prior_state": "Previously unstaged verification lead",
+  "partner": "JBS",
+  "jbs_equity_investment_usd": 150000000,
+  "lenders": [
+    "Sohar International",
+    "Meethaq Islamic Banking"
+  ],
+  "geography": "Oman; Ibri and Thumrait",
+  "target_annual_capacity_tonnes": 300000,
+  "source_urls": [
+    "https://www.fm.gov.om/en/67159/",
+    "https://timesofoman.com/article/179866-nitaj-concludes-150-million-partnership-deal-with-brazils-jbs-firm-specialised-in-food-investments"
+  ],
+  "evidence_grade": "Official ministry report (English translation) and ONA reporting; independent corroboration not established",
+  "materiality": "Inbound strategic JV completion; USD150m attributable to JBS, not OIA"
+}
