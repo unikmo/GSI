@@ -1,3 +1,4 @@
+import {structures} from "../wp19b/structures.mjs";
 import {regionalLeads} from "../wp19a/regional.mjs";
 import {loadSnapshot} from "../../lib/gsi/snapshot-core.mjs";
 import {corrected} from "../wp09re/corrected_match.mjs";
@@ -34,6 +35,7 @@ export function assess(client,snapshot){
  const timing=signals.flatMap(({path,data})=>(Array.isArray(data)?data:[data]).filter(s=>related(s)&&s.publication_date&&(s.source_urls??[s.source_url]).length&&(s.source_urls??[s.source_url]).every(sourceURL)).map(s=>({path,publication_date:s.publication_date,target:s.target??null,state:s.state??s.status,source:s.source_urls??[s.source_url],classification:"STAGED_PENDING_QA",decision_grade:false})));
  const context=ownership.snapshots.flatMap(s=>s.values.slice(1).filter(row=>names.some(n=>row.some(v=>norm(v)===norm(n)))).map(row=>({sheet:s.sheet,values:row,classification:"OWNERSHIP_CONTEXT_NOT_DEMAND"})));
  const mandate_context=mandateHistory.snapshots.flatMap(s=>s.values.slice(1).filter(row=>names.some(n=>norm(row[1])===norm(n))&&/^https?:/.test(row[4]??"")).map(row=>({record_id:row[0],actor:row[1],statement:row[2],date:row[3],source:row[4],classification:"HISTORICAL_CONTEXT",current_appetite:"NOT_ESTABLISHED"})));
- const result={regional_evidence:regionalLeads(client,snapshot.regional),regional_coverage:regionalCoverage(db),matched:shortlist.reduce((n,g)=>n+g.records.length,0),shortlist,commercial,timing,ownership_context:context,mandate_context,history_status:history.status,decision_grade:false,classification:"INTERNAL_RESEARCH_LEADS_ONLY"};
+ const regional_evidence=regionalLeads(client,snapshot.regional);
+ const result={institutional_structures:structures(snapshot,[...names,...regional_evidence.map(r=>r.manager)]),regional_evidence,regional_coverage:regionalCoverage(db),matched:shortlist.reduce((n,g)=>n+g.records.length,0),shortlist,commercial,timing,ownership_context:context,mandate_context,history_status:history.status,decision_grade:false,classification:"INTERNAL_RESEARCH_LEADS_ONLY"};
  result.evidence_audit=auditOutput(result,db);if(result.evidence_audit.issues.length)throw Error("Evidence integrity gate failed");return result;
 }
