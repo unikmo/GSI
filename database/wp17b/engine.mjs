@@ -1,3 +1,4 @@
+import {regionalLeads} from "../wp19a/regional.mjs";
 import {loadSnapshot} from "../../lib/gsi/snapshot-core.mjs";
 import {corrected} from "../wp09re/corrected_match.mjs";
 import {sourceURL,ticketGate,auditOutput} from "../wp18c/evidence.mjs";
@@ -9,7 +10,7 @@ const norm=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N
 export const phrase=(text,term)=>!!norm(term)&&(" "+norm(text)+" ").includes(" "+norm(term)+" ");
 export function currentRole(r){const s=String(r["Temporal status"]??"");const role=String(r.Role??"");return /^(CURRENT|CURRENT_CONFIRMED|VERIFIED_CURRENT)$/.test(s)&&!/former|historical|counsel|lawyer|attorney|\b(?:19\d\d|20[012][0-4])\b/i.test(role+" "+s)&&!!r["Source URL as recorded"];}
 const layers=["wp10a/wp10b_run1","wp10a/wp10b_run2","wp12a/wp12b_run1","wp12a/wp12b_run2","wp13a/opportunities_run1","wp13a/opportunities_run2"];
-export function loadIntegrated(read,signalPaths){const db=loadSnapshot(read);const json=p=>JSON.parse(read("database/"+p+".json"));return {db,layers:layers.map(json),ownership:json("wp12a/ecosystem_source_snapshots"),mandateHistory:json("wp10a/mandate_reconciliation"),history:json("wp09rc/signal_history"),signals:signalPaths.map(path=>({path,data:JSON.parse(read(path))}))};}
+export function loadIntegrated(read,signalPaths){const db=loadSnapshot(read);const json=p=>JSON.parse(read("database/"+p+".json"));return {db,regional:[1,2,3].map(i=>json("wp19a/regional_transactions_run"+i)),layers:layers.map(json),ownership:json("wp12a/ecosystem_source_snapshots"),mandateHistory:json("wp10a/mandate_reconciliation"),history:json("wp09rc/signal_history"),signals:signalPaths.map(path=>({path,data:JSON.parse(read(path))}))};}
 export function assess(client,snapshot){
  const {db,layers,ownership,mandateHistory,history,signals}=snapshot;
  const terms=(client.terms??[]).filter(t=>norm(t).length>=3);
@@ -33,6 +34,6 @@ export function assess(client,snapshot){
  const timing=signals.flatMap(({path,data})=>(Array.isArray(data)?data:[data]).filter(s=>related(s)&&s.publication_date&&(s.source_urls??[s.source_url]).length&&(s.source_urls??[s.source_url]).every(sourceURL)).map(s=>({path,publication_date:s.publication_date,target:s.target??null,state:s.state??s.status,source:s.source_urls??[s.source_url],classification:"STAGED_PENDING_QA",decision_grade:false})));
  const context=ownership.snapshots.flatMap(s=>s.values.slice(1).filter(row=>names.some(n=>row.some(v=>norm(v)===norm(n)))).map(row=>({sheet:s.sheet,values:row,classification:"OWNERSHIP_CONTEXT_NOT_DEMAND"})));
  const mandate_context=mandateHistory.snapshots.flatMap(s=>s.values.slice(1).filter(row=>names.some(n=>norm(row[1])===norm(n))&&/^https?:/.test(row[4]??"")).map(row=>({record_id:row[0],actor:row[1],statement:row[2],date:row[3],source:row[4],classification:"HISTORICAL_CONTEXT",current_appetite:"NOT_ESTABLISHED"})));
- const result={regional_coverage:regionalCoverage(db),matched:shortlist.reduce((n,g)=>n+g.records.length,0),shortlist,commercial,timing,ownership_context:context,mandate_context,history_status:history.status,decision_grade:false,classification:"INTERNAL_RESEARCH_LEADS_ONLY"};
+ const result={regional_evidence:regionalLeads(client,snapshot.regional),regional_coverage:regionalCoverage(db),matched:shortlist.reduce((n,g)=>n+g.records.length,0),shortlist,commercial,timing,ownership_context:context,mandate_context,history_status:history.status,decision_grade:false,classification:"INTERNAL_RESEARCH_LEADS_ONLY"};
  result.evidence_audit=auditOutput(result,db);if(result.evidence_audit.issues.length)throw Error("Evidence integrity gate failed");return result;
 }
