@@ -1,0 +1,39 @@
+{
+  "publication_date": "2026-12-04",
+  "observed_date": "2026-12-10",
+  "parent": "ADIA",
+  "vehicle": "Platinum Invictus B 2025 RSC Limited",
+  "vehicle_ownership": "100% ADIA",
+  "target": "IDFC FIRST Bank",
+  "related_master_id": "GSI25A04-002",
+  "prior_state": "2025 financing separate; 2026 financing absent",
+  "state": "SIGNED_CONDITIONAL_BOARD_APPROVED",
+  "currency": "INR",
+  "investor_proposed_amount": 31600000000,
+  "total_round": 75000000000,
+  "price_per_security": 84.09,
+  "instrument": "Equity shares and warrants",
+  "geography": "India",
+  "co_investors": [
+    "CPP Investments affiliate",
+    "Currant Sea Investments B.V.",
+    "LIC",
+    "SBI Pension Funds"
+  ],
+  "capital_deployed": null,
+  "capital_funded": null,
+  "stake": null,
+  "valuation": null,
+  "revenue": null,
+  "ebitda": null,
+  "cash_flow": null,
+  "debt": null,
+  "pro_forma_capital_adequacy_pct": 16.68,
+  "source_urls": [
+    "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/announcements/Press-Release-December-04-2026.pdf",
+    "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/postal-ballot/IDFC-FIRST-Bank-Limited-EGM-Notice.pdf"
+  ],
+  "independent_corroboration": "Not established; two issuer documents",
+  "verification": "Confirm allotment, regulatory approvals, warrant exercise and exact post-issue ownership; CPP affiliate name differs between issuer documents.",
+  "qa": "PENDING_NOT_DECISION_GRADE"
+}
