@@ -16,6 +16,7 @@ jobs:
           node-version: '22'
       - run: npm install --no-audit --no-fund
       - run: node --test lib/gsi/account-service.test.mjs lib/gsi/assessment-service.test.mjs
+      - run: node --test database/wp17b/engine.test.mjs
       - run: npm run build
       - name: Production internal route denial
         run: |
