@@ -1,7 +1,463 @@
 {
   "version": 1,
-  "signals": [],
-  "status": "EMPTY_INCREMENTAL_HISTORY_INITIALIZED",
+  "signals": [
+    {
+      "path": "database/wp09rc/signals/2026-12-10-adia-idfc-first-2026-financing.json",
+      "blob_sha": "02bac74c91f1e420f03fcae234c357d460e32c13",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "publication_date": "2026-12-04",
+        "observed_date": "2026-12-10",
+        "parent": "ADIA",
+        "vehicle": "Platinum Invictus B 2025 RSC Limited",
+        "vehicle_ownership": "100% ADIA",
+        "target": "IDFC FIRST Bank",
+        "related_master_id": "GSI25A04-002",
+        "prior_state": "2025 financing separate; 2026 financing absent",
+        "state": "SIGNED_CONDITIONAL_BOARD_APPROVED",
+        "currency": "INR",
+        "investor_proposed_amount": 31600000000,
+        "total_round": 75000000000,
+        "price_per_security": 84.09,
+        "instrument": "Equity shares and warrants",
+        "geography": "India",
+        "co_investors": [
+          "CPP Investments affiliate",
+          "Currant Sea Investments B.V.",
+          "LIC",
+          "SBI Pension Funds"
+        ],
+        "capital_deployed": null,
+        "capital_funded": null,
+        "stake": null,
+        "valuation": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "pro_forma_capital_adequacy_pct": 16.68,
+        "source_urls": [
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/announcements/Press-Release-December-04-2026.pdf",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/postal-ballot/IDFC-FIRST-Bank-Limited-EGM-Notice.pdf"
+        ],
+        "independent_corroboration": "Not established; two issuer documents",
+        "verification": "Confirm allotment, regulatory approvals, warrant exercise and exact post-issue ownership; CPP affiliate name differs between issuer documents.",
+        "qa": "PENDING_NOT_DECISION_GRADE"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-adq-adports-squeezeout-progress.json",
+      "blob_sha": "ae13d263cc31d30bdbfc9f39667b56fe9178f2ac",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "observed_date": "2026-12-10",
+        "capital_committed": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "valuation": null,
+        "stake": null,
+        "qa": "PENDING_NOT_DECISION_GRADE",
+        "parent": "L'IMAD Holding Company PJSC",
+        "vehicle": "Abu Dhabi Developmental Holding Company (ADQ)",
+        "target": "AD Ports Group",
+        "related_ledger_ids": [
+          "GSI26M08-005",
+          "GSI26M09-007"
+        ],
+        "publication_date": "2026-11-30",
+        "prior_state": "Offer closed; settlement pending",
+        "state": "98.93_PERCENT_OWNERSHIP_ISSUER_CONFIRMED_REMAINING_SQUEEZEOUT_PENDING",
+        "stake_pct": 98.93,
+        "previous_stake_pct": 75.42,
+        "offer_price_aed": 6.25,
+        "remaining_stake_pct": 1.07,
+        "reported_consideration_deposited_with_adx": true,
+        "reported_revised_settlement_deadline": "2026-12-14",
+        "earlier_issuer_expected_settlement": "2026-12-22",
+        "geography": "UAE",
+        "source_urls": [
+          "https://www.adportsgroup.com/news-and-media/2026/11/11/ad-ports-group-posts-record-net-profit-of-nearly-aed-1-billion-in-q3-2026-64-yoy/",
+          "https://en.aletihad.ae/news/business/4709342/december-7-to-be-last-trading-day-for-ad-ports-shares-on-adx"
+        ],
+        "evidence_grade": "Issuer confirms 98.93%; later settlement and deposit reported by media citing disclosure, original later filing not retrieved",
+        "materiality": "Domestic ownership consolidation; no new outbound investment"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-aldar-capital-inaugural-fund.json",
+      "blob_sha": "636cb0301a1904a90499fe8430aee8baca423f07",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "observed_date": "2026-12-10",
+        "capital_committed": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "valuation": null,
+        "stake": null,
+        "qa": "PENDING_NOT_DECISION_GRADE",
+        "parent": "Mubadala Capital",
+        "manager": "Aldar Capital Limited",
+        "partner": "Aldar Properties",
+        "target": "Inaugural UAE real estate fund",
+        "publication_date": "2026-12-08",
+        "state": "ANNOUNCED_AGREED_ANCHOR_COMMITMENTS_PRE_FIRST_CLOSE",
+        "prior_state": "Previously unstaged verification lead",
+        "anchor_commitments_usd": 400000000,
+        "target_fund_size_usd": 1000000000,
+        "seed_assets_agreed_price_usd": 219000000,
+        "seed_assets": [
+          "6 Falak Dubai",
+          "Yas Residential Village Abu Dhabi"
+        ],
+        "seed_asset_state": "TERMS_AGREED_SUBJECT_TO_COMPLETION",
+        "target_asset_count": [
+          12,
+          14
+        ],
+        "geography": "UAE",
+        "source_urls": [
+          "https://www.adx.ae/en/main-market/company-profile/aldar/disclosures",
+          "https://www.zawya.com/en/press-release/aldar-capital-announces-inaugural-real-estate-fund-with-usd-400mln-in-agreed-anchor-commitments-and-terms-agreed-on-two-seed-assets-2857908"
+        ],
+        "evidence_grade": "Exchange disclosure index plus reproduced issuer release; no independent funding evidence",
+        "materiality": "Third-party fundraising and seed asset pipeline, not sovereign capital deployment"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-kia-xscale-reported-agreement.json",
+      "blob_sha": "f6c2af80a88f7fec802fe025865e099dad91ff2a",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "observed_date": "2026-12-10",
+        "publication_date": "2026-11-27",
+        "parent": "KIA",
+        "vehicle": "Wren House Infrastructure Management",
+        "target": "European Equinix xScale JV",
+        "related_master_id": "GSI26B03-005",
+        "prior_state": "RUMORED_ACQUISITION",
+        "state": "REPORTED_AGREEMENT_PRIMARY_PENDING",
+        "seller": "GIC",
+        "stake_pct": 80,
+        "retained_partner": "Equinix",
+        "retained_stake_pct": 20,
+        "expected_close": "2027-Q1",
+        "geographies": [
+          "Ireland",
+          "Germany",
+          "United Kingdom",
+          "France"
+        ],
+        "reported_price_eur": 700000000,
+        "price_status": "Earlier September media estimate not confirmed transaction consideration",
+        "capital_committed": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "valuation": null,
+        "source_urls": [
+          "https://www.datacenterdynamics.com/en/news/kuwait-wealth-fund-backed-investment-firm-purchases-gics-majority-stake-in-xscale/",
+          "https://www.dcmarketinsights.com/news/wren-house-takes-gics-80-of-equinixs-first-xscale-jv-for-about-eur700m-2x-book-pure-dc-bids-are-next"
+        ],
+        "primary_url": "https://www.whinfra.com/wren-house-infrastructure-management-acquires-an-80-interest-in-a-joint-venture-with-equinix/",
+        "primary_access": "INACCESSIBLE",
+        "contradiction": "Headlines imply completion but expected closing Q1 2027; no completion or funding established",
+        "qa": "PENDING_NOT_DECISION_GRADE"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-mubadala-aldar-maryah-expansion.json",
+      "blob_sha": "226a114f5a5f12daedffc8e12b2af26dbb92afaa",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "parent": "Mubadala Investment Company",
+        "partner": "Aldar",
+        "target": "Al Maryah Island expansion",
+        "state": "ANNOUNCED",
+        "related_master_id": "GSI22D12-005",
+        "prior_state": "Distinct from 2022 tower acquisition; expansion absent",
+        "publication_date": "2026-12-07",
+        "geography": "Abu Dhabi UAE",
+        "development_value_aed_min": 60000000000,
+        "area_sqm": 1500000,
+        "phase_one_gfa_sqm_min": 770000,
+        "office_sqm": 460000,
+        "homes_min": 1100,
+        "hotels": 3,
+        "retail_sqm": 19000,
+        "scheduled_start_year": 2027,
+        "source_urls": [
+          "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027",
+          "https://www.aldar.com/en/news-and-media/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+        ],
+        "independent_corroboration": "Joint announcement on both partner sites, not independent",
+        "observed_date": "2026-12-10",
+        "vehicle": null,
+        "stake": null,
+        "capital_committed": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "valuation": null,
+        "qa": "PENDING_NOT_DECISION_GRADE"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-mubadala-aldar-maryah-ownership-enrichment.json",
+      "blob_sha": "494c941626a5b5b9f862105b57f42c55a4bf18ac",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "parent": "Mubadala Investment Company",
+        "partner": "Aldar",
+        "target": "Al Maryah Island expansion",
+        "related_signal": "2026-12-10-mubadala-aldar-maryah-expansion.json",
+        "prior_state": "ANNOUNCED; stake and vehicle unknown in staged record",
+        "state": "ANNOUNCED; existing JV ownership officially disclosed; development start planned 2027",
+        "publication_date": "2026-12-07",
+        "observed_date": "2026-12-10",
+        "original_jv_announcement_date": "2025-12-08",
+        "vehicle": null,
+        "vehicle_description": "Mubadala/Aldar development joint venture; legal name undisclosed",
+        "mubadala_stake_pct": 40,
+        "aldar_stake_pct": 60,
+        "geography": "Abu Dhabi UAE",
+        "development_value_aed_min": 60000000000,
+        "capital_committed": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "valuation": null,
+        "operating_context": {
+          "existing_four_adgm_office_towers_occupancy_pct": 99,
+          "al_maryah_tower_occupancy_pct": 98,
+          "al_maryah_tower_preleased_pct": 86,
+          "one_maryah_place_office_sqm": 98000,
+          "one_maryah_place_expected_open": "2028-H1"
+        },
+        "source_urls": [
+          "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027",
+          "https://www.mubadala.com/en/news/mubadala-and-aldar-announce-expansion-of-abu-dhabis-financial-district-on-al-maryah-island"
+        ],
+        "evidence_grade": "Official participant disclosure; no independent funding corroboration",
+        "materiality": "Ownership and demand evidence missing from prior staged signal; not a new stake acquisition or newly announced JV",
+        "verification": "Do not multiply development value by ownership to estimate investor commitment; confirm legal entity and funding",
+        "qa": "PENDING_NOT_DECISION_GRADE"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-mubadala-capital-erth-zayed-sma.json",
+      "blob_sha": "729b5b3b4d870fb2c8ae7424b4b69b09ce541517",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "observed_date": "2026-12-10",
+        "publication_date": "2026-12-07",
+        "type": "EXTERNAL_ASSET_MANAGEMENT_MANDATE",
+        "prior_state": "NOT_FOUND_IN_CURRENT_MASTER_LEDGER_OR_SIGNAL_REGISTER",
+        "state": "SIGNED",
+        "manager": "Mubadala Capital",
+        "parent": "Mubadala Investment Company",
+        "capital_provider": "Erth Zayed Philanthropies",
+        "instrument": "Separately managed account",
+        "mandate_usd": 500000000,
+        "sovereign_own_capital": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "strategies": [
+          "credit",
+          "solutions"
+        ],
+        "geographies": null,
+        "stake": null,
+        "valuation": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "co_investors": null,
+        "source_url": "https://www.mediaoffice.abudhabi/en/community/theyab-bin-mohamed-bin-zayed-witnesses-signing-of-investment-partnership-between-erth-zayed-philanthropies-and-mubadala-capital/",
+        "secondary_source": "https://www.wam.ae/en/article/c3mriov-theyab-bin-mohamed-bin-zayed-witnesses-signing",
+        "independent_corroboration": "NOT_ESTABLISHED_SHARED_ANNOUNCEMENT",
+        "qa": "PENDING_NOT_DECISION_GRADE",
+        "materiality": "New third-party private markets mandate; not sovereign balance-sheet deployment",
+        "verification": "Confirm funding, deployment and exact contracting legal entity; no existing IDs altered."
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-oia-cofides-third-fund.json",
+      "blob_sha": "f9b1119099e02a3fc155a685503bc02ffb584516",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "publication_date": "2026-12-05",
+        "observed_date": "2026-12-10",
+        "parent": "OIA",
+        "vehicle": null,
+        "target": "Third Spain Oman Private Equity Fund",
+        "prior_state": "Not found in master or ledger under COFIDES/OIA",
+        "state": "SIGNED_FORMATION_AGREEMENT_REPORTED_OFFICIAL_LAUNCH",
+        "currency": "EUR",
+        "target_fund_size": 204000000,
+        "investor_specific_amount": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "co_investors": [
+          "COFIDES"
+        ],
+        "geographies": [
+          "Spain",
+          "Oman"
+        ],
+        "instrument": "Private equity fund",
+        "stake": null,
+        "valuation": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "source_urls": [
+          "https://www.oia.gov.om/en/media-center/news",
+          "https://cdn-7.timesofoman.com/article/179961-oman-spain-launch-third-investment-fund-worth-omr863-million"
+        ],
+        "verification": "Confirm legal vehicle, partner commitments, first close and funding; secondary coverage may derive from same announcement.",
+        "qa": "PENDING_NOT_DECISION_GRADE"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-oia-nitaj-jbs-completion.json",
+      "blob_sha": "46b0b94433d76af66e4e48b45e37381bbc499997",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "observed_date": "2026-12-10",
+        "capital_committed": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "valuation": null,
+        "stake": null,
+        "qa": "PENDING_NOT_DECISION_GRADE",
+        "parent": "OIA",
+        "vehicle": "Oman Food Capital (Nitaj)",
+        "target": "JBS OFC Meats joint venture",
+        "publication_date": "2026-12-03",
+        "state": "COMPLETED_OFFICIAL_CLAIM_FINANCING_AGREEMENTS_SIGNED",
+        "prior_state": "Previously unstaged verification lead",
+        "partner": "JBS",
+        "jbs_equity_investment_usd": 150000000,
+        "lenders": [
+          "Sohar International",
+          "Meethaq Islamic Banking"
+        ],
+        "geography": "Oman; Ibri and Thumrait",
+        "target_annual_capacity_tonnes": 300000,
+        "source_urls": [
+          "https://www.fm.gov.om/en/67159/",
+          "https://timesofoman.com/article/179866-nitaj-concludes-150-million-partnership-deal-with-brazils-jbs-firm-specialised-in-food-investments"
+        ],
+        "evidence_grade": "Official ministry report (English translation) and ONA reporting; independent corroboration not established",
+        "materiality": "Inbound strategic JV completion; USD150m attributable to JBS, not OIA"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-pif-gplc-launch.json",
+      "blob_sha": "14c51d9d2de310dcb50bd6208eddf0a100e32f53",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "parent": "PIF",
+        "target": "Global Ports and Logistics Company (GPLC)",
+        "state": "ANNOUNCED_LAUNCH",
+        "prior_state": "Absent from current master ledger and staged signals",
+        "publication_date": "2026-12-07",
+        "geography": "Saudi Arabia; international expansion intended",
+        "projected_private_partnership_investment_sar_min": 50000000000,
+        "projection_period_years": 5,
+        "projected_cumulative_gdp_contribution_sar": 25000000000,
+        "gdp_target_year": 2030,
+        "instruments_planned": [
+          "joint ventures",
+          "concessions",
+          "operating contracts"
+        ],
+        "source_urls": [
+          "https://annualreport.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-launches-global-ports-and-logistics-company-gplc-to-further-strengthen-saudi-arabia-global-position-and-drive-transformation-in-transport-and-logistics-industry/"
+        ],
+        "independent_corroboration": "Not established",
+        "observed_date": "2026-12-10",
+        "vehicle": null,
+        "stake": null,
+        "capital_committed": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "valuation": null,
+        "qa": "PENDING_NOT_DECISION_GRADE"
+      }
+    },
+    {
+      "path": "database/wp09rc/signals/2026-12-10-pif-red-sea-aluminium-binding.json",
+      "blob_sha": "d2432bd4dbae8787b5bd1ac35a27c96478142a14",
+      "disposition": "RECONCILED_STAGED_PENDING_QA",
+      "decision_grade": false,
+      "signal": {
+        "observed_date": "2026-12-10",
+        "publication_date": "2026-12-02",
+        "parent": "PIF",
+        "vehicle": null,
+        "vehicle_description": "Wholly owned PIF SPV",
+        "target": "Red Sea Aluminium Industrial",
+        "related_master_id": "GSI26JF-010",
+        "prior_state": "PRELIMINARY_AGREEMENT",
+        "state": "SIGNED_BINDING_SUBSCRIPTION",
+        "stake_pct": 25,
+        "instrument": "Newly issued shares",
+        "partner": "Red Sea Aluminium Holdings",
+        "geography": "Yanbu, Saudi Arabia",
+        "capital_committed": null,
+        "capital_funded": null,
+        "capital_deployed": null,
+        "revenue": null,
+        "ebitda": null,
+        "cash_flow": null,
+        "debt": null,
+        "valuation": null,
+        "source_url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-red-sea-aluminium-holdings-sign-agreement-for-pif-to-subscribe-to-a-25-stake-in-red-sea-aluminium-industrial-one-of-the-world-largest-integrated-aluminum-complexes/",
+        "source_access": "Official indexed announcement excerpt retrieved; full page inaccessible",
+        "independent_corroboration": null,
+        "qa": "PENDING_NOT_DECISION_GRADE"
+      }
+    }
+  ],
+  "status": "STAGED_HISTORY_RECONCILED_PENDING_QA",
   "baseline": {
     "people": 2136,
     "links": 2407,
@@ -14,5 +470,11 @@
     "Append evidence-backed signals only; never store synthetic replay records as intelligence.",
     "Read history and staged files before each run.",
     "Do not overwrite concurrent signal files."
-  ]
+  ],
+  "reconciliation": {
+    "as_of": "2026-12-10",
+    "staged_files": 11,
+    "master_mutations": 0,
+    "decision_grade_promotions": 0
+  }
 }
