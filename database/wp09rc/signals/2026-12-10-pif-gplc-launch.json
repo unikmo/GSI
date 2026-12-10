@@ -1,0 +1,33 @@
+{
+  "parent": "PIF",
+  "target": "Global Ports and Logistics Company (GPLC)",
+  "state": "ANNOUNCED_LAUNCH",
+  "prior_state": "Absent from current master ledger and staged signals",
+  "publication_date": "2026-12-07",
+  "geography": "Saudi Arabia; international expansion intended",
+  "projected_private_partnership_investment_sar_min": 50000000000,
+  "projection_period_years": 5,
+  "projected_cumulative_gdp_contribution_sar": 25000000000,
+  "gdp_target_year": 2030,
+  "instruments_planned": [
+    "joint ventures",
+    "concessions",
+    "operating contracts"
+  ],
+  "source_urls": [
+    "https://annualreport.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-launches-global-ports-and-logistics-company-gplc-to-further-strengthen-saudi-arabia-global-position-and-drive-transformation-in-transport-and-logistics-industry/"
+  ],
+  "independent_corroboration": "Not established",
+  "observed_date": "2026-12-10",
+  "vehicle": null,
+  "stake": null,
+  "capital_committed": null,
+  "capital_funded": null,
+  "capital_deployed": null,
+  "revenue": null,
+  "ebitda": null,
+  "cash_flow": null,
+  "debt": null,
+  "valuation": null,
+  "qa": "PENDING_NOT_DECISION_GRADE"
+}
