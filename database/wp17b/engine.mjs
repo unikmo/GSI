@@ -1,5 +1,6 @@
 import {loadSnapshot} from "../../lib/gsi/snapshot-core.mjs";
 import {corrected} from "../wp09re/corrected_match.mjs";
+import {accessIntelligence,regionalCoverage} from "../wp17d/access.mjs";
 import {eligibility,exclusion} from "../wp17c/eligibility.mjs";
 import {route} from "../wp17a/integrated_match.mjs";
 const norm=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
@@ -18,7 +19,8 @@ export function assess(client,snapshot){
  const records=g.records.filter(x=>{const r=byId.get(x.record_id);return (terms.some(t=>phrase(r.target_or_event,t))||x.fit.sector==="HISTORICAL_MATCH")&&x.geography!=="OUTSIDE_OR_UNKNOWN"&&eligibility(client,r,x,profiles).status!=="EXCLUDED";}).map(x=>{
  const r=byId.get(x.record_id);
  const roles=db.roles.filter(p=>norm(p["Institution label"])===norm(r.investing_entity)&&people.has(p["Person ID"])&&currentRole(p)).map(p=>({person_id:p["Person ID"],name:p.Name,role:p.Role,institution:p["Institution label"],source:p["Source URL as recorded"],temporal_status:p["Temporal status"],authority:"NOT_ESTABLISHED"}));
- return {...x,eligibility:eligibility(client,r,x,profiles),ticket:String(r.investor_amount_millions??"").trim()?x.ticket:null,current_appetite:"NOT_ESTABLISHED",parent_context:[],access:{...x.access,roles,parentRoles:[],advisers:[],access:"NOT_ESTABLISHED"},transaction_advisers:x.transaction_advisers,decision_grade:false};});
+ const professional=accessIntelligence(r.investing_entity,db);
+ return {...x,professional,eligibility:eligibility(client,r,x,profiles),ticket:String(r.investor_amount_millions??"").trim()?x.ticket:null,current_appetite:"NOT_ESTABLISHED",parent_context:[],access:{...x.access,roles:professional.roles,parentRoles:[],advisers:[],access:"NOT_ESTABLISHED"},transaction_advisers:x.transaction_advisers,decision_grade:false};});
  return records.length?[{...g,records}]:[];}).slice(0,client.limit??10);
  const commercial=terms.length?route(client,db,layers,()=>({shortlist:[],matched:0})):{customers:[],partnerships:[],accessibility:[],capital:{mandates:[]}};
  commercial.capital.mandates=commercial.capital.mandates.filter(m=>!exclusion(client,m.actor,profiles));
@@ -27,5 +29,5 @@ export function assess(client,snapshot){
  const timing=signals.flatMap(({path,data})=>(Array.isArray(data)?data:[data]).filter(s=>related(s)&&s.publication_date&&(s.source_urls?.length||s.source_url)).map(s=>({path,publication_date:s.publication_date,target:s.target??null,state:s.state??s.status,source:s.source_urls??[s.source_url],classification:"STAGED_PENDING_QA",decision_grade:false})));
  const context=ownership.snapshots.flatMap(s=>s.values.slice(1).filter(row=>names.some(n=>row.some(v=>norm(v)===norm(n)))).map(row=>({sheet:s.sheet,values:row,classification:"OWNERSHIP_CONTEXT_NOT_DEMAND"})));
  const mandate_context=mandateHistory.snapshots.flatMap(s=>s.values.slice(1).filter(row=>names.some(n=>norm(row[1])===norm(n))&&/^https?:/.test(row[4]??"")).map(row=>({record_id:row[0],actor:row[1],statement:row[2],date:row[3],source:row[4],classification:"HISTORICAL_CONTEXT",current_appetite:"NOT_ESTABLISHED"})));
- return {matched:shortlist.reduce((n,g)=>n+g.records.length,0),shortlist,commercial,timing,ownership_context:context,mandate_context,history_status:history.status,decision_grade:false,classification:"INTERNAL_RESEARCH_LEADS_ONLY"};
+ return {regional_coverage:regionalCoverage(db),matched:shortlist.reduce((n,g)=>n+g.records.length,0),shortlist,commercial,timing,ownership_context:context,mandate_context,history_status:history.status,decision_grade:false,classification:"INTERNAL_RESEARCH_LEADS_ONLY"};
 }
