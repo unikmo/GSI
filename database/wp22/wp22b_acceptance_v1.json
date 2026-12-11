@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-22B",
+  "as_of": "2026-12-11",
+  "canonical_branch": "research/v9-8-historical-and-consortium-2026-11-15",
+  "status": "PROVISIONAL_BOUNDED_FIRST_PASS_NOT_ACCEPTED",
+  "evidence_file": "database/wp22/fund_vehicle_relationships_v1.json",
+  "handoff_ledger": "database/wp22/WP-22B_HANDOFF_2026-12-11.md",
+  "counts": {
+    "pre_existing_relationships": 7,
+    "additional_relationships_staged": 13,
+    "total_relationship_records": 20,
+    "decision_grade_promotions": 0
+  },
+  "checks": [
+    {
+      "id": "B1",
+      "requirement": "Preserve all pre-existing WP-22B records and stable IDs.",
+      "status": "PASS",
+      "evidence": [
+        "database/wp22/fund_vehicle_relationships_v1.json"
+      ]
+    },
+    {
+      "id": "B2",
+      "requirement": "Add source-attributed fund, vehicle, LP and investment relationships from official sources.",
+      "status": "PASS_WITH_COVERAGE_GAPS",
+      "evidence": [
+        "database/wp22/fund_vehicle_relationships_v1.json",
+        "database/wp22/WP-22B_HANDOFF_2026-12-11.md"
+      ]
+    },
+    {
+      "id": "B3",
+      "requirement": "Link manager records to existing WP-22 candidate IDs where available.",
+      "status": "PASS_WITH_LEGACY_GAPS",
+      "evidence": [
+        "database/wp22/fund_vehicle_relationships_v1.json"
+      ]
+    },
+    {
+      "id": "B4",
+      "requirement": "Separate fund size, target, programme size, commitments, investment capacity, calls and deployed capital.",
+      "status": "PASS_WITH_UNDISCLOSED_VALUES",
+      "evidence": [
+        "database/wp22/fund_vehicle_relationships_v1.json"
+      ]
+    },
+    {
+      "id": "B5",
+      "requirement": "Do not infer LP commitment amounts, sovereign attribution, ownership or fund-level portfolio allocation.",
+      "status": "PASS",
+      "evidence": [
+        "database/wp22/fund_vehicle_relationships_v1.json"
+      ]
+    },
+    {
+      "id": "B6",
+      "requirement": "Map all candidate managers and current/historical funds across six GCC countries.",
+      "status": "OPEN",
+      "evidence": [
+        "database/wp22/README.md",
+        "database/wp22/fund_vehicle_relationships_v1.json"
+      ]
+    },
+    {
+      "id": "B7",
+      "requirement": "Distinct evidence-based QA challenge and acceptance.",
+      "status": "BLOCKED_NO_INDEPENDENT_REVIEWER",
+      "evidence": [
+        "database/wp22/WP-22B_HANDOFF_2026-12-11.md"
+      ]
+    }
+  ],
+  "limitations": [
+    "Twenty records include fund vehicles, one fund platform and one sovereign LP programme; they are not 20 independently verified active funds.",
+    "Kuwait and Bahrain fund-level coverage remains thin.",
+    "Exact LP commitments, capital calls, deployed capital, remaining dry powder and current investment periods are unknown unless specifically stated.",
+    "Some portfolio company relationships are manager/platform-level rather than attributable to a named fund.",
+    "The sequential QA pass was performed by the same model and is not independent."
+  ],
+  "ci_evidence": {
+    "status": "PENDING_AT_LEDGER_CREATION",
+    "run_number": 178,
+    "run_id": 48754634310,
+    "url": "https://github.com/unikmo/GSI/actions/runs/48754634310"
+  }
+}
