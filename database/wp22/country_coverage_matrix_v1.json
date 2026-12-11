@@ -29,7 +29,7 @@
         "ADGM FSRA active firm register and fund-management permissions",
         "DFSA public firm and fund registers",
         "ADX issuer profile for Waha Capital",
-        "UAE venture ecosystem directory (discovery only)"
+        "Official manager pages and UAE venture ecosystem directory (discovery only)"
       ],
       "coverage": "MODERATE_DISCOVERY",
       "gaps": [
@@ -111,7 +111,25 @@
     "regulatory_leads": 48,
     "confirmed_current_private_PE_VC_GP_count": "NOT YET CERTIFIED",
     "decision_grade_recommendations": 0,
-    "unverified_candidate_rows": 121,
+    "unverified_candidate_rows": 22,
+    "verification_status_counts": {
+      "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE": 20,
+      "SVC_FY2025_FUND_OR_MANAGER_PANEL_IDENTIFIED_LEGAL_ENTITY_CURRENTNESS_UNVERIFIED": 39,
+      "ACTIVE_PE_INVESTOR_REPORTED_IN_SVC_FY2025_NOT_GP_VERIFIED": 16,
+      "PUBLIC_CAPITAL_PROVIDER_IDENTIFIED": 4,
+      "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED": 22,
+      "KUWAIT_CMA_FUND_MANAGER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED": 6,
+      "KUWAIT_REGULATED_COMPANY_DISCOVERY_LEAD": 3,
+      "QATAR_VC_ECOSYSTEM_DISCOVERY_LEAD_NOT_SELECTED_GP": 5,
+      "PUBLIC_LP_PROGRAMME_OFFICIAL_PAGE_CONFIRMED": 3,
+      "OFFICIAL_MANAGER_PROFILE_AND_ITHCA_OWNERSHIP_EVIDENCE": 1,
+      "ITHCA_OR_OIA_FUND_VEHICLE_EVIDENCE_AS_OF_2024": 6,
+      "OIA_PUBLIC_FUND_OFFICIAL_PAGE_CONFIRMED": 1,
+      "CBB_FUND_REGISTER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED": 4,
+      "OFFICIAL_ECOSYSTEM_REPORT_IDENTIFICATION": 1,
+      "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED": 9,
+      "HISTORICAL_PREDECESSOR_SUCCESSOR_CONFIRMED": 1
+    },
     "rule": "Do not add candidate and regulatory-lead counts as if they were distinct firms. Do not equate regulator listing, fund panel presence, historical deal activity or sovereign backing with current investment appetite."
   },
   "source_index": {
