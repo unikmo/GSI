@@ -82,10 +82,10 @@
   ],
   "counts": {
     "discovery_candidates": 141,
-    "regulatory_leads": 48,
+    "regulatory_leads": 56,
     "confirmed_current_private_pe_vc_gps": "NOT YET CERTIFIED",
     "decision_grade_promotions": 0,
-    "unverified_candidate_rows": 22,
+    "unverified_candidate_rows": 5,
     "source_status_counts": {
       "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE": 20,
       "SVC_FY2025_FUND_OR_MANAGER_PANEL_IDENTIFIED_LEGAL_ENTITY_CURRENTNESS_UNVERIFIED": 39,
@@ -100,7 +100,8 @@
       "OIA_PUBLIC_FUND_OFFICIAL_PAGE_CONFIRMED": 1,
       "CBB_FUND_REGISTER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED": 4,
       "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED": 9,
-      "HISTORICAL_PREDECESSOR_SUCCESSOR_CONFIRMED": 1
+      "HISTORICAL_PREDECESSOR_SUCCESSOR_CONFIRMED": 1,
+      "OTHER_OFFICIAL_PLATFORM_OR_REGULATORY_STATUS_CONFIRMED": 23
     }
   },
   "limitations": [
