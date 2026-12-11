@@ -449,7 +449,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -458,14 +458,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -483,7 +484,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -492,35 +493,36 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://uaeventurecapital.com/",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
           "anchor_country": "Kuwait",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://arzan.com.kw/en/arzan-venture-capital/",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Official manager page states 45+ startup investments, three funds and pre-seed to Series B MENA mandate.",
           "anchor_country": "Kuwait",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/",
-        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
-        "https://arzan.com.kw/en/arzan-venture-capital/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -540,7 +542,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -549,14 +551,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -574,7 +577,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -583,14 +586,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -608,7 +612,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -617,14 +621,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -642,7 +647,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -651,14 +656,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -676,7 +682,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -685,21 +691,22 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://uaeventurecapital.com/",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -718,7 +725,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -727,14 +734,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -752,7 +760,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -761,21 +769,22 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://uaeventurecapital.com/",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -794,7 +803,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -803,21 +812,22 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://uaeventurecapital.com/",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -839,7 +849,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -848,14 +858,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -873,7 +884,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -882,14 +893,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -907,7 +919,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -916,14 +928,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -941,7 +954,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -950,14 +963,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -975,7 +989,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -984,21 +998,22 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://uaeventurecapital.com/",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -1017,7 +1032,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1026,14 +1041,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1051,7 +1067,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1060,14 +1076,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1085,7 +1102,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1094,14 +1111,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1122,7 +1140,7 @@
       "capital_type": "VC / PE manager",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1131,21 +1149,22 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
           "anchor_country": "Oman",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://oia.gov.om/en/our-investments/future-fund-oman"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -1167,7 +1186,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1176,14 +1195,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1201,7 +1221,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1210,14 +1230,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1235,7 +1256,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1244,14 +1265,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1269,7 +1291,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1278,14 +1300,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1303,7 +1326,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1312,14 +1335,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1337,7 +1361,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1346,14 +1370,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1371,7 +1396,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1380,14 +1405,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1405,7 +1431,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1414,14 +1440,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1439,7 +1466,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1448,14 +1475,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1473,7 +1501,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1482,21 +1510,22 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://uaeventurecapital.com/",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -1515,7 +1544,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1524,14 +1553,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1549,7 +1579,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1558,14 +1588,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1583,7 +1614,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1592,14 +1623,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1617,7 +1649,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1626,14 +1658,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -1651,7 +1684,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1660,21 +1693,22 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         },
         {
-          "source_url": "https://uaeventurecapital.com/",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -1693,7 +1727,7 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
       "current_activity": "NOT_VERIFIED",
@@ -1702,14 +1736,15 @@
       "decision_grade": false,
       "discovery_evidence": [
         {
-          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
           "anchor_country": "Saudi Arabia ecosystem",
-          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
