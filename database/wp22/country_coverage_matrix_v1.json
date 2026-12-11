@@ -15,7 +15,7 @@
       ],
       "coverage": "STRONG_DISCOVERY",
       "gaps": [
-        "2025 fund panels identify 49 supported funds/managers, not every active GP or current vehicle.",
+        "SVC panels identify named fund managers, not every active GP or current vehicle.",
         "2025 active PE investors include direct investors and institutions, not only managers.",
         "2026 CMA licensed firms require PE/VC strategy and commencement verification.",
         "Fund-level legal entity, vintage, investment period and dry powder are not fully mapped."
@@ -49,9 +49,9 @@
       ],
       "coverage": "MODERATE_REGULATORY_DISCOVERY",
       "gaps": [
-        "The CMA fund list contains many conventional, real-estate, money-market and public-market funds; PE/VC strategies are not inferred.",
+        "The CMA fund list contains conventional, real-estate, money-market and public-market funds; PE/VC strategies are not inferred.",
         "Need identify private-equity, private-credit and venture vehicles from fund prospectuses and manager pages.",
-        "Need reconcile NBK Capital Partners succession to Janus Henderson."
+        "NBK Capital Partners was acquired and renamed; current successor is Janus Henderson Emerging Markets Private Investments Limited."
       ]
     },
     {
