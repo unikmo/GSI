@@ -1,0 +1,358 @@
+{
+  "version": "WP21-RUN1",
+  "status": "EXECUTABLE_SCENARIO_MATRIX",
+  "source": "Canonical integrated database snapshot loaded by database/wp17b/engine.test.mjs",
+  "scenarios": [
+    {
+      "id": "S01",
+      "title": "AI infrastructure growth equity",
+      "terms": [
+        "AI"
+      ],
+      "countries": [
+        "Saudi Arabia",
+        "UAE"
+      ],
+      "sectors": [
+        "AI_DIGITAL"
+      ],
+      "amount_millions": 50,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S02",
+      "title": "Industrial automation acquisition",
+      "terms": [
+        "industrial automation"
+      ],
+      "countries": [
+        "Saudi Arabia",
+        "UAE"
+      ],
+      "sectors": [
+        "INDUSTRIALS"
+      ],
+      "amount_millions": 100,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S03",
+      "title": "Healthcare platform expansion",
+      "terms": [
+        "healthcare"
+      ],
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "HEALTHCARE"
+      ],
+      "amount_millions": 75,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S04",
+      "title": "Renewable energy project partner",
+      "terms": [
+        "renewable energy"
+      ],
+      "countries": [
+        "Oman",
+        "UAE"
+      ],
+      "sectors": [
+        "ENERGY"
+      ],
+      "amount_millions": 150,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S05",
+      "title": "Logistics technology commercial entry",
+      "terms": [
+        "logistics"
+      ],
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "LOGISTICS"
+      ],
+      "amount_millions": 25,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S06",
+      "title": "Cybersecurity portfolio opportunities",
+      "terms": [
+        "cybersecurity"
+      ],
+      "countries": [
+        "UAE"
+      ],
+      "sectors": [
+        "TECHNOLOGY"
+      ],
+      "amount_millions": 30,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S07",
+      "title": "Water infrastructure investment",
+      "terms": [
+        "water"
+      ],
+      "countries": [
+        "Saudi Arabia",
+        "Oman"
+      ],
+      "sectors": [
+        "INFRASTRUCTURE"
+      ],
+      "amount_millions": 80,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S08",
+      "title": "Fintech growth capital",
+      "terms": [
+        "fintech"
+      ],
+      "countries": [
+        "UAE",
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "FINANCIAL_SERVICES"
+      ],
+      "amount_millions": 40,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S09",
+      "title": "Education services expansion",
+      "terms": [
+        "education"
+      ],
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "EDUCATION"
+      ],
+      "amount_millions": 20,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S10",
+      "title": "Data centre infrastructure",
+      "terms": [
+        "data centre"
+      ],
+      "countries": [
+        "Saudi Arabia",
+        "UAE"
+      ],
+      "sectors": [
+        "INFRASTRUCTURE"
+      ],
+      "amount_millions": 120,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S11",
+      "title": "German industrial supplier Gulf entry",
+      "terms": [
+        "industrial"
+      ],
+      "countries": [
+        "Germany",
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "INDUSTRIALS"
+      ],
+      "amount_millions": 60,
+      "currency": "EUR",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S12",
+      "title": "Regional PE portfolio customer search",
+      "terms": [
+        "logistics"
+      ],
+      "countries": [
+        "UAE",
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "LOGISTICS"
+      ],
+      "amount_millions": null,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S13",
+      "title": "Regional PE manager direct investment",
+      "terms": [
+        "growth equity"
+      ],
+      "countries": [
+        "UAE"
+      ],
+      "sectors": [
+        "TECHNOLOGY"
+      ],
+      "amount_millions": 25,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S14",
+      "title": "Sovereign fund co-investment",
+      "terms": [
+        "infrastructure"
+      ],
+      "countries": [
+        "Qatar",
+        "UAE"
+      ],
+      "sectors": [
+        "INFRASTRUCTURE"
+      ],
+      "amount_millions": 200,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S15",
+      "title": "Minority stake transaction comparables",
+      "terms": [
+        "technology"
+      ],
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "TECHNOLOGY"
+      ],
+      "amount_millions": 35,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S16",
+      "title": "Portfolio company acquisition target",
+      "terms": [
+        "healthcare"
+      ],
+      "countries": [
+        "UAE"
+      ],
+      "sectors": [
+        "HEALTHCARE"
+      ],
+      "amount_millions": 90,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S17",
+      "title": "No geographic fit negative control",
+      "terms": [
+        "AI"
+      ],
+      "countries": [
+        "Atlantis"
+      ],
+      "sectors": [
+        "AI_DIGITAL"
+      ],
+      "amount_millions": 50,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S18",
+      "title": "Explicit QIA exclusion negative control",
+      "terms": [
+        "AI"
+      ],
+      "countries": [
+        "Qatar"
+      ],
+      "sectors": [
+        "AI_DIGITAL"
+      ],
+      "amount_millions": 50,
+      "currency": "USD",
+      "do_not_approach": [
+        "QIA"
+      ],
+      "limit": 100
+    },
+    {
+      "id": "S19",
+      "title": "QIAGEN must not match QIA negative control",
+      "terms": [
+        "QIAGEN"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "sectors": [
+        "HEALTHCARE"
+      ],
+      "amount_millions": 50,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    },
+    {
+      "id": "S20",
+      "title": "No thesis match negative control",
+      "terms": [
+        "zzunsupportedthesiszz"
+      ],
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "OTHER"
+      ],
+      "amount_millions": 50,
+      "currency": "USD",
+      "do_not_approach": [],
+      "limit": 100
+    }
+  ]
+}
