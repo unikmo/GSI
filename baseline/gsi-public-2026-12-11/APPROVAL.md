@@ -17,10 +17,11 @@ Approved behaviour, checked on this extract:
 - A stale role is not offered as the person to approach.
 - A failed source is not stored as an unchanged page.
 
-Not approved, because the evidence does not support it:
+A signed-in account can store its own thesis. The thesis is not put in the address bar and is not written into this public extract. Each save is audited. One account cannot read another's thesis.
 
-- A confidential client mandate. Sign-in is not isolating accounts, so a private thesis is refused.
-- An introduction, a meeting, or a ticket size that no public source states.
+Still not a fact, because no public source states it:
+
+- An introduction, a meeting, or a ticket size.
 - The v9.5 files in `database/`. Those files were not part of this certification.
 
 A homepage whose bytes changed is not a new transaction.
