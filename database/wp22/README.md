@@ -222,7 +222,7 @@ The 46 records include fund/vehicle records, one sovereign LP programme, one fun
 A further 16 records (WP22-FUND-031 to WP22-FUND-046) were added after checking official manager, investor and regulatory disclosures.
 
 - **TVM Capital Healthcare — Afiyah Fund LP:** approximately $250m closed; Jada (PIF subsidiary) led the LP group. The separately stated $400m–$500m mobilisation includes expected co-investments and is not the fund's committed capital. First investments named: Baraya Extended Care, DEBx Medical and neurocare Group.
-- **Olive Rock Partners — Fund I:** launched November 2021; four portfolio platforms identified. SVC's $30m investment confirmed. Jada backing is disclosed by the manager, but amount and exact LP role remain unverified.
+- **Olive Rock Partners — Fund I:** launched November 2021 after a $350m debut-fund target was announced; Abu Dhabi Catalyst Partners was named anchor investor, SVC's $30m investment is confirmed, and Jada backing is disclosed. Final fund size and individual LP amounts remain unknown.
 - **MEVP — MEVF IV:** $150m launch target, $67m first close and $27m EIB commitment. MEVP's current fund page reports $105m; EIB's project page reports $96m. Conflicting current fund-size values are retained separately, not silently reconciled.
 - **Arzan VC — AVC Funds I–III:** vintages 2015, 2019 and 2023. Fund sizes and current remaining capital are undisclosed.
 - **STV — Emerging Tech & AI Fund:** Google, SAB and Arcapita identified as investors; STV reports tens of millions in new commitments, without a precise total or individual LP amounts. Four investees named: Sawt, Clarity, Signit and Stream. STV's manager-wide $800m fund/AUM references are not assigned to this vehicle.
