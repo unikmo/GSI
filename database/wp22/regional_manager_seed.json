@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "status": "SEED_UNIVERSE_NOT_COMPLETE",
+  "geography": [
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Qatar",
+    "Kuwait",
+    "Bahrain",
+    "Oman"
+  ],
+  "manager_scope": "Regional PE/VC and other private capital managers with evidenced Gulf mandate, activity, office, fund or portfolio exposure",
+  "managers": [
+    {
+      "manager": "Investcorp",
+      "coverage_status": "SEED_AND_STAGED_EVIDENCE",
+      "existing_role_evidence_rows": 67,
+      "existing_unique_people_by_exact_label": 67,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Gulf Capital",
+      "coverage_status": "SEED_AND_STAGED_EVIDENCE",
+      "existing_role_evidence_rows": 35,
+      "existing_unique_people_by_exact_label": 26,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Jadwa Investment",
+      "coverage_status": "SEED_AND_STAGED_EVIDENCE",
+      "existing_role_evidence_rows": 26,
+      "existing_unique_people_by_exact_label": 17,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Shorooq",
+      "coverage_status": "SEED_AND_STAGED_EVIDENCE",
+      "existing_role_evidence_rows": 27,
+      "existing_unique_people_by_exact_label": 27,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Waha Capital",
+      "coverage_status": "SEED_ROLE_EVIDENCE_ONLY",
+      "existing_role_evidence_rows": 14,
+      "existing_unique_people_by_exact_label": 14,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Arcapita",
+      "coverage_status": "SEED_AND_STAGED_EVIDENCE",
+      "existing_role_evidence_rows": 10,
+      "existing_unique_people_by_exact_label": 10,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Global Ventures",
+      "coverage_status": "SEED_ROLE_EVIDENCE_ONLY",
+      "existing_role_evidence_rows": 6,
+      "existing_unique_people_by_exact_label": 6,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Fajr Capital",
+      "coverage_status": "SEED_AND_STAGED_EVIDENCE",
+      "existing_role_evidence_rows": 4,
+      "existing_unique_people_by_exact_label": 4,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "BECO Capital",
+      "coverage_status": "SEED_ROLE_EVIDENCE_ONLY",
+      "existing_role_evidence_rows": 4,
+      "existing_unique_people_by_exact_label": 4,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "NBK Capital Partners",
+      "coverage_status": "SEED_ROLE_GAP",
+      "existing_role_evidence_rows": 0,
+      "existing_unique_people_by_exact_label": 0,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Aliph Capital",
+      "coverage_status": "SEED_AND_STAGED_EVIDENCE",
+      "existing_role_evidence_rows": 1,
+      "existing_unique_people_by_exact_label": 1,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    },
+    {
+      "manager": "Raed Ventures",
+      "coverage_status": "SEED_AND_STAGED_EVIDENCE",
+      "existing_role_evidence_rows": 0,
+      "existing_unique_people_by_exact_label": 0,
+      "manager_universe_complete": false,
+      "people_currently_verified": false,
+      "transaction_decision_grade": false,
+      "follow_up": "Reconcile source evidence, vehicles, portfolio and current roles; preserve unknowns."
+    }
+  ],
+  "notes": [
+    "12 named managers are a discovery seed only, not a complete regional universe.",
+    "8 distinct managers occur in the three staged WP-19A transaction/portfolio evidence batches (83 rows total).",
+    "Role evidence counts are not counts of current decision-makers.",
+    "All manager/people data remains subject to identity, legal-entity and temporal QA."
+  ]
+}
