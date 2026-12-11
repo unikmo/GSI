@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "status": "DESIGN_BASELINE_NOT_PRODUCTION_ENGINE",
+  "recommendation_states": [
+    "STRONGER_EVIDENCED_FIT",
+    "POTENTIAL_FIT_VERIFY",
+    "WEAK_FIT_NOT_PRIORITY",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "dimensions": [
+    "mandate_strategy_fit",
+    "stage_instrument_fit",
+    "cheque_size_fit",
+    "sector_geography_fit",
+    "control_minority_fit",
+    "fund_vehicle_availability",
+    "comparable_investments",
+    "access_decision_path",
+    "portfolio_commercial_ecosystem"
+  ],
+  "separate_outputs": [
+    "capital_suitability",
+    "commercial_partnership_suitability"
+  ],
+  "rules": [
+    "Compare sovereign and PE/VC candidates against the same client thesis and evidence rubric.",
+    "Never assume sovereign is preferable to private capital.",
+    "Never infer cheque size, appetite, LP commitment, fund availability or current deployment.",
+    "Unknown is not a match and not a mismatch; expose it explicitly.",
+    "A fund's total size, a transaction's enterprise value and a manager's AUM are not investor-specific capital.",
+    "A portfolio-company relationship is not automatically a commercial opportunity.",
+    "Historical or unverified roles cannot be recommended for outreach.",
+    "Keep independent managers distinct from sovereign-owned or sovereign-backed platforms; record ownership and backing as separate relationships.",
+    "Every recommendation must show supporting sources, publication dates, evidence grade, contradictions and unresolved questions.",
+    "No decision-grade promotion without explicit QA."
+  ],
+  "required_client_inputs": [
+    "business_description",
+    "sector",
+    "headquarters_and_target_geographies",
+    "revenue_and_financial_scale_if_disclosed",
+    "capital_amount_and_currency",
+    "instrument",
+    "minority_or_control_preference",
+    "stage",
+    "strategic_or_commercial_objectives",
+    "timing"
+  ],
+  "required_candidate_outputs": [
+    "manager_and_exact_vehicle",
+    "investor_type_and_ownership",
+    "recommendation_state",
+    "why_fit_or_not_fit",
+    "comparables",
+    "disclosed_cheque_or_unknown",
+    "geographic_and_sector_evidence",
+    "fund_status_and_investment_period",
+    "portfolio_commercial_opportunities",
+    "relevant_people_with_role_status",
+    "source_register",
+    "unknowns_and_verification_actions"
+  ]
+}
