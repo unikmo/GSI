@@ -6,10 +6,10 @@ This file records exact-label readback of `database/wp09rc/people_role_evidence.
 |---|---:|---:|---|
 | Investcorp | 67 | 67 | Existing records; temporal QA required |
 | Gulf Capital | 35 | 26 | Existing records; duplicate/multiple-role review and temporal QA |
-| Jadwa Investment | 26 | 17 | Existing records; duplicate/multiple-role review and temporal QA |
-| Shorooq | 27 | 27 | Existing records; temporal QA required |
+| Jadwa Investment | 39 | 20 | Existing records; duplicate/multiple-role review and temporal QA |
+| Shorooq | 41 | 28 | Existing records; temporal QA required |
 | Waha Capital | 14 | 14 | Existing records; temporal QA required |
-| Arcapita | 10 | 10 | Existing records; temporal QA required |
+| Arcapita | 28 | 25 | Existing records; temporal QA required |
 | Global Ventures | 6 | 6 | Existing records; temporal QA required |
 | Fajr Capital | 4 | 4 | Existing records; temporal QA required |
 | BECO Capital | 4 | 4 | Existing records; temporal QA required |
@@ -20,7 +20,7 @@ This file records exact-label readback of `database/wp09rc/people_role_evidence.
 | Phaze Ventures | 7 | 7 | Newly appended from official team page; currentness date unconfirmed; not approach-eligible |
 | Rasmal Ventures | 5 | 5 | Newly appended from official team page; currentness date unconfirmed; not approach-eligible |
 
-**Current canonical totals after append:** 2,148 people-master records and 2,566 role-evidence rows. The 12 new rows use PI-002137 through PI-002148. They carry `CURRENT_ROSTER_DATE_UNCONFIRMED` (Rasmal advisor: `CURRENT_ADVISORY_ROSTER_DATE_UNCONFIRMED`), identity review status, no LinkedIn verification and no contact permission.
+**Current canonical totals after append:** 2,167 people-master records and 2,607 role-evidence rows. WP-22C added 31 new identities and 53 role-evidence rows across Phaze Ventures (7), Rasmal Ventures (5), Jadwa Investment (13), Arcapita (18) and Shorooq (10). New identities use PI-002137 through PI-002167. New official-roster role rows are `CURRENT_ROSTER_DATE_UNCONFIRMED` (Rasmal advisor: `CURRENT_ADVISORY_ROSTER_DATE_UNCONFIRMED`); no new row is current-confirmed or approach-eligible, and contact permission is not established.
 
 | Phaze Ventures | 7 | 7 | Newly appended from official team page; currentness date unconfirmed; not approach-eligible |
 | Rasmal Ventures | 5 | 5 | Newly appended from official team page; currentness date unconfirmed; not approach-eligible |
