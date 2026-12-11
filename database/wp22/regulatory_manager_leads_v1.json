@@ -34,7 +34,7 @@
       "last_update": "2026-12-11"
     }
   },
-  "lead_count": 57,
+  "lead_count": 56,
   "leads": [
     {
       "id": "WP22-REG-KSA-001",
@@ -688,18 +688,6 @@
       "candidate_type": "REGULATED_INVESTMENT_MANAGER_LEAD",
       "do_not_rank_as_pe_vc_until_strategy_verified": true,
       "source_url": "https://www.jequitypartners.com/about/"
-    },
-    {
-      "id": "WP22-REG-KSA-017",
-      "name": "GFH Capital",
-      "country": "Saudi Arabia",
-      "source": "gfh_capital_official_disclosures",
-      "regulatory_status": "CMA_LICENSE_19200-30; OPERATIONS_COMMENCED_2020-02-20",
-      "pe_vc_strategy": "INVESTMENT_MANAGEMENT_AND_FUND_OPERATIONS; SPECIFIC_PE_VC_MANDATE_NOT_ESTABLISHED",
-      "candidate_type": "REGULATED_INVESTMENT_MANAGER_LEAD",
-      "ownership": "Wholly owned subsidiary of GFH Bank B.S.C., Bahrain",
-      "do_not_rank_as_pe_vc_until_strategy_verified": true,
-      "source_url": "https://gfh-capital.com/investor-relations/"
     }
   ]
 }
