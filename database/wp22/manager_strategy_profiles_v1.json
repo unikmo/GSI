@@ -116,7 +116,7 @@
       "decision_grade": false
     },
     {
-      "manager": "Shorooq Partners",
+      "manager": "Shorooq",
       "country": "UAE",
       "capital_type": "Multi-strategy private capital manager",
       "strategy": "Invests across capital structure from early-stage venture to late-stage growth, private credit and private-equity buyouts.",
@@ -139,7 +139,10 @@
       "source_checked": "2026-12-11",
       "evidence_grade": "MANAGER_CLAIM_OFFICIAL",
       "current_appetite": "NOT_ESTABLISHED",
-      "decision_grade": false
+      "decision_grade": false,
+      "aliases": [
+        "Shorooq Partners"
+      ]
     }
   ]
 }
