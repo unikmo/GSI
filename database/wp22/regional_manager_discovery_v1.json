@@ -11,8 +11,8 @@
     "Bahrain",
     "Oman"
   ],
-  "candidate_count": 134,
-  "unique_manager_names": 123,
+  "candidate_count": 122,
+  "unique_manager_names": 122,
   "methodology": "Bounded discovery from official SVC-sponsored FY2025 Saudi PE report, official regulator registers, official manager pages and selected secondary directories. Candidate rows are not verified legal entities, active funds or current investment mandates.",
   "important_controls": [
     "Do not count public sovereign or government LP programmes as independent PE/VC GPs.",
@@ -50,7 +50,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-002",
@@ -65,7 +79,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-003",
@@ -80,7 +108,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-004",
@@ -95,7 +137,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-005",
@@ -110,7 +166,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-006",
@@ -125,7 +195,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-007",
@@ -140,7 +224,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-008",
@@ -155,7 +253,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "Bahrain"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-009",
@@ -170,7 +290,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-010",
@@ -185,7 +319,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-011",
@@ -200,7 +348,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-012",
@@ -215,7 +377,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-013",
@@ -230,7 +406,44 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://arzan.com.kw/en/arzan-venture-capital/",
+          "regional_evidence": "Official manager page states 45+ startup investments, three funds and pre-seed to Series B MENA mandate.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://uaeventurecapital.com/",
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+        "https://arzan.com.kw/en/arzan-venture-capital/"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "United Arab Emirates",
+        "Kuwait"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-014",
@@ -245,7 +458,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-015",
@@ -260,7 +487,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-016",
@@ -275,7 +516,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-017",
@@ -290,7 +545,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-018",
@@ -305,7 +574,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "United Arab Emirates"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-019",
@@ -320,7 +611,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-020",
@@ -335,7 +640,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "United Arab Emirates"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-021",
@@ -350,7 +677,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "United Arab Emirates"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-022",
@@ -365,7 +714,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-023",
@@ -380,7 +743,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-024",
@@ -395,7 +772,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-025",
@@ -410,7 +801,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-026",
@@ -425,7 +830,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "United Arab Emirates"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-027",
@@ -440,7 +867,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-028",
@@ -455,7 +896,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-029",
@@ -470,7 +925,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-030",
@@ -485,7 +954,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://oia.gov.om/en/our-investments/future-fund-oman"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "Oman"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-031",
@@ -500,7 +991,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-032",
@@ -515,7 +1020,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-033",
@@ -530,7 +1049,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-034",
@@ -545,7 +1078,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-035",
@@ -560,7 +1107,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-036",
@@ -575,7 +1136,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-037",
@@ -590,7 +1165,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-038",
@@ -605,7 +1194,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-039",
@@ -620,7 +1223,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-040",
@@ -635,7 +1252,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "United Arab Emirates"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-041",
@@ -650,7 +1289,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-042",
@@ -665,7 +1318,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-043",
@@ -680,7 +1347,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-044",
@@ -695,7 +1376,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-045",
@@ -710,7 +1405,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem",
+        "United Arab Emirates"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-046",
@@ -725,7 +1442,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-047",
@@ -740,7 +1471,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 report venture-debt/private-debt fund panel; regional mandate and active fund require verification.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-048",
@@ -755,7 +1500,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 report venture-debt/private-debt fund panel; regional mandate and active fund require verification.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-049",
@@ -770,7 +1529,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in SVC-sponsored FY2025 report venture-debt/private-debt fund panel; regional mandate and active fund require verification.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-050",
@@ -785,7 +1558,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-051",
@@ -800,7 +1587,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-052",
@@ -815,7 +1616,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-053",
@@ -830,7 +1645,29 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia",
+        "Kuwait"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-054",
@@ -845,7 +1682,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-055",
@@ -860,7 +1711,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-056",
@@ -875,7 +1740,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-057",
@@ -890,7 +1769,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-058",
@@ -905,7 +1798,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-059",
@@ -920,7 +1827,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-060",
@@ -935,7 +1856,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-061",
@@ -950,7 +1885,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-062",
@@ -965,7 +1914,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-063",
@@ -980,7 +1943,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-064",
@@ -995,7 +1972,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named as active investor in FY2025 Saudi PE report table; not all are independent PE fund managers; classify legal/ownership type before matching.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-065",
@@ -1010,7 +2001,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in FY2025 Saudi PE investor activity; retained in adjacent public-capital layer, not independent PE/VC manager universe.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-066",
@@ -1025,7 +2030,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in FY2025 Saudi PE investor activity; retained in adjacent public-capital layer, not independent PE/VC manager universe.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-067",
@@ -1040,7 +2059,21 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in FY2025 Saudi PE investor activity; retained in adjacent public-capital layer, not independent PE/VC manager universe.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-068",
@@ -1055,40 +2088,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in FY2025 Saudi PE investor activity; retained in adjacent public-capital layer, not independent PE/VC manager universe.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-069",
-      "manager": "Shorooq Partners",
-      "anchor_country": "United Arab Emirates",
-      "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
-      "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-070",
-      "manager": "BECO Capital",
-      "anchor_country": "United Arab Emirates",
-      "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
-      "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-071",
       "manager": "Wamda Capital",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1100,10 +2117,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-072",
+      "candidate_id": "WP22-MGR-070",
       "manager": "VentureSouq",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1115,55 +2146,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-073",
-      "manager": "Global Ventures",
-      "anchor_country": "United Arab Emirates",
-      "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
-      "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-074",
-      "manager": "MEVP",
-      "anchor_country": "United Arab Emirates",
-      "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
-      "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-075",
-      "manager": "Nuwa Capital",
-      "anchor_country": "United Arab Emirates",
-      "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
-      "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-076",
+      "candidate_id": "WP22-MGR-071",
       "manager": "Dubai Future District Fund",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1175,10 +2175,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-077",
+      "candidate_id": "WP22-MGR-072",
       "manager": "Dtec Ventures",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1190,10 +2204,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-078",
+      "candidate_id": "WP22-MGR-073",
       "manager": "FasterCapital",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1205,25 +2233,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-079",
-      "manager": "Arzan Venture Capital",
-      "anchor_country": "United Arab Emirates",
-      "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
-      "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-080",
+      "candidate_id": "WP22-MGR-074",
       "manager": "Plus VC",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1235,10 +2262,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-081",
+      "candidate_id": "WP22-MGR-075",
       "manager": "Nama Ventures",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1250,10 +2291,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-082",
+      "candidate_id": "WP22-MGR-076",
       "manager": "DASH Ventures",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1265,10 +2320,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-083",
+      "candidate_id": "WP22-MGR-077",
       "manager": "Iliad Partners",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1280,10 +2349,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-084",
+      "candidate_id": "WP22-MGR-078",
       "manager": "MENA Venture Investments",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1295,10 +2378,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-085",
+      "candidate_id": "WP22-MGR-079",
       "manager": "The VC Fund",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1310,10 +2407,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-086",
+      "candidate_id": "WP22-MGR-080",
       "manager": "Oryx Fund",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1325,25 +2436,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-087",
-      "manager": "Flat6Labs",
-      "anchor_country": "United Arab Emirates",
-      "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
-      "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-088",
+      "candidate_id": "WP22-MGR-081",
       "manager": "Womena",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1355,10 +2465,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-089",
+      "candidate_id": "WP22-MGR-082",
       "manager": "Chimera Capital",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1370,10 +2494,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-090",
+      "candidate_id": "WP22-MGR-083",
       "manager": "DisruptAD",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1385,10 +2523,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-091",
+      "candidate_id": "WP22-MGR-084",
       "manager": "e& capital",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
@@ -1400,25 +2552,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://uaeventurecapital.com/",
+          "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://uaeventurecapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-092",
-      "manager": "Arzan Venture Capital",
-      "anchor_country": "Kuwait",
-      "capital_type": "VC / PE / investment company candidate",
-      "ownership_layer": "INDEPENDENT_VC_MANAGER",
-      "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
-      "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-093",
+      "candidate_id": "WP22-MGR-085",
       "manager": "Kuwait Investment Company",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1430,10 +2581,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-094",
+      "candidate_id": "WP22-MGR-086",
       "manager": "Kuwait Financial Centre (Markaz)",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1445,10 +2610,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-095",
+      "candidate_id": "WP22-MGR-087",
       "manager": "Commercial Facilities Company",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1460,10 +2639,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-096",
+      "candidate_id": "WP22-MGR-088",
       "manager": "Massaleh Investments",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1475,10 +2668,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-097",
+      "candidate_id": "WP22-MGR-089",
       "manager": "Kuwait and Middle East Financial Investment Company",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1490,10 +2697,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-098",
+      "candidate_id": "WP22-MGR-090",
       "manager": "National Investments Company",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1505,10 +2726,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-099",
+      "candidate_id": "WP22-MGR-091",
       "manager": "Wafra International Investment Company",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1520,25 +2755,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-100",
-      "manager": "KAMCO Invest",
-      "anchor_country": "Kuwait",
-      "capital_type": "VC / PE / investment company candidate",
-      "ownership_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED",
-      "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
-      "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-101",
+      "candidate_id": "WP22-MGR-092",
       "manager": "UniCap Investment and Finance",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1550,10 +2784,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-102",
+      "candidate_id": "WP22-MGR-093",
       "manager": "KFH Capital",
       "anchor_country": "Kuwait",
       "capital_type": "VC / PE / investment company candidate",
@@ -1565,25 +2813,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
+          "regional_evidence": "Named on Central Bank of Kuwait regulated investment-company register; regulatory listing does not establish a PE/VC strategy; verify business lines and funds.",
+          "anchor_country": "Kuwait",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional"
+      ],
+      "evidence_countries": [
+        "Kuwait"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-103",
-      "manager": "Arzan Venture Capital",
-      "anchor_country": "Kuwait",
-      "capital_type": "VC manager",
-      "ownership_layer": "INDEPENDENT_VC_MANAGER",
-      "regional_evidence": "Official manager page states 45+ startup investments, three funds and pre-seed to Series B MENA mandate.",
-      "source_url": "https://arzan.com.kw/en/arzan-venture-capital/",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-104",
+      "candidate_id": "WP22-MGR-094",
       "manager": "Rasmal Ventures",
       "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
       "capital_type": "VC manager",
@@ -1595,10 +2842,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.rasmalventures.com/en/about",
+          "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
+          "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.rasmalventures.com/en/about"
+      ],
+      "evidence_countries": [
+        "Qatar / Qatar Fund of Funds ecosystem"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-105",
+      "candidate_id": "WP22-MGR-095",
       "manager": "Builders VC",
       "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
       "capital_type": "VC manager",
@@ -1610,10 +2871,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
+          "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
+          "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx"
+      ],
+      "evidence_countries": [
+        "Qatar / Qatar Fund of Funds ecosystem"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-106",
+      "candidate_id": "WP22-MGR-096",
       "manager": "B Capital",
       "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
       "capital_type": "VC manager",
@@ -1625,10 +2900,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
+          "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
+          "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx"
+      ],
+      "evidence_countries": [
+        "Qatar / Qatar Fund of Funds ecosystem"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-107",
+      "candidate_id": "WP22-MGR-097",
       "manager": "Utopia Capital Management",
       "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
       "capital_type": "VC manager",
@@ -1640,10 +2929,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
+          "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
+          "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx"
+      ],
+      "evidence_countries": [
+        "Qatar / Qatar Fund of Funds ecosystem"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-108",
+      "candidate_id": "WP22-MGR-098",
       "manager": "Human Capital",
       "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
       "capital_type": "VC manager",
@@ -1655,10 +2958,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
+          "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
+          "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx"
+      ],
+      "evidence_countries": [
+        "Qatar / Qatar Fund of Funds ecosystem"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-109",
+      "candidate_id": "WP22-MGR-099",
       "manager": "Cure by Deerfields",
       "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
       "capital_type": "VC manager",
@@ -1670,10 +2987,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
+          "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
+          "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx"
+      ],
+      "evidence_countries": [
+        "Qatar / Qatar Fund of Funds ecosystem"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-110",
+      "candidate_id": "WP22-MGR-100",
       "manager": "Qatar Development Bank — Q Fund",
       "anchor_country": "Qatar",
       "capital_type": "Public LP / fund-of-funds programme",
@@ -1685,10 +3016,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.qdb.qa/financing-and-funding/equity-and-investment/q-fund",
+          "regional_evidence": "Official QDB programme invests as LP in local and international VC funds; capital allocation is case-by-case.",
+          "anchor_country": "Qatar",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.qdb.qa/financing-and-funding/equity-and-investment/q-fund"
+      ],
+      "evidence_countries": [
+        "Qatar"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-111",
+      "candidate_id": "WP22-MGR-101",
       "manager": "Qatar Development Bank — Q Capital",
       "anchor_country": "Qatar",
       "capital_type": "Public investment / fund-manager partnership programme",
@@ -1700,10 +3045,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.qdb.qa/financing-and-funding/equity-and-investment/q-capital",
+          "regional_evidence": "Official QDB programme partners with Qatar-based and international VC managers; QDB remains the investor and retains portfolio oversight.",
+          "anchor_country": "Qatar",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.qdb.qa/financing-and-funding/equity-and-investment/q-capital"
+      ],
+      "evidence_countries": [
+        "Qatar"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-112",
+      "candidate_id": "WP22-MGR-102",
       "manager": "Qatar Investment Authority — VC Fund of Funds",
       "anchor_country": "Qatar",
       "capital_type": "Sovereign LP programme",
@@ -1715,10 +3074,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
+          "regional_evidence": "Official QIA programme launched 2024 to invest in international and regional VC funds; sovereign layer, not a PE/VC manager.",
+          "anchor_country": "Qatar",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx"
+      ],
+      "evidence_countries": [
+        "Qatar"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-113",
+      "candidate_id": "WP22-MGR-103",
       "manager": "Phaze Ventures",
       "anchor_country": "Oman",
       "capital_type": "VC / PE / fund manager or vehicle",
@@ -1730,10 +3103,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://phazeventures.com/",
+          "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://phazeventures.com/"
+      ],
+      "evidence_countries": [
+        "Oman"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-114",
+      "candidate_id": "WP22-MGR-104",
       "manager": "IDG Capital",
       "anchor_country": "Oman",
       "capital_type": "VC / PE / fund manager or vehicle",
@@ -1745,10 +3132,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://oia.gov.om/en/our-investments/future-fund-oman"
+      ],
+      "evidence_countries": [
+        "Oman"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-115",
+      "candidate_id": "WP22-MGR-105",
       "manager": "eWTP Arabia Capital",
       "anchor_country": "Oman",
       "capital_type": "VC / PE / fund manager or vehicle",
@@ -1760,10 +3161,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://oia.gov.om/en/our-investments/future-fund-oman"
+      ],
+      "evidence_countries": [
+        "Oman"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-116",
+      "candidate_id": "WP22-MGR-106",
       "manager": "Templewater",
       "anchor_country": "Oman",
       "capital_type": "VC / PE / fund manager or vehicle",
@@ -1775,10 +3190,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://oia.gov.om/en/our-investments/future-fund-oman"
+      ],
+      "evidence_countries": [
+        "Oman"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-117",
+      "candidate_id": "WP22-MGR-107",
       "manager": "Cyfr Capital",
       "anchor_country": "Oman",
       "capital_type": "VC / PE / fund manager or vehicle",
@@ -1790,25 +3219,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://oia.gov.om/en/our-investments/future-fund-oman"
+      ],
+      "evidence_countries": [
+        "Oman"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-118",
-      "manager": "Salica Investments",
-      "anchor_country": "Oman",
-      "capital_type": "VC / PE / fund manager or vehicle",
-      "ownership_layer": "INDEPENDENT_OR_SOVEREIGN_BACKED_RELATIONSHIP_TO_VERIFY",
-      "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
-      "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-119",
+      "candidate_id": "WP22-MGR-108",
       "manager": "Jasoor Ventures",
       "anchor_country": "Oman",
       "capital_type": "VC / PE / fund manager or vehicle",
@@ -1820,10 +3248,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://oia.gov.om/en/our-investments/future-fund-oman"
+      ],
+      "evidence_countries": [
+        "Oman"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-120",
+      "candidate_id": "WP22-MGR-109",
       "manager": "Oman Technology Fund",
       "anchor_country": "Oman",
       "capital_type": "VC / PE / fund manager or vehicle",
@@ -1835,10 +3277,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://oia.gov.om/en/our-investments/future-fund-oman"
+      ],
+      "evidence_countries": [
+        "Oman"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-121",
+      "candidate_id": "WP22-MGR-110",
       "manager": "Future Fund Oman",
       "anchor_country": "Oman",
       "capital_type": "Sovereign-backed public fund",
@@ -1850,25 +3306,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+          "regional_evidence": "OIA fund with IDG, eWTP and Templewater-linked private-capital vehicles; keep as sovereign-backed LP/platform, not independent PE manager.",
+          "anchor_country": "Oman",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://oia.gov.om/en/our-investments/future-fund-oman"
+      ],
+      "evidence_countries": [
+        "Oman"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-122",
-      "manager": "Investcorp",
-      "anchor_country": "Bahrain",
-      "capital_type": "PE / investment / venture platform",
-      "ownership_layer": "INDEPENDENT_OR_REGULATED_MANAGER_STRATEGY_TO_VERIFY",
-      "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
-      "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
-      "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
-      "funds_and_vehicles": "NOT_MAPPED",
-      "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
-    },
-    {
-      "candidate_id": "WP22-MGR-123",
+      "candidate_id": "WP22-MGR-111",
       "manager": "Arcapita",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -1880,10 +3335,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-124",
+      "candidate_id": "WP22-MGR-112",
       "manager": "Fajr Capital",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -1895,10 +3364,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-125",
+      "candidate_id": "WP22-MGR-113",
       "manager": "Oasis Capital",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -1910,10 +3393,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://oasiscapital.com.bh/oasis-capital/",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://oasiscapital.com.bh/oasis-capital/"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-126",
+      "candidate_id": "WP22-MGR-114",
       "manager": "Alef Capital",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -1925,10 +3422,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.alefcapital-bh.com/",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.alefcapital-bh.com/"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-127",
+      "candidate_id": "WP22-MGR-115",
       "manager": "Almoayed Ventures",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -1940,10 +3451,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-128",
+      "candidate_id": "WP22-MGR-116",
       "manager": "Tanami Capital",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -1955,10 +3480,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.tanamicapital.com/about/overview",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://www.tanamicapital.com/about/overview"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-129",
+      "candidate_id": "WP22-MGR-117",
       "manager": "ASMA Capital Partners",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -1970,10 +3509,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-130",
+      "candidate_id": "WP22-MGR-118",
       "manager": "Arabian Gulf Capital",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -1985,10 +3538,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-131",
+      "candidate_id": "WP22-MGR-119",
       "manager": "GFH Capital",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -2000,10 +3567,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-132",
+      "candidate_id": "WP22-MGR-120",
       "manager": "Osool Asset Management",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -2015,10 +3596,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-133",
+      "candidate_id": "WP22-MGR-121",
       "manager": "J Equity Partners",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -2030,10 +3625,24 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     },
     {
-      "candidate_id": "WP22-MGR-134",
+      "candidate_id": "WP22-MGR-122",
       "manager": "Tharawat Investment House",
       "anchor_country": "Bahrain",
       "capital_type": "PE / investment / venture platform",
@@ -2045,7 +3654,22 @@
       "current_activity": "NOT_VERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
-      "decision_grade": false
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+          "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        }
+      ],
+      "source_urls": [
+        "https://regulatoratlas.com/en/country/bh/investment-firm"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ]
     }
-  ]
+  ],
+  "duplicate_resolution": "Exact-name duplicates merged into one candidate with multiple source evidence entries; brand/legal entity aliases remain unresolved and must be manually reconciled."
 }
