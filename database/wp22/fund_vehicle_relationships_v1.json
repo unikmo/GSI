@@ -775,21 +775,41 @@
       "source_publication_date": "2024-03-06",
       "source_checked": "2026-12-11",
       "notes": "Arcapita announced final closing at SAR 1.8bn ($500m), with an unidentified GCC sovereign wealth fund and other institutions participating. Arcapita reported substantial deployment but no amount. Do not infer LP identity or deployed capital."
+    },
+    {
+      "id": "WP22-FUND-030",
+      "record_type": "LP_COMMITMENT_AGGREGATE",
+      "manager": "Kamco Invest",
+      "manager_candidate_id": "WP22-MGR-053",
+      "manager_legal_entity": "Kamco Investment Company K.S.C.P.",
+      "fund_or_platform": "Kamco Group aggregate commitments to invest in private equity funds (underlying funds undisclosed)",
+      "jurisdiction": "Kuwait / international",
+      "instrument": "LP commitments to multiple private equity funds",
+      "status": "AUDITED_UNCALLED_COMMITMENTS_AT_REPORTING_DATE",
+      "aggregate_uncalled_commitments_kd": 242887,
+      "prior_year_aggregate_uncalled_commitments_kd": 1310657,
+      "as_of_date": "2025-12-31",
+      "underlying_funds": null,
+      "capital_called_or_deployed": null,
+      "source_url": "https://www.kamcoinvest.com/sites/default/files/reports/pdf/12M%20Financial%20Results_0.pdf",
+      "source_publication_date": "2025 financial statements",
+      "source_checked": "2026-12-11",
+      "notes": "Audited consolidated statements disclose KD 242,887 outstanding commitments to invest in private equity funds at 31 December 2025 (2024: KD 1,310,657). The note explicitly describes these as uncalled capital that may be called by fund managers under investment agreements. This is Kamco Group's aggregate LP obligation, not GP dry powder, not capital deployed, and not attributable to any named underlying fund."
     }
   ],
   "reconciliation_summary": {
     "prior_relationship_records": 7,
     "added_relationship_records": 13,
-    "total_relationship_records": 29,
-    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments.",
-    "additional_relationship_records": 9,
+    "total_relationship_records": 30,
+    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments. Audited uncalled LP commitments are recorded as obligations, not as deployable capital or GP dry powder.",
+    "additional_relationship_records": 22,
     "manager_equity_relationship_records": 1
   },
   "manager_equity_relationships": [
     {
       "id": "WP22-MGR-EQ-001",
       "manager": "Tanami Capital",
-      "manager_candidate_id": "WP22-MGR-114",
+      "manager_candidate_id": "WP22-MGR-116",
       "investor": "Bahrain Mumtalakat Holding Company",
       "investor_type": "Bahrain sovereign wealth fund",
       "relationship": "Strategic equity investment into the Tanami digital private-markets platform (not a fund LP commitment)",
