@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-22A",
+  "status": "BOUNDED_DISCOVERY_ACCEPTED_WITH_EXPLICIT_VERIFICATION_GAPS",
+  "as_of": "2026-12-11",
+  "canonical_branch": "research/v9-8-historical-and-consortium-2026-11-15",
+  "acceptance_scope": "Bounded discovery and evidence classification across Saudi Arabia, UAE, Qatar, Kuwait, Bahrain and Oman. This acceptance does not certify every candidate as an active GP or certify current appetite, dry powder, decision-makers or decision-grade suitability.",
+  "checks": [
+    {
+      "id": "A1",
+      "requirement": "All six GCC countries represented in discovery and country coverage matrix.",
+      "status": "PASS",
+      "evidence": [
+        "database/wp22/regional_manager_discovery_v1.json",
+        "database/wp22/country_coverage_matrix_v1.json"
+      ]
+    },
+    {
+      "id": "A2",
+      "requirement": "Every discovery candidate has a stable ID, country/evidence anchor, classification layer, source URL, verification state and next action.",
+      "status": "PASS_WITH_SOURCE_DATE_GAPS",
+      "evidence": [
+        "database/wp22/regional_manager_discovery_v1.json",
+        "database/wp22/manager_universe_reconciliation_v1.json"
+      ]
+    },
+    {
+      "id": "A3",
+      "requirement": "Private fund managers, direct PE investors, public/sovereign LPs, corporate venture platforms, regulated investment-company leads and historical predecessors are separate layers.",
+      "status": "PASS",
+      "evidence": [
+        "database/wp22/regional_manager_discovery_v1.json",
+        "database/wp17d/access.mjs"
+      ]
+    },
+    {
+      "id": "A4",
+      "requirement": "Regulatory leads are kept separate from confirmed PE/VC managers; registration does not imply PE/VC mandate.",
+      "status": "PASS",
+      "evidence": [
+        "database/wp22/regulatory_manager_leads_v1.json",
+        "database/wp17d/access.mjs"
+      ]
+    },
+    {
+      "id": "A5",
+      "requirement": "Original 12-manager seed reconciled, including Gulf Capital, Waha Capital and NBK Capital Partners successor chain.",
+      "status": "PASS",
+      "evidence": [
+        "database/wp22/regional_manager_discovery_v1.json",
+        "database/wp22/manager_universe_reconciliation_v1.json"
+      ]
+    },
+    {
+      "id": "A6",
+      "requirement": "Source dates, current fund activity, ownership, active investment period and exact vehicle are populated where known; unknowns remain unknown.",
+      "status": "PARTIAL_OPEN",
+      "evidence": [
+        "database/wp22/manager_universe_reconciliation_v1.json",
+        "database/wp22/fund_vehicle_relationships_v1.json"
+      ]
+    },
+    {
+      "id": "A7",
+      "requirement": "No discovery candidate is automatically decision-grade or treated as current appetite/available capital.",
+      "status": "PASS",
+      "evidence": [
+        "database/wp22/regional_manager_discovery_v1.json",
+        "database/wp17d/access.mjs"
+      ]
+    },
+    {
+      "id": "A8",
+      "requirement": "WP-17B matching engine and regression suite classify public, direct, legacy and PE/VC entities distinctly.",
+      "status": "CI_PENDING",
+      "evidence": [
+        "database/wp17d/access.mjs",
+        "database/wp17b/engine.test.mjs"
+      ]
+    }
+  ],
+  "counts": {
+    "discovery_candidates": 141,
+    "regulatory_leads": 48,
+    "confirmed_current_private_pe_vc_gps": "NOT_CERTIFIED",
+    "discovery_rows_with_unverified_legal_entity_status": 121,
+    "decision_grade_promotions": 0
+  },
+  "limitations": [
+    "141 candidate rows plus 48 regulatory leads are not 189 distinct PE/VC GPs; there is overlap.",
+    "Current active status and legal-entity verification remain open for 121 discovery rows.",
+    "Country coverage is strongest for Saudi Arabia and Oman public/private partnership evidence; Qatar and parts of Bahrain/UAE remain less complete.",
+    "Current appetite, dry powder, fund investment periods, exact fund-level LP commitments and decision authority remain unverified unless separately evidenced.",
+    "Source publication dates remain missing for several reports and manager profiles; no dates have been fabricated."
+  ],
+  "next_work_packages": [
+    "WP-22B exact fund/vehicle/LP/investment mapping",
+    "WP-22C current people and portfolio-company executive coverage",
+    "WP-22D capital suitability and commercial partnership suitability",
+    "WP-22E verified portfolio-company commercial opportunities"
+  ]
+}
