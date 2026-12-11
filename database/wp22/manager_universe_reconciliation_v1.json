@@ -27,7 +27,7 @@
       ],
       "coverage": "STRONG_DISCOVERY",
       "gaps": [
-        "2025 fund panels identify 49 supported funds/managers, not every active GP or current vehicle.",
+        "SVC panels identify named fund managers, not every active GP or current vehicle.",
         "2025 active PE investors include direct investors and institutions, not only managers.",
         "2026 CMA licensed firms require PE/VC strategy and commencement verification.",
         "Fund-level legal entity, vintage, investment period and dry powder are not fully mapped."
@@ -61,9 +61,9 @@
       ],
       "coverage": "MODERATE_REGULATORY_DISCOVERY",
       "gaps": [
-        "The CMA fund list contains many conventional, real-estate, money-market and public-market funds; PE/VC strategies are not inferred.",
+        "The CMA fund list contains conventional, real-estate, money-market and public-market funds; PE/VC strategies are not inferred.",
         "Need identify private-equity, private-credit and venture vehicles from fund prospectuses and manager pages.",
-        "Need reconcile NBK Capital Partners succession to Janus Henderson."
+        "NBK Capital Partners was acquired and renamed; current successor is Janus Henderson Emerging Markets Private Investments Limited."
       ]
     },
     {
@@ -138,7 +138,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -160,7 +160,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -180,7 +180,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -200,7 +200,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -220,7 +220,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -240,7 +240,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -260,7 +260,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -284,7 +284,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -306,7 +306,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -328,7 +328,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -350,7 +350,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -362,7 +362,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -370,7 +370,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -382,10 +382,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/",
-        "https://www.cbk.gov.kw/en/supervision/regulated-entities/investment-companies/conventional",
-        "https://arzan.com.kw/en/arzan-venture-capital/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -393,7 +390,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -405,7 +402,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -413,7 +410,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -425,7 +422,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -433,7 +430,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -445,7 +442,7 @@
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -453,7 +450,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -465,7 +462,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -473,7 +470,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -485,8 +482,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -494,7 +490,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -506,7 +502,7 @@
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -514,7 +510,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -526,8 +522,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -535,7 +530,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -549,8 +544,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -558,7 +552,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -570,7 +564,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -578,7 +572,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -590,7 +584,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -598,7 +592,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -610,7 +604,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -618,7 +612,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -630,7 +624,7 @@
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -638,7 +632,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -650,8 +644,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -659,7 +652,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -671,7 +664,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -679,7 +672,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -691,7 +684,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -699,7 +692,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -713,7 +706,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -721,7 +714,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -735,8 +728,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / PE manager",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://oia.gov.om/en/our-investments/future-fund-oman"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -744,7 +736,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -756,7 +748,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -764,7 +756,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -776,7 +768,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -784,7 +776,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -796,7 +788,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -804,7 +796,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -816,7 +808,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -824,7 +816,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -836,7 +828,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -844,7 +836,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -856,7 +848,7 @@
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -864,7 +856,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -876,7 +868,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -884,7 +876,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -896,7 +888,7 @@
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -904,7 +896,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -916,7 +908,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -924,7 +916,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -936,8 +928,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -945,7 +936,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -957,7 +948,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -965,7 +956,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -977,7 +968,7 @@
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -985,7 +976,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -997,7 +988,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -1005,7 +996,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1017,7 +1008,7 @@
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -1025,7 +1016,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1037,8 +1028,7 @@
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
-        "https://uaeventurecapital.com/"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -1046,7 +1036,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1058,7 +1048,7 @@
       "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
       "capital_type": "VC / venture platform",
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
       ],
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
@@ -1066,7 +1056,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1086,7 +1076,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Private-credit manager identity is evidenced; do not classify as PE/VC.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -1106,7 +1096,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Private-credit manager identity is evidenced; do not classify as PE/VC.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -1126,7 +1116,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Private-credit manager identity is evidenced; do not classify as PE/VC.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -1146,7 +1136,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1166,7 +1156,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1186,7 +1176,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1207,7 +1197,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1227,7 +1217,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1247,7 +1237,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1267,7 +1257,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1287,7 +1277,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1307,7 +1297,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1327,7 +1317,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1347,7 +1337,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1367,7 +1357,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1387,7 +1377,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1407,7 +1397,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1427,7 +1417,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1527,7 +1517,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1547,7 +1537,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1567,7 +1557,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1587,7 +1577,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1607,7 +1597,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1627,7 +1617,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1647,7 +1637,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1667,7 +1657,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1687,7 +1677,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1707,7 +1697,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1727,7 +1717,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1747,7 +1737,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1767,7 +1757,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1787,7 +1777,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1807,7 +1797,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1827,7 +1817,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1847,7 +1837,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1867,7 +1857,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1887,7 +1877,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1907,7 +1897,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1927,7 +1917,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1947,7 +1937,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1967,7 +1957,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -1987,7 +1977,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2007,7 +1997,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2029,7 +2019,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "VC manager identity is evidenced; current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2049,7 +2039,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2069,7 +2059,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2089,7 +2079,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2109,7 +2099,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2129,7 +2119,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2211,7 +2201,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "VC manager identity is evidenced; current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2231,7 +2221,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2251,7 +2241,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2271,7 +2261,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2291,7 +2281,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "VC manager identity is evidenced; current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2311,7 +2301,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2334,7 +2324,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2376,7 +2366,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2396,7 +2386,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2416,7 +2406,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2436,7 +2426,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2456,7 +2446,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2476,7 +2466,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2496,7 +2486,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2516,7 +2506,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2536,7 +2526,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2556,7 +2546,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2576,7 +2566,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2596,7 +2586,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2616,7 +2606,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2636,7 +2626,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "VC manager identity is evidenced; current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2656,7 +2646,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2676,7 +2666,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2696,7 +2686,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Private-credit manager identity is evidenced; do not classify as PE/VC.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2716,7 +2706,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2736,7 +2726,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Private-credit manager identity is evidenced; do not classify as PE/VC.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2756,7 +2746,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2776,7 +2766,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2796,7 +2786,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2816,7 +2806,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2836,7 +2826,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2856,7 +2846,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2876,7 +2866,7 @@
       "funds_and_vehicles": "NOT_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Candidate evidence does not establish a current PE/VC manager mandate.",
+      "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     },
     {
@@ -2896,7 +2886,7 @@
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2912,7 +2902,7 @@
       ],
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
       "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
-      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "current_activity": "CURRENT_LISTED_ISSUER_PROFILE",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
@@ -2932,7 +2922,7 @@
       ],
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
       "verification_status": "HISTORICAL_PREDECESSOR_SUCCESSOR_CONFIRMED",
-      "current_activity": "PREDECESSOR_ACQUIRED",
+      "current_activity": "ACQUIRED_AND_RENAMED",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
@@ -2952,11 +2942,11 @@
       ],
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
       "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
-      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "current_activity": "CURRENT_MANAGER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
-      "classification_reason": "Manager/fund identity is evidenced, but current fund, investment period, appetite and capital availability still require separate QA.",
+      "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
       "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
     },
     {
@@ -2976,7 +2966,7 @@
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
-      "classification_reason": "Direct investor/platform, not necessarily third-party fund manager; assess as separate direct-investor layer.",
+      "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
       "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
     }
   ]
