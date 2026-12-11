@@ -329,9 +329,7 @@
       "countries": [
         "Germany"
       ],
-      "sectors": [
-        "HEALTHCARE"
-      ],
+      "sectors": [],
       "amount_millions": 50,
       "currency": "USD",
       "do_not_approach": [],
