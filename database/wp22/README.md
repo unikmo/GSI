@@ -268,4 +268,4 @@ Eight further fund/vehicle records were added, plus one separately typed manager
 
 **Oman fund linkage correction:** WP22-FUND-003/004/005 now explicitly identify IDG Capital / eWTP Arabia Capital / Templewater as the managers and link them to WP-22 manager candidate IDs 104/105/106 respectively.
 
-The register now contains 54 relationship records: seven original records plus 47 additions. It is not a count of 54 active funds; the records include historical funds, LP commitments, aggregate programmes and platform-level capital. Current fund capacity remains unknown unless explicitly disclosed.
+The register now contains 54 relationship records: seven original records plus 47 additions. Khwarizmi Fund II's reported first close is **greater than** SAR 270m / $70m; stored values are lower bounds, not exact close totals. It is not a count of 54 active funds; the records include historical funds, LP commitments, aggregate programmes and platform-level capital. Current fund capacity remains unknown unless explicitly disclosed.
