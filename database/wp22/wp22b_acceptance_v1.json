@@ -8,11 +8,11 @@
   "handoff_ledger": "database/wp22/WP-22B_HANDOFF_2026-12-11.md",
   "counts": {
     "pre_existing_relationships": 7,
-    "additional_relationships_staged": 39,
-    "total_relationship_records": 46,
-    "manager_candidate_links": 44,
+    "additional_relationships_staged": 47,
+    "total_relationship_records": 54,
+    "manager_candidate_links": 52,
     "investor_candidate_links": 1,
-    "manager_capital_relationship_records": 1,
+    "manager_capital_relationship_records": 2,
     "decision_grade_promotions": 0
   },
   "checks": [
@@ -36,7 +36,7 @@
     {
       "id": "B3",
       "requirement": "Link manager records to existing WP-22 candidate IDs where available.",
-      "status": "PASS_WITH_ONE_INSTITUTION_LEVEL_PROGRAMME",
+      "status": "PASS_WITH_TWO_NON_MANAGER_RECORDS",
       "evidence": [
         "database/wp22/fund_vehicle_relationships_v1.json"
       ]
@@ -84,18 +84,19 @@
     "MEVP MEVF IV has conflicting published current size figures ($105m on manager page; $96m on EIB project page) alongside the $150m original launch target; confirmation from GP is outstanding.",
     "The Derayah/HOF Capital record is an LP commitment by Derayah, not a Derayah-managed fund; the HOF manager is not currently part of the 141 GCC manager candidate universe.",
     "Derayah's planned Local VC Fund is a pipeline item from its 3Q2026 presentation and is not treated as launched.",
-    "Olive Rock Fund I's $350m figure is the pre-launch target announced in March 2021; final fund size and close amount are not disclosed."
+    "Olive Rock Fund I's $350m figure is the pre-launch target announced in March 2021; final fund size and close amount are not disclosed.",
+    "Nuwa Fund I's 45% deployment figure is from DFDF's 2023 annual report and is not current dry powder.",
+    "Raed III's SVC commitment amount and total fund size are undisclosed.",
+    "Khwarizmi Fund II first close exceeds SAR 270m; the reported $100m–$120m target remains a fundraising target, not a final close.",
+    "SEEDRA Fund II size and Jada/SVC commitment amounts are undisclosed; the company's SAR 7m share capital is not fund capital.",
+    "Oasis Capital's direct PE platform has no named commingled fund identified in this bounded public review.",
+    "Fajr Capital's >$700m figure relates to 2009 founding platform capital and cannot be allocated to a named fund or treated as current AUM."
   ],
   "ci_evidence": {
-    "status": "LATEST_BRANCH_COMMIT_RUN_IN_PROGRESS; PREVIOUS_BATCH_RUN_PASSED",
-    "latest_register_commit": "eabc04869cc7ebd5e39953891e35b54fb6976155",
-    "latest_documentation_commit": "9db0b31a13c08e37076524e5e7759f7de900abcb",
-    "latest_run_number": 205,
-    "latest_run_id": 48785197184,
-    "latest_run_url": "https://github.com/unikmo/GSI/actions/runs/48785197184",
-    "prior_batch_run_number": 201,
-    "prior_batch_run_id": 48784977678,
-    "prior_batch_conclusion": "success",
-    "prior_batch_url": "https://github.com/unikmo/GSI/actions/runs/48784977678"
+    "status": "LATEST_BRANCH_COMMIT_RUN_PENDING",
+    "latest_register_commit": "4a4d64889322d2e16bc9c17ed0d8b3e909082b04",
+    "run_number": null,
+    "run_id": null,
+    "url": null
   }
 }
