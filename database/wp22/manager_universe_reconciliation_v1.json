@@ -176,7 +176,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-002",
@@ -201,7 +205,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-003",
@@ -222,7 +230,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-004",
@@ -243,7 +255,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-005",
@@ -266,7 +282,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-006",
@@ -287,7 +307,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-007",
@@ -308,7 +332,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-008",
@@ -333,7 +361,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-009",
@@ -356,7 +388,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-010",
@@ -381,7 +417,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-011",
@@ -404,7 +444,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-012",
@@ -427,7 +471,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-013",
@@ -448,7 +496,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-014",
@@ -471,7 +523,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-015",
@@ -494,7 +550,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-016",
@@ -515,7 +575,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-017",
@@ -538,7 +602,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-018",
@@ -559,7 +627,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-019",
@@ -580,7 +652,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-020",
@@ -603,7 +679,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-021",
@@ -628,7 +708,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-022",
@@ -649,7 +733,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-023",
@@ -670,7 +758,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-024",
@@ -691,7 +783,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-025",
@@ -712,7 +808,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-026",
@@ -733,7 +833,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-027",
@@ -754,7 +858,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-028",
@@ -775,7 +883,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-029",
@@ -798,7 +910,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-030",
@@ -821,7 +937,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-031",
@@ -842,7 +962,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-032",
@@ -863,7 +987,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-033",
@@ -884,7 +1012,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-034",
@@ -905,7 +1037,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-035",
@@ -926,7 +1062,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-036",
@@ -947,7 +1087,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-037",
@@ -968,7 +1112,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-038",
@@ -989,7 +1137,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-039",
@@ -1010,7 +1162,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-040",
@@ -1031,7 +1187,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-041",
@@ -1052,7 +1212,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-042",
@@ -1073,7 +1237,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-043",
@@ -1094,7 +1262,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-044",
@@ -1115,7 +1287,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-045",
@@ -1136,7 +1312,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-046",
@@ -1157,7 +1337,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-047",
@@ -1178,7 +1362,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-048",
@@ -1199,7 +1387,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-049",
@@ -1220,7 +1412,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-050",
@@ -1241,7 +1437,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-051",
@@ -1262,7 +1462,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-052",
@@ -1283,7 +1487,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-053",
@@ -1305,7 +1513,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-054",
@@ -1326,7 +1538,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-055",
@@ -1347,7 +1563,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-056",
@@ -1368,7 +1588,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-057",
@@ -1389,7 +1613,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-058",
@@ -1410,7 +1638,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-059",
@@ -1431,7 +1663,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-060",
@@ -1452,7 +1688,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-061",
@@ -1473,7 +1713,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-062",
@@ -1494,7 +1738,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-063",
@@ -1515,7 +1763,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-064",
@@ -1536,7 +1788,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-065",
@@ -1557,7 +1813,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-066",
@@ -1578,7 +1838,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-067",
@@ -1599,7 +1863,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-068",
@@ -1620,7 +1888,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-069",
@@ -1643,7 +1915,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-070",
@@ -1666,7 +1942,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-071",
@@ -1688,7 +1968,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-072",
@@ -1711,7 +1995,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-073",
@@ -1733,7 +2021,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-074",
@@ -1755,7 +2047,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-075",
@@ -1777,7 +2073,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-076",
@@ -1798,7 +2098,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-077",
@@ -1820,7 +2124,27 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [
+        {
+          "fund": "Iliad Partners Tech Ventures Fund I",
+          "fund_size_usd_millions": 50,
+          "status": "ANNOUNCED_FIRST_CLOSE",
+          "announcement_date": "2024-12-10",
+          "lp_backers_named": [
+            "Jada Fund of Funds (PIF company)",
+            "Olayan Family",
+            "Masarrah Investment Company"
+          ],
+          "individual_lp_commitments": null,
+          "capital_deployed": null,
+          "source_url": "https://www.iliad-partners.com/news/iliad-fund-announcement",
+          "note": "The $50m is fund size at first close, not the amount invested by Jada/PIF or any single LP."
+        }
+      ],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-078",
@@ -1841,7 +2165,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-079",
@@ -1862,7 +2190,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-080",
@@ -1885,7 +2217,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-081",
@@ -1907,7 +2243,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-082",
@@ -1928,7 +2268,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-083",
@@ -1950,7 +2294,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-084",
@@ -1971,7 +2319,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-085",
@@ -1992,7 +2344,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-086",
@@ -2013,7 +2369,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-087",
@@ -2034,7 +2394,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-088",
@@ -2055,7 +2419,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-089",
@@ -2076,7 +2444,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-090",
@@ -2097,7 +2469,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-091",
@@ -2118,7 +2494,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-092",
@@ -2139,7 +2519,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-093",
@@ -2160,7 +2544,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-094",
@@ -2184,7 +2572,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-095",
@@ -2205,7 +2597,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-096",
@@ -2226,7 +2622,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-097",
@@ -2247,7 +2647,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-098",
@@ -2268,7 +2672,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-099",
@@ -2289,7 +2697,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-100",
@@ -2310,7 +2722,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-101",
@@ -2331,7 +2747,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-102",
@@ -2352,7 +2772,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-103",
@@ -2377,7 +2801,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-104",
@@ -2398,7 +2826,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-105",
@@ -2419,7 +2851,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-106",
@@ -2440,7 +2876,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-107",
@@ -2461,7 +2901,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-108",
@@ -2482,7 +2926,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-109",
@@ -2506,7 +2954,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-110",
@@ -2527,7 +2979,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-111",
@@ -2552,7 +3008,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-112",
@@ -2576,7 +3036,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-113",
@@ -2598,7 +3062,22 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [
+        {
+          "investor": "Gulf sovereign wealth funds (unnamed)",
+          "relationship": "Manager-claimed institutional backing",
+          "status": "MANAGER_CLAIM_UNCORROBORATED_BY_NAMED_LP_DISCLOSURE",
+          "amount": null,
+          "stake": null,
+          "exact_vehicle": null,
+          "source_url": "https://oasiscapital.com.bh/oasis-capital/",
+          "note": "Oasis says it is backed by prominent GCC sovereign wealth funds, financial institutions and families; no named sovereign LP or commitment amount is disclosed on the cited page."
+        }
+      ],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-114",
@@ -2619,7 +3098,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-115",
@@ -2640,7 +3123,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-116",
@@ -2663,7 +3150,26 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [
+        {
+          "investor": "Bahrain Mumtalakat Holding Company",
+          "relationship": "Strategic investment in Tanami digital private-markets platform",
+          "status": "ANNOUNCED_CLAIMED",
+          "announcement_date": "2026-11-02",
+          "signed": false,
+          "completed": false,
+          "funded": false,
+          "amount": null,
+          "stake": null,
+          "exact_vehicle": null,
+          "source_url": "https://www.mumtalakat.bh/news-media/press-releases/on-the-sidelines-of-gateway-gulf-2026-mumtalakat-announces-strategic-investment-in-tanami",
+          "note": "Mumtalakat's official announcement states a strategic investment; amount, stake, legal investing vehicle and completion/funding evidence are undisclosed."
+        }
+      ],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-117",
@@ -2684,7 +3190,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-118",
@@ -2705,7 +3215,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-119",
@@ -2727,7 +3241,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-120",
@@ -2748,7 +3266,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-121",
@@ -2770,7 +3292,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-122",
@@ -2791,7 +3317,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-123",
@@ -2812,7 +3342,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-124",
@@ -2833,7 +3367,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-125",
@@ -2854,7 +3392,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-126",
@@ -2875,7 +3417,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-127",
@@ -2896,7 +3442,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-128",
@@ -2917,7 +3467,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-129",
@@ -2938,7 +3492,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-130",
@@ -2959,7 +3517,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-131",
@@ -2980,7 +3542,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-132",
@@ -3001,7 +3567,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-133",
@@ -3022,7 +3592,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-134",
@@ -3043,7 +3617,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-135",
@@ -3064,7 +3642,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-136",
@@ -3085,7 +3667,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Discovery candidate only; current legal entity, strategy and activity require further QA.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-137",
@@ -3107,7 +3693,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-138",
@@ -3129,7 +3719,21 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Public, sovereign or government-backed capital provider; retain in separate sovereign/public layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [
+        {
+          "investor": "Mubadala Investment Company",
+          "relationship": "Anchor shareholder",
+          "status": "OFFICIAL_ISSUER_PROFILE_DISCLOSURE",
+          "stake": null,
+          "exact_vehicle": null,
+          "source_url": "https://www.adx.ae/en/main-market/company-profile/waha/overview",
+          "note": "ADX issuer profile identifies Mubadala as an anchor shareholder; percentage and exact shareholding vehicle are undisclosed."
+        }
+      ],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-139",
@@ -3150,7 +3754,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Acquired/renamed predecessor; use successor entity for current matching.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": "Janus Henderson Emerging Markets Private Investments Limited",
+      "predecessor_entity": null
     },
     {
       "candidate_id": "WP22-MGR-140",
@@ -3172,7 +3780,11 @@
       "can_be_considered_in_PE_VC_suitability": true,
       "decision_grade": false,
       "classification_reason": "Manager/fund identity or regulated manager activity is evidenced; current fund, investment period, appetite, ticket and available capital still require separate QA.",
-      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people."
+      "next_action": "Verify current active fund(s), vintage, investment period, fund-specific geography/stage/ticket and people.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": "NBK Capital Partners"
     },
     {
       "candidate_id": "WP22-MGR-141",
@@ -3194,7 +3806,11 @@
       "can_be_considered_in_PE_VC_suitability": false,
       "decision_grade": false,
       "classification_reason": "Direct investor or investment platform, not necessarily third-party fund manager; assess in a separate direct-investor layer.",
-      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced."
+      "next_action": "Reconcile legal entity, ownership and current activity; only promote if mandate is evidenced.",
+      "institutional_relationships": [],
+      "fund_relationships": [],
+      "successor_entity": null,
+      "predecessor_entity": null
     }
   ]
 }
