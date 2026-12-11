@@ -22,13 +22,11 @@ No separate people master is to be created. Preserve existing PI identifiers, in
 
 The current branch contains three staged WP-19A regional evidence files with **83 rows** and **8 distinct managers** represented in those transaction/portfolio evidence batches: Investcorp, Gulf Capital, Jadwa Investment, Shorooq, Arcapita, Fajr Capital, Aliph Capital and Raed Ventures.
 
-The existing 12-manager discovery seed is: Investcorp, Gulf Capital, Jadwa Investment, Shorooq, Waha Capital, Arcapita, Global Ventures, Fajr Capital, BECO Capital, NBK Capital Partners, Aliph Capital and Raed Ventures.
+The original 12-manager discovery seed was: Investcorp, Gulf Capital, Jadwa Investment, Shorooq, Waha Capital, Arcapita, Global Ventures, Fajr Capital, BECO Capital, NBK Capital Partners, Aliph Capital and Raed Ventures.
 
-The 12 are a seed list, **not a complete GCC universe**. The 83 staged rows are not all completed transactions: they include announced, acquired/reported, portfolio-listed and historical evidence, and are not decision-grade by default.
+The 12 were a seed list, **not a complete GCC universe**. WP-22A has now added a deduplicated discovery register of **122 candidate organisations** from 134 source mentions. This is deliberately broader than confirmed PE/VC GPs: it also contains sovereign/public LP programmes, government-backed platforms, corporate venture arms and regulated investment companies whose PE/VC strategy remains unverified. It is a discovery universe, not a claim that 122 active private-equity managers have been verified. Exact-name duplicates are merged; brand/legal-entity aliases remain open. The 83 staged WP-19A rows are not all completed transactions: they include announced, acquired/reported, portfolio-listed and historical evidence, and are not decision-grade by default.
 
-Existing People Intelligence readback:
-- People master: 2,136 records.
-- Role evidence: 2,554 rows.
+Existing People Intelligence readback before WP-22C additions was 2,136 people and 2,554 role rows. **Current readback after WP-22C: 2,148 people and 2,566 role rows.** Twelve new public-team roster entries were appended with preserved PI sequence numbers: seven at Phaze Ventures and five at Rasmal Ventures. All are `CURRENT_ROSTER_DATE_UNCONFIRMED`; they are not current-confirmed or approach-eligible, and contact permission remains `NOT_ESTABLISHED`.
 - Manager-specific role rows/unique names (label-exact matching): Investcorp 67/67; Gulf Capital 35/26; Jadwa Investment 26/17; Shorooq 27/27; Waha Capital 14/14; Arcapita 10/10; Global Ventures 6/6; Fajr Capital 4/4; BECO Capital 4/4; Aliph Capital 1/1; NBK Capital Partners 0/0; Raed Ventures 0/0.
 - These are recorded role-evidence rows, **not verified current decision-makers**. Many carry historical, announced or roster-not-current-confirmed temporal states.
 - People master identity status is predominantly review/seed status; contact permission is not established by mere inclusion.
