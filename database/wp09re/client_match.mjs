@@ -1,11 +1,11 @@
-const norm=s=>String(s??"").normalize("NFKC").toLowerCase().trim();
+const norm=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu," ").trim().replace(/\\s+/g," ");\nconst containsPhrase=(text,term)=>(" "+norm(text)+" ").includes(" "+norm(term)+" ");
 function match(client,records,roles,edges){
  const terms=(client.terms??[]).map(norm).filter(Boolean);
  if(!terms.length)throw Error("Client investment thesis terms required");
  return records.flatMap(r=>{
  const decision=norm(r.inclusion_decision);
  if(!decision||/exclude|hold|monitor|duplicate|period_research/.test(decision)||!r.primary_source)return [];
- const hits=terms.filter(t=>norm(r.target_or_event).includes(t));
+ const hits=terms.filter(t=>containsPhrase(r.target_or_event,t));
  if(!hits.length)return [];
  const geo=(client.countries??[]).some(c=>norm(c)===norm(r.destination_country));
  const exactRoles=roles.filter(x=>norm(x.institution)===norm(r.investing_entity)&&x.source_url&&x.person_id);
