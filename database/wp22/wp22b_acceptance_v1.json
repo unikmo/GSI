@@ -83,11 +83,12 @@
     "Mumtalakat's strategic investment in Tanami is recorded as a manager/platform capital relationship; the instrument is not publicly specified and is not classified as equity.",
     "MEVP MEVF IV has conflicting published current size figures ($105m on manager page; $96m on EIB project page) alongside the $150m original launch target; confirmation from GP is outstanding.",
     "The Derayah/HOF Capital record is an LP commitment by Derayah, not a Derayah-managed fund; the HOF manager is not currently part of the 141 GCC manager candidate universe.",
-    "Derayah's planned Local VC Fund is a pipeline item from its 3Q2026 presentation and is not treated as launched."
+    "Derayah's planned Local VC Fund is a pipeline item from its 3Q2026 presentation and is not treated as launched.",
+    "Olive Rock Fund I's $350m figure is the pre-launch target announced in March 2021; final fund size and close amount are not disclosed."
   ],
   "ci_evidence": {
     "status": "LATEST_COMMIT_RUN_PENDING",
-    "latest_register_commit": "43d744e27f5ddbd53693dfa932a2f187ceeeb9a5",
+    "latest_register_commit": "eabc04869cc7ebd5e39953891e35b54fb6976155",
     "run_number": null,
     "run_id": null,
     "url": null
