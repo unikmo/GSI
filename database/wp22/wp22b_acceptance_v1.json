@@ -87,10 +87,15 @@
     "Olive Rock Fund I's $350m figure is the pre-launch target announced in March 2021; final fund size and close amount are not disclosed."
   ],
   "ci_evidence": {
-    "status": "LATEST_COMMIT_RUN_PENDING",
+    "status": "LATEST_BRANCH_COMMIT_RUN_IN_PROGRESS; PREVIOUS_BATCH_RUN_PASSED",
     "latest_register_commit": "eabc04869cc7ebd5e39953891e35b54fb6976155",
-    "run_number": null,
-    "run_id": null,
-    "url": null
+    "latest_documentation_commit": "9db0b31a13c08e37076524e5e7759f7de900abcb",
+    "latest_run_number": 205,
+    "latest_run_id": 48785197184,
+    "latest_run_url": "https://github.com/unikmo/GSI/actions/runs/48785197184",
+    "prior_batch_run_number": 201,
+    "prior_batch_run_id": 48784977678,
+    "prior_batch_conclusion": "success",
+    "prior_batch_url": "https://github.com/unikmo/GSI/actions/runs/48784977678"
   }
 }
