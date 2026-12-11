@@ -16,22 +16,24 @@ const profileCandidates=(client,profiles)=>{
  const terms=(client.terms??[]).join(" ");
  const termSector=Object.entries(sectorPatterns).filter(([,re])=>re.test(terms)).map(([k])=>k);
  if((client.terms??[]).length&&!termSector.length)return [];
- const sectors=termSector.length?termSector:requested;
+ const sectors=[...new Set([...termSector,...requested.filter(k=>sectorPatterns[k])])];
+ if(!sectors.length)return [];
  return profiles.flatMap(p=>{
   const actor=p.actor??p.institution??p.manager, source=p.source??p.source_url;
-  const strategy=[p.strategy,p.scope,p.routes,p.geography].filter(Boolean).join(" "), geo=String(p.geography??"");
+  const strategy=[p.strategy,p.scope,p.routes,p.sectors,p.geography].filter(Boolean).flat().join(" "), geo=Array.isArray(p.geography)?p.geography.join(" "):String(p.geography??"");
   if(!actor||!sourceURL(source)||!sectors.some(k=>sectorPatterns[k]?.test(strategy)))return [];
   const sector=sectors.find(k=>sectorPatterns[k]?.test(strategy));
   const global=/global|international|worldwide/i.test(geo);
-  const local=(client.countries??[]).some(x=>canonicalCountry(geo).includes(canonicalCountry(x)));
+  const gccCountries=["saudi arabia","united arab emirates","qatar","kuwait","bahrain","oman"];
+  const local=(/gcc|mena|middle east|regional/i.test(geo)&&(client.countries??[]).some(x=>gccCountries.includes(canonicalCountry(x))))||(client.countries??[]).some(x=>canonicalCountry(geo).includes(canonicalCountry(x)));
   if(!global&&!local)return [];
-  return [{investor:actor,classification:"PUBLIC_STRATEGY_SECTOR_CONTEXT",sector,geography:global?"GLOBAL_MANDATE_CONTEXT":"GEOGRAPHY_CONTEXT_MATCH",strategy:p.strategy??p.scope,source,publication_date:p.statement_date??null,current_appetite:"NOT_ESTABLISHED",ticket:"UNKNOWN",decision_grade:false}];
+  return [{investor:actor,investor_type:p.capital_type??"SOVEREIGN_OR_PUBLIC_INSTITUTION",ownership_layer:p.ownership_layer??"NOT_ESTABLISHED",classification:"PUBLIC_STRATEGY_SECTOR_CONTEXT",sector,geography:global?"GLOBAL_MANDATE_CONTEXT":"GEOGRAPHY_CONTEXT_MATCH",strategy:p.strategy??p.scope,source,publication_date:p.statement_date??null,current_appetite:"NOT_ESTABLISHED",ticket:"UNKNOWN",decision_grade:false}];
  }).filter((x,i,a)=>a.findIndex(y=>norm(y.investor)===norm(x.investor)&&y.sector===x.sector)===i);
 };
 export const phrase=(text,term)=>!!norm(term)&&(" "+norm(text)+" ").includes(" "+norm(term)+" ");
 export function currentRole(r){const s=String(r["Temporal status"]??"");const role=String(r.Role??"");return /^(CURRENT|CURRENT_CONFIRMED|VERIFIED_CURRENT)$/.test(s)&&!/former|historical|counsel|lawyer|attorney|\b(?:19\d\d|20[012][0-4])\b/i.test(role+" "+s)&&!!r["Source URL as recorded"];}
 const layers=["wp10a/wp10b_run1","wp10a/wp10b_run2","wp12a/wp12b_run1","wp12a/wp12b_run2","wp13a/opportunities_run1","wp13a/opportunities_run2"];
-export function loadIntegrated(read,signalPaths){const db=loadSnapshot(read);const json=p=>JSON.parse(read("database/"+p+".json"));return {db,regional:[1,2,3].map(i=>json("wp19a/regional_transactions_run"+i)),layers:layers.map(json),ownership:json("wp12a/ecosystem_source_snapshots"),mandateHistory:json("wp10a/mandate_reconciliation"),history:json("wp09rc/signal_history"),managerUniverse:json("wp22/regional_manager_discovery_v1"),signals:signalPaths.map(path=>({path,data:JSON.parse(read(path))}))};}
+export function loadIntegrated(read,signalPaths){const db=loadSnapshot(read);const json=p=>JSON.parse(read("database/"+p+".json"));return {db,regional:[1,2,3].map(i=>json("wp19a/regional_transactions_run"+i)),layers:layers.map(json),ownership:json("wp12a/ecosystem_source_snapshots"),mandateHistory:json("wp10a/mandate_reconciliation"),history:json("wp09rc/signal_history"),managerUniverse:json("wp22/regional_manager_discovery_v1"),privateProfiles:json("wp22/manager_strategy_profiles_v1"),signals:signalPaths.map(path=>({path,data:JSON.parse(read(path))}))};}
 export function assess(client,snapshot){
  const {db,layers,ownership,mandateHistory,history,signals}=snapshot;
  const managerRows=snapshot.managerUniverse?.rows??[];
@@ -60,7 +62,7 @@ export function assess(client,snapshot){
  const context=ownership.snapshots.flatMap(s=>s.values.slice(1).filter(row=>names.some(n=>row.some(v=>norm(v)===norm(n)))).map(row=>({sheet:s.sheet,values:row,classification:"OWNERSHIP_CONTEXT_NOT_DEMAND"})));
  const mandate_context=mandateHistory.snapshots.flatMap(s=>s.values.slice(1).filter(row=>names.some(n=>norm(row[1])===norm(n))&&/^https?:/.test(row[4]??"")).map(row=>({record_id:row[0],actor:row[1],statement:row[2],date:row[3],source:row[4],classification:"HISTORICAL_CONTEXT",current_appetite:"NOT_ESTABLISHED"})));
  const regional_evidence=invalidGeography?[]:regionalLeads(client,snapshot.regional);
- const mandate_candidates=invalidGeography?[]:profileCandidates(client,profiles).filter(x=>!exclusion(client,x.investor,profiles));
+ const mandate_candidates=invalidGeography?[]:[...profileCandidates(client,profiles),...profileCandidates(client,snapshot.privateProfiles?.profiles??[])].filter(x=>!exclusion(client,x.investor,profiles));
  const result={institutional_structures:structures(snapshot,[...names,...regional_evidence.map(r=>r.manager)]),regional_evidence,mandate_candidates,geography_unverified,regional_coverage:regionalCoverage(db,managerRows),matched:shortlist.reduce((n,g)=>n+g.records.length,0)+mandate_candidates.length+regional_evidence.length,shortlist,commercial,timing,ownership_context:context,mandate_context,history_status:history.status,decision_grade:false,classification:"INTERNAL_RESEARCH_LEADS_ONLY"};
  result.evidence_audit=auditOutput(result,db);if(result.evidence_audit.issues.length)throw Error("Evidence integrity gate failed");return result;
 }
