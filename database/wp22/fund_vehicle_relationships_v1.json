@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "work_package": "WP-22B",
-  "status": "ANNOUNCED_FUND_AND_MANAGER_RELATIONSHIPS_NOT_DEPLOYMENT_CERTIFIED",
+  "status": "BOUNDED_FUND_VEHICLE_RECONCILIATION_PARTIAL; 13_ADDITIONAL_RELATIONSHIPS_STAGED_NOT_DEPLOYMENT_CERTIFIED",
   "as_of": "2026-12-11",
   "rules": [
     "Fund size is not capital deployed or available dry powder.",
@@ -150,6 +150,380 @@
       "sovereign_relationship": "Rasmal's official site says it is trusted by sovereign wealth funds including QIA; exact vehicle-level LP commitment is undisclosed.",
       "source_url": "https://www.rasmalventures.com/en/about",
       "notes": "No fund size or QIA commitment amount populated from the official page; do not use secondary target figures as confirmed capital."
+    },
+    {
+      "id": "WP22-FUND-008",
+      "fund_or_platform": "Jadwa GCC Private Equity Fund 1",
+      "manager": "Jadwa Investment",
+      "manager_legal_entity": "Jadwa Investment Company",
+      "jurisdiction": "Saudi Arabia / GCC",
+      "instrument": "Blind-pool regional private equity fund",
+      "announcement_date": "2024-11-19",
+      "status": "FIRST_CLOSE_CONFIRMED_CAPITAL_COMMITMENTS_REPORTED",
+      "capital_committed_sar_millions": 1000,
+      "target_fund_size_sar_millions": null,
+      "capital_called_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "lp_investors": "Jadwa states client commitments; individual LP identities and allocations not disclosed",
+      "individual_lp_commitments": null,
+      "first_investments": [
+        "Three investments completed by first close; names undisclosed in announcement; retail and food & beverage sectors"
+      ],
+      "source_url": "https://www.jadwa.com/en/node/25131",
+      "source_publication_date": "2024-11-19",
+      "source_checked": "2026-12-11",
+      "notes": "SAR 1.0bn is reported total capital commitments at first close, not fund target, calls or remaining dry powder. Jadwa says first three investments completed and expected full investment over a three-year deployment period; current investment period and remaining capacity require verification."
+    },
+    {
+      "id": "WP22-FUND-009",
+      "fund_or_platform": "Jadwa GCC Diversified Private Credit Fund",
+      "manager": "Jadwa Investment",
+      "manager_legal_entity": "Jadwa Investment Company",
+      "jurisdiction": "Saudi Arabia / GCC",
+      "instrument": "Blind-pool regional private credit fund",
+      "announcement_date": "2026-01-14",
+      "status": "FIRST_CLOSE_AND_INITIAL_DEPLOYMENTS_MANAGER_ANNOUNCED",
+      "target_fund_size_sar_millions": 750,
+      "capital_committed_sar_millions": 300,
+      "capital_committed_is_floor": true,
+      "capital_deployed_sar_millions": null,
+      "first_investments": [
+        "Lendo",
+        "JeelPay"
+      ],
+      "individual_investment_amounts": null,
+      "lp_investors": "Institutional and private wealth investors; identities and allocations not disclosed",
+      "individual_lp_commitments": null,
+      "source_url": "https://www.jadwa.com/en/node/27469",
+      "source_publication_date": "2026-01-14",
+      "source_checked": "2026-12-11",
+      "notes": "Target up to SAR 750m; first close reported at over SAR 300m. Two investments already deployed with regional fintech platforms Lendo and JeelPay. No exact called/deployed amount or remaining dry powder disclosed."
+    },
+    {
+      "id": "WP22-FUND-010",
+      "fund_or_platform": "Investcorp Saudi Pre-IPO Growth Fund (SPIPO)",
+      "manager": "Investcorp",
+      "jurisdiction": "Saudi Arabia / GCC",
+      "instrument": "Private equity growth / pre-IPO fund",
+      "announcement_date": "2022-08-01",
+      "status": "LAUNCHED; SOVEREIGN-BACKED_LP_COMMITMENT_CONFIRMED; CURRENT_FUND_STATUS_TO_REFRESH",
+      "target_fund_size_usd_millions": 500,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "sovereign_lps": [
+        {
+          "investor": "Jada Fund of Funds Company",
+          "parent": "Public Investment Fund (PIF)",
+          "relationship": "Committed LP / anchor",
+          "commitment_amount_usd_millions": null,
+          "source_url": "https://www.investcorp.com/jada-fund-of-funds-company-commits-to-invest-in-investcorps-500-million-saudi-pre-ipo-growth-fund/"
+        }
+      ],
+      "portfolio_companies": [
+        {
+          "name": "TruKKer",
+          "relationship": "Fund investment / pre-IPO round led by Investcorp; exact fund allocation not disclosed"
+        },
+        {
+          "name": "NourNet",
+          "relationship": "Fund investment reported by Investcorp; exact amount not disclosed"
+        }
+      ],
+      "source_url": "https://www.investcorp.com/jada-fund-of-funds-company-commits-to-invest-in-investcorps-500-million-saudi-pre-ipo-growth-fund/",
+      "source_publication_date": "2023-06-14",
+      "additional_source_urls": [
+        "https://www.investcorp.com/wp-content/uploads/2025/09/WEB-MENA-Year-in-Review-2025-v11-Final.pdf"
+      ],
+      "source_checked": "2026-12-11",
+      "notes": "$500m is the announced fund size/target in Investcorp's 2023 title and announcement; Jada commitment is confirmed but amount undisclosed. Investcorp's 2025 MENA review names Jada and SVC as anchors for the SPIPO platform. Do not equate transaction headline values with fund capital deployed."
+    },
+    {
+      "id": "WP22-FUND-011",
+      "fund_or_platform": "Investcorp Golden Horizon Cooperation Fund / Platform",
+      "manager": "Investcorp",
+      "jurisdiction": "GCC / China",
+      "instrument": "Cross-border private equity cooperation platform",
+      "announcement_date": "2025-10-13",
+      "status": "FINAL_CLOSE_CONFIRMED",
+      "capital_committed_usd_millions": 750,
+      "target_fund_size_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "sovereign_lps": [
+        {
+          "investor": "China Investment Corporation",
+          "relationship": "Co-launch partner / anchor sovereign investor",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Jada Fund of Funds Company",
+          "parent": "Public Investment Fund (PIF)",
+          "relationship": "LP",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Saudi Venture Capital (SVC)",
+          "parent": "National Development Fund",
+          "relationship": "LP",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "other_lps": [
+        {
+          "investor": "Silk Road Fund",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Bank of China",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "portfolio_companies": [
+        "NourNet",
+        "TruKKer",
+        "Salla"
+      ],
+      "source_url": "https://www.investcorp.com/investcorp-announces-final-close-of-golden-horizon-cooperation-fund-at-750-million/",
+      "source_publication_date": "2025-10-13",
+      "additional_source_urls": [
+        "https://www.investcorp.com/investcorp-launches-a-usd-1-billion-platform-to-be-anchored-by-china-investment-corporation-to-invest-in-the-gcc-and-china/"
+      ],
+      "source_checked": "2026-12-11",
+      "notes": "$750m is final-close capital commitments for the platform. Individual LP commitments are undisclosed. Investcorp's 2024 launch release described a $1bn target; final close at $750m supersedes the earlier target. The platform is linked to the Saudi Pre-IPO Growth Fund; avoid double counting SPIPO's capital or investments within platform totals."
+    },
+    {
+      "id": "WP22-FUND-012",
+      "fund_or_platform": "Aliph Fund I, L.P.",
+      "manager": "Aliph Capital",
+      "jurisdiction": "UAE / GCC",
+      "instrument": "Mid-market private equity / growth fund",
+      "announcement_date": "2022-10-01",
+      "status": "FUND_TARGET_AND_MULTIPLE_LP_COMMITMENTS_CONFIRMED",
+      "target_fund_size_usd_millions": 250,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "sovereign_lps": [
+        {
+          "investor": "ADQ",
+          "relationship": "LP commitment",
+          "commitment_amount_usd_millions": 125,
+          "source_url": "https://www.aliph.capital/news/adq-commits-us125-million-to-aliph-capitals-maiden-private-equity-fund/"
+        },
+        {
+          "investor": "Jada Fund of Funds Company",
+          "parent": "Public Investment Fund (PIF)",
+          "relationship": "LP commitment",
+          "commitment_amount_usd_millions": null,
+          "source_url": "https://www.aliph.capital/news/saudi-arabias-pif-backed-jada-to-invest-in-aliph-capital-for-sme-boost/"
+        },
+        {
+          "investor": "Saudi Venture Capital (SVC)",
+          "parent": "National Development Fund",
+          "relationship": "LP investment",
+          "commitment_amount_usd_millions": null,
+          "source_url": "https://www.aliph.capital/news/saudi-venture-capital-invests-in-a-private-equity-fund-by-aliph-capital/"
+        }
+      ],
+      "portfolio_companies": [
+        "The Petshop",
+        "Sanipex",
+        "Al Rayan Medical Colleges"
+      ],
+      "source_url": "https://www.aliph.capital/news/adq-commits-us125-million-to-aliph-capitals-maiden-private-equity-fund/",
+      "source_publication_date": "2022-10 (announcement; page currently displays 2026-07-22 as CMS date)",
+      "additional_source_urls": [
+        "https://www.aliph.capital/news/saudi-arabias-pif-backed-jada-to-invest-in-aliph-capital-for-sme-boost/",
+        "https://www.aliph.capital/news/saudi-venture-capital-invests-in-a-private-equity-fund-by-aliph-capital/",
+        "https://www.aliph.capital/"
+      ],
+      "source_checked": "2026-12-11",
+      "notes": "ADQ's $125m commitment is half the $250m target. Jada and SVC investments are confirmed but their amounts are undisclosed. Aliph's current portfolio page lists The Petshop, Sanipex and Al Rayan Medical Colleges; portfolio category page attributes these to Aliph Fund I. Do not sum LP commitments where amounts are unknown."
+    },
+    {
+      "id": "WP22-FUND-013",
+      "fund_or_platform": "Rasmal Innovation Fund I LLC",
+      "manager": "Rasmal Ventures",
+      "jurisdiction": "Qatar / MENA",
+      "instrument": "Venture capital fund",
+      "announcement_date": "2024-06-01",
+      "status": "LAUNCHED; QIA_STRATEGIC_FUNDING_CONFIRMED; AMOUNT_UNDISCLOSED",
+      "target_fund_size_usd_millions": null,
+      "commitment_goal_usd_millions": 100,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "sovereign_lps": [
+        {
+          "investor": "Qatar Investment Authority (QIA)",
+          "relationship": "Strategic funder under QIA Fund of Funds programme",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "other_lps": "Institutional investors, corporates, family offices and HNWIs; individual identities and allocations not disclosed",
+      "source_url": "https://www.rasmalventures.com/public/en/blog/rasmal-ventures-joins-forces-with-qia-to-supercharge-menas-startup-revolution",
+      "source_publication_date": "2025-02-05",
+      "source_checked": "2026-12-11",
+      "notes": "Rasmal states the fund launched in June 2024 and secured strategic funding from QIA. The $100m figure is the fund's goal for total investment commitments, not verified closed commitments, QIA's amount or deployed capital."
+    },
+    {
+      "id": "WP22-FUND-014",
+      "fund_or_platform": "Presight–Shorooq Fund I",
+      "manager": "Shorooq",
+      "manager_legal_entity": "Shorooq Partners Ltd (ADGM FSRA registration 190004; group-affiliate caveat applies)",
+      "jurisdiction": "UAE / Global",
+      "instrument": "Global AI venture capital fund",
+      "announcement_date": "2025-09-23",
+      "status": "LAUNCHED; INVESTMENT_CAPACITY_ANNOUNCED",
+      "planned_investment_capacity_usd_millions": 100,
+      "target_fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "co_sponsors": [
+        {
+          "name": "Presight",
+          "relationship": "Strategic technology partner and principal investor; amount undisclosed"
+        },
+        {
+          "name": "Shorooq",
+          "relationship": "Fund manager and principal investor; amount undisclosed"
+        }
+      ],
+      "lp_investors": null,
+      "portfolio_companies": null,
+      "source_url": "https://www.shorooq.com/perspectives/shorooq-and-presight-launch-a-100m-global-fund-to-accelerate-ai-innovation",
+      "source_publication_date": "2025-09-23",
+      "source_checked": "2026-12-11",
+      "notes": "The announcement says the fund aims to invest $100m; this is planned investment capacity, not confirmed fund commitments or deployed capital. Presight and Shorooq are identified as collaborating principal investors, not a disclosed LP schedule. ADGM is stated as the fund's establishment location; fund vehicle legal name not disclosed in announcement."
+    },
+    {
+      "id": "WP22-FUND-015",
+      "fund_or_platform": "Nahda Fund II",
+      "manager": "Shorooq",
+      "manager_legal_entity": "Shorooq Partners Ltd (ADGM FSRA registration 190004; group-affiliate caveat applies)",
+      "jurisdiction": "ADGM / Arab region",
+      "instrument": "Qualified Investor Fund / private credit",
+      "announcement_date": "2025-06-02",
+      "status": "INVESTOR_RELATIONSHIP_CONFIRMED_AMOUNT_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "lp_investors": [
+        {
+          "investor": "Badir Fund for Developing SMEs",
+          "parent": "Arab Fund for Economic and Social Development",
+          "relationship": "Investor in Nahda Fund II",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "source_url": "https://www.shorooq.com/perspectives/arab-funds-sme-arm-and-shorooqs-nahda-fund-ii-expand-access-to-credit-in-the-arab-world",
+      "source_publication_date": "2025-06-02",
+      "source_checked": "2026-12-11",
+      "notes": "Shorooq confirms Badir Fund is investing in Nahda Fund II, a Qualified Investor Fund registered with ADGM FSRA. Amount, fund size, calls and deployed capital are not disclosed. Abhi and The Box are cited as Shorooq portfolio examples, not attributed to Nahda Fund II."
+    },
+    {
+      "id": "WP22-FUND-016",
+      "fund_or_platform": "Merak Technology Ventures Fund",
+      "manager": "Merak Capital",
+      "jurisdiction": "Saudi Arabia",
+      "instrument": "Venture capital fund",
+      "announcement_date": "2021-01-01",
+      "status": "LAUNCHED_FUND_SIZE_DISCLOSED_CURRENT_STATUS_UNVERIFIED",
+      "fund_size_sar_millions": 131.25,
+      "capital_committed_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "lp_investors": null,
+      "source_url": "https://www.merak.capital/about",
+      "source_publication_date": "Timeline entry: 2021",
+      "source_checked": "2026-12-11",
+      "notes": "Merak's official timeline states launch in 2021 at SAR 131.25m. The fund's legal vehicle, LP schedule, called/deployed amounts and remaining investment period are not disclosed on this source."
+    },
+    {
+      "id": "WP22-FUND-017",
+      "fund_or_platform": "Merak Gaming Fund",
+      "manager": "Merak Capital",
+      "jurisdiction": "Saudi Arabia",
+      "instrument": "Sector-specific venture fund",
+      "announcement_date": "2024-01-01",
+      "status": "LAUNCHED_FUND_SIZE_DISCLOSED_CURRENT_STATUS_UNVERIFIED",
+      "fund_size_sar_millions": 306,
+      "capital_committed_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "lp_investors": null,
+      "source_url": "https://www.merak.capital/about",
+      "source_publication_date": "Timeline entry: 2024",
+      "source_checked": "2026-12-11",
+      "notes": "Merak's official timeline states the fund launched in 2024 at SAR 306m. Do not confuse this fund size with ticket sizes or current available capital."
+    },
+    {
+      "id": "WP22-FUND-018",
+      "fund_or_platform": "Merak Fashion Fund",
+      "manager": "Merak Capital",
+      "jurisdiction": "Saudi Arabia",
+      "instrument": "Sector-specific private capital fund",
+      "announcement_date": "2025-01-01",
+      "status": "LAUNCH_REPORTED_WITH_CULTURAL_DEVELOPMENT_FUND_SUPPORT",
+      "fund_size_sar_millions": 300,
+      "capital_committed_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "lp_investors": [
+        {
+          "investor": "Cultural Development Fund",
+          "relationship": "Launch support reported; exact LP/commitment role not specified",
+          "commitment_amount_sar_millions": null
+        }
+      ],
+      "source_url": "https://www.merak.capital/about",
+      "source_publication_date": "Timeline entry: 2025",
+      "source_checked": "2026-12-11",
+      "notes": "Merak reports a SAR 300m Fashion Fund launched with support from the Cultural Development Fund. 'Support' is not treated as a confirmed LP commitment; legal vehicle and current deployment remain unverified."
+    },
+    {
+      "id": "WP22-FUND-019",
+      "fund_or_platform": "Impact46 Fund III",
+      "manager": "Impact46",
+      "manager_legal_entity": "Tatheer Company Finance",
+      "jurisdiction": "Saudi Arabia",
+      "instrument": "Venture capital fund",
+      "announcement_date": "2023-01-01",
+      "status": "MANAGER_REPORTS_ACTIVELY_INVESTING",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "ticket_range_usd": [
+        1000000,
+        10000000
+      ],
+      "lp_investors": null,
+      "source_url": "https://impact46.sa/our-services/",
+      "source_publication_date": "Current official services page; fund established 2023",
+      "source_checked": "2026-12-11",
+      "notes": "Official page lists Fund III, established 2023, stage Seed–Pre-IPO, ticket range $1m–$10m and status Actively Investing. Ticket range is not fund size. Legal manager name and CMA licence are stated on the same page."
+    },
+    {
+      "id": "WP22-FUND-020",
+      "fund_or_platform": "Impact46 Gaming Fund",
+      "manager": "Impact46",
+      "manager_legal_entity": "Tatheer Company Finance",
+      "jurisdiction": "Saudi Arabia",
+      "instrument": "Gaming venture capital fund",
+      "announcement_date": "2024-01-01",
+      "status": "MANAGER_REPORTS_ACTIVELY_INVESTING",
+      "fund_size_sar_millions": 150,
+      "capital_committed_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "ticket_range_usd": [
+        500000,
+        3000000
+      ],
+      "lp_investors": null,
+      "source_url": "https://impact46.sa/our-services/",
+      "source_publication_date": "Current official services page; fund established 2024",
+      "source_checked": "2026-12-11",
+      "notes": "Impact46 reports a 2024 Gaming Fund, ticket range $500k–$3m and actively investing status. The page separately describes Saudi's first gaming fund as SAR 150m. The SAR 150m is recorded as reported fund size, not deployment or remaining capital."
     }
-  ]
+  ],
+  "reconciliation_summary": {
+    "prior_relationship_records": 7,
+    "added_relationship_records": 13,
+    "total_relationship_records": 20,
+    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds."
+  }
 }
