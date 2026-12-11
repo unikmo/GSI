@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-22A/WP-22D",
+  "status": "PUBLIC_STRATEGY_EVIDENCE_NOT_CURRENT_APPETITE",
+  "as_of": "2026-12-11",
+  "profiles": [
+    {
+      "manager": "Phaze Ventures",
+      "country": "Oman",
+      "capital_type": "VC manager",
+      "strategy": "Early-stage deeptech and AI; focus on GCC and North American markets.",
+      "sectors": [
+        "Deeptech",
+        "AI"
+      ],
+      "stage": "Early-stage",
+      "ticket_range_usd": {
+        "min": 200000,
+        "max": 2000000,
+        "source": "Official website profile; verify applicability to newly launched funds"
+      },
+      "geography": [
+        "GCC",
+        "North America"
+      ],
+      "source_url": "https://phazeventures.com/",
+      "source_publication_date": null,
+      "source_checked": "2026-12-11",
+      "evidence_grade": "MANAGER_CLAIM_OFFICIAL",
+      "current_appetite": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "manager": "Rasmal Ventures",
+      "country": "Qatar",
+      "capital_type": "VC manager",
+      "strategy": "Technology-focused, sector-agnostic Series A and B; selective pre-Series A; areas of competence include fintech, B2B SaaS, supply-chain logistics and AI.",
+      "sectors": [
+        "Fintech",
+        "B2B SaaS",
+        "Logistics",
+        "AI"
+      ],
+      "stage": "Series A/B; selective pre-Series A",
+      "ticket_range_usd": null,
+      "geography": [
+        "Qatar",
+        "MENA",
+        "Türkiye",
+        "Asia"
+      ],
+      "source_url": "https://www.rasmalventures.com/en/about",
+      "source_publication_date": null,
+      "source_checked": "2026-12-11",
+      "evidence_grade": "MANAGER_CLAIM_OFFICIAL",
+      "sovereign_relationship": "Rasmal describes itself as trusted by sovereign wealth funds including QIA; exact fund commitment and amount are undisclosed in this source.",
+      "current_appetite": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "manager": "Jadwa Investment",
+      "country": "Saudi Arabia",
+      "capital_type": "Investment manager with PE and private credit",
+      "strategy": "Multi-service investment manager with private equity, real estate, private credit, public equity, fixed income and advisory businesses.",
+      "sectors": [
+        "Private Equity",
+        "Real Estate",
+        "Private Credit",
+        "Public Markets"
+      ],
+      "stage": "Multiple strategies; deal-stage appetite not disclosed",
+      "financial_facts": {
+        "aum_sar_bn": 100.9,
+        "assets_under_advisement_sar_bn": 9.9,
+        "cumulative_private_equity_investments_sar_bn": 10.7,
+        "portfolio_company_revenue_sar_bn": 3.8,
+        "portfolio_revenue_period": 2025,
+        "transaction_volume_sar_bn": 11.6,
+        "transaction_volume_period": 2025
+      },
+      "financial_fact_note": "Figures displayed on Jadwa's current overview page; AUM is firm-level and not available capital or fund dry powder.",
+      "source_url": "https://www.jadwa.com/en/overview",
+      "team_source_url": "https://www.jadwa.com/en/management-team",
+      "source_publication_date": null,
+      "source_checked": "2026-12-11",
+      "evidence_grade": "MANAGER_CLAIM_OFFICIAL",
+      "current_appetite": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "manager": "Arcapita",
+      "country": "Bahrain",
+      "capital_type": "Alternative asset manager / PE manager",
+      "strategy": "Private equity and real estate; official people and investor-relations pages identify private capital group, private equity and MENA, US and European real estate teams.",
+      "sectors": [
+        "Private Equity",
+        "Real Estate",
+        "Logistics",
+        "Business Services"
+      ],
+      "geography": [
+        "Bahrain",
+        "Saudi Arabia",
+        "UAE",
+        "United States",
+        "United Kingdom",
+        "Singapore"
+      ],
+      "source_url": "https://arcapita.com/who-we-are/people-leadership/",
+      "strategy_source_url": "https://arcapita.com/what-we-do/private-equity/",
+      "investor_relations_source_url": "https://www.arcapita.com/what-we-do/investor-relationship-managers/",
+      "source_publication_date": null,
+      "source_checked": "2026-12-11",
+      "evidence_grade": "MANAGER_CLAIM_OFFICIAL",
+      "current_appetite": "NOT_ESTABLISHED",
+      "decision_grade": false
+    },
+    {
+      "manager": "Shorooq Partners",
+      "country": "UAE",
+      "capital_type": "Multi-strategy private capital manager",
+      "strategy": "Invests across capital structure from early-stage venture to late-stage growth, private credit and private-equity buyouts.",
+      "sectors": [
+        "Technology",
+        "Fintech",
+        "Logistics",
+        "Agritech",
+        "Consumer",
+        "Digital Assets",
+        "AI"
+      ],
+      "stage": "Early-stage through late-stage growth; buyouts and credit also stated",
+      "geography": [
+        "MENA",
+        "GCC"
+      ],
+      "source_url": "https://www.shorooq.com/team",
+      "source_publication_date": null,
+      "source_checked": "2026-12-11",
+      "evidence_grade": "MANAGER_CLAIM_OFFICIAL",
+      "current_appetite": "NOT_ESTABLISHED",
+      "decision_grade": false
+    }
+  ]
+}
