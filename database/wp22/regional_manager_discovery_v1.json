@@ -144,7 +144,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-004",
@@ -177,7 +178,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-005",
@@ -210,7 +212,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-006",
@@ -243,7 +246,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-007",
@@ -276,7 +280,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-008",
@@ -318,7 +323,7 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER",
       "aliases": [
         "Investcorp Financial Services B.S.C.",
         "Investcorp Gulf Investments B.S.C."
@@ -394,7 +399,7 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "SAUDI_INVESTMENT_MANAGER",
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER",
       "aliases": [
         "Jadwa"
       ]
@@ -468,7 +473,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-013",
@@ -524,7 +530,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-014",
@@ -557,7 +564,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-015",
@@ -590,7 +598,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-016",
@@ -623,7 +632,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-017",
@@ -656,7 +666,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-018",
@@ -697,7 +708,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-019",
@@ -730,7 +742,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-020",
@@ -771,7 +784,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-021",
@@ -816,7 +830,7 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MULTI_STRATEGY_PRIVATE_MANAGER"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-022",
@@ -849,7 +863,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-023",
@@ -882,7 +897,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-024",
@@ -915,7 +931,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-025",
@@ -948,7 +965,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-026",
@@ -989,7 +1007,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-027",
@@ -1022,7 +1041,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-028",
@@ -1055,7 +1075,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-029",
@@ -1091,7 +1112,8 @@
       "available_capital": null,
       "aliases": [
         "Enkan Capital"
-      ]
+      ],
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-030",
@@ -1133,7 +1155,7 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "OMAN_VC_MANAGER",
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR",
       "aliases": [
         "Salica Oryx Fund"
       ]
@@ -1169,7 +1191,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-032",
@@ -1202,7 +1225,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-033",
@@ -1235,7 +1259,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-034",
@@ -1268,7 +1293,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-035",
@@ -1301,7 +1327,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-036",
@@ -1334,7 +1361,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-037",
@@ -1367,7 +1395,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-038",
@@ -1400,7 +1429,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-039",
@@ -1433,7 +1463,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-040",
@@ -1474,7 +1505,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-041",
@@ -1507,7 +1539,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-042",
@@ -1540,7 +1573,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-043",
@@ -1573,7 +1607,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-044",
@@ -1606,7 +1641,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-045",
@@ -1647,7 +1683,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-046",
@@ -1680,7 +1717,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
     },
     {
       "candidate_id": "WP22-MGR-047",
@@ -1713,7 +1751,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PRIVATE_CREDIT_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-048",
@@ -1746,7 +1785,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PRIVATE_CREDIT_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-049",
@@ -1779,7 +1819,8 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PRIVATE_CREDIT_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-050",
@@ -1812,7 +1853,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-051",
@@ -1845,7 +1887,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-052",
@@ -1878,7 +1921,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-053",
@@ -1919,7 +1963,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-054",
@@ -1952,7 +1997,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-055",
@@ -1985,7 +2031,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-056",
@@ -2018,7 +2065,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-057",
@@ -2051,7 +2099,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-058",
@@ -2084,7 +2133,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-059",
@@ -2117,7 +2167,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-060",
@@ -2150,7 +2201,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-061",
@@ -2183,7 +2235,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-062",
@@ -2216,7 +2269,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-063",
@@ -2249,7 +2303,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-064",
@@ -2282,7 +2337,8 @@
       "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
       "classification_note": "Named as a 2025 active PE investor in the SVC/MAGNiTT Saudi PE report; this evidences deal activity, not necessarily third-party fund management.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-065",
@@ -2315,7 +2371,8 @@
       "intelligence_layer": "PUBLIC_CAPITAL_PROVIDER",
       "classification_note": "Public, sovereign-backed or state-linked capital provider; retain separately from private GPs.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PUBLIC_CAPITAL_PROVIDER"
     },
     {
       "candidate_id": "WP22-MGR-066",
@@ -2348,7 +2405,8 @@
       "intelligence_layer": "PUBLIC_CAPITAL_PROVIDER",
       "classification_note": "Public, sovereign-backed or state-linked capital provider; retain separately from private GPs.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PUBLIC_CAPITAL_PROVIDER"
     },
     {
       "candidate_id": "WP22-MGR-067",
@@ -2381,7 +2439,8 @@
       "intelligence_layer": "PUBLIC_CAPITAL_PROVIDER",
       "classification_note": "Public, sovereign-backed or state-linked capital provider; retain separately from private GPs.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PUBLIC_CAPITAL_PROVIDER"
     },
     {
       "candidate_id": "WP22-MGR-068",
@@ -2414,7 +2473,8 @@
       "intelligence_layer": "PUBLIC_CAPITAL_PROVIDER",
       "classification_note": "Public, sovereign-backed or state-linked capital provider; retain separately from private GPs.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PUBLIC_CAPITAL_PROVIDER"
     },
     {
       "candidate_id": "WP22-MGR-069",
@@ -2447,7 +2507,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-070",
@@ -2480,7 +2541,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-071",
@@ -2513,7 +2575,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-072",
@@ -2546,7 +2609,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-073",
@@ -2579,7 +2643,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-074",
@@ -2612,7 +2677,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-075",
@@ -2645,7 +2711,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-076",
@@ -2678,7 +2745,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-077",
@@ -2711,7 +2779,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-078",
@@ -2744,7 +2813,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-079",
@@ -2777,7 +2847,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-080",
@@ -2810,7 +2881,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-081",
@@ -2843,7 +2915,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-082",
@@ -2876,7 +2949,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-083",
@@ -2909,7 +2983,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-084",
@@ -2942,7 +3017,8 @@
       "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-085",
@@ -2975,7 +3051,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-086",
@@ -3008,7 +3085,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-087",
@@ -3041,7 +3119,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-088",
@@ -3074,7 +3153,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-089",
@@ -3107,7 +3187,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-090",
@@ -3140,7 +3221,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-091",
@@ -3173,7 +3255,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-092",
@@ -3206,7 +3289,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-093",
@@ -3239,7 +3323,8 @@
       "intelligence_layer": "KUWAIT_REGULATED_INVESTMENT_COMPANY_LEAD",
       "classification_note": "Investment company / regulated manager candidate; CMA registration or fund listing does not establish PE/VC mandate.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "REGULATED_INVESTMENT_COMPANY_STRATEGY_UNVERIFIED"
     },
     {
       "candidate_id": "WP22-MGR-094",
@@ -3273,7 +3358,7 @@
       "classification_note": "Qatar VC / Fund-of-Funds ecosystem lead; selection, legal manager and exact LP commitment must be separately verified.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "QATAR_VC_MANAGER",
+      "entity_layer": "QATAR_VC_MANAGER_CANDIDATE",
       "aliases": [
         "Rasmal"
       ]
@@ -3309,7 +3394,8 @@
       "intelligence_layer": "QATAR_VC_MANAGER_DISCOVERY",
       "classification_note": "Qatar VC / Fund-of-Funds ecosystem lead; selection, legal manager and exact LP commitment must be separately verified.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "QATAR_VC_MANAGER_CANDIDATE"
     },
     {
       "candidate_id": "WP22-MGR-096",
@@ -3342,7 +3428,8 @@
       "intelligence_layer": "QATAR_VC_MANAGER_DISCOVERY",
       "classification_note": "Qatar VC / Fund-of-Funds ecosystem lead; selection, legal manager and exact LP commitment must be separately verified.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "QATAR_VC_MANAGER_CANDIDATE"
     },
     {
       "candidate_id": "WP22-MGR-097",
@@ -3375,7 +3462,8 @@
       "intelligence_layer": "QATAR_VC_MANAGER_DISCOVERY",
       "classification_note": "Qatar VC / Fund-of-Funds ecosystem lead; selection, legal manager and exact LP commitment must be separately verified.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "QATAR_VC_MANAGER_CANDIDATE"
     },
     {
       "candidate_id": "WP22-MGR-098",
@@ -3408,7 +3496,8 @@
       "intelligence_layer": "QATAR_VC_MANAGER_DISCOVERY",
       "classification_note": "Qatar VC / Fund-of-Funds ecosystem lead; selection, legal manager and exact LP commitment must be separately verified.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "QATAR_VC_MANAGER_CANDIDATE"
     },
     {
       "candidate_id": "WP22-MGR-099",
@@ -3441,7 +3530,8 @@
       "intelligence_layer": "QATAR_VC_MANAGER_DISCOVERY",
       "classification_note": "Qatar VC / Fund-of-Funds ecosystem lead; selection, legal manager and exact LP commitment must be separately verified.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "QATAR_VC_MANAGER_CANDIDATE"
     },
     {
       "candidate_id": "WP22-MGR-100",
@@ -3474,7 +3564,8 @@
       "intelligence_layer": "PUBLIC_LP_OR_PROGRAMME",
       "classification_note": "Public LP, sovereign fund-of-funds or government programme; not an independent PE/VC GP.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PUBLIC_CAPITAL_PROGRAMME"
     },
     {
       "candidate_id": "WP22-MGR-101",
@@ -3507,7 +3598,8 @@
       "intelligence_layer": "PUBLIC_LP_OR_PROGRAMME",
       "classification_note": "Public LP, sovereign fund-of-funds or government programme; not an independent PE/VC GP.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PUBLIC_CAPITAL_PROGRAMME"
     },
     {
       "candidate_id": "WP22-MGR-102",
@@ -3540,7 +3632,8 @@
       "intelligence_layer": "PUBLIC_LP_OR_PROGRAMME",
       "classification_note": "Public LP, sovereign fund-of-funds or government programme; not an independent PE/VC GP.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "PUBLIC_CAPITAL_PROGRAMME"
     },
     {
       "candidate_id": "WP22-MGR-103",
@@ -3610,7 +3703,8 @@
       "intelligence_layer": "OMAN_PRIVATE_MANAGER_OR_FUND_VEHICLE",
       "classification_note": "Oman PE/VC manager or vehicle; ITHCA/OIA official evidence available for several entities, with ownership data dated 31 Dec 2024 where specified.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "OMAN_PE_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-105",
@@ -3643,7 +3737,8 @@
       "intelligence_layer": "OMAN_PRIVATE_MANAGER_OR_FUND_VEHICLE",
       "classification_note": "Oman PE/VC manager or vehicle; ITHCA/OIA official evidence available for several entities, with ownership data dated 31 Dec 2024 where specified.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "OMAN_PE_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-106",
@@ -3676,7 +3771,8 @@
       "intelligence_layer": "OMAN_PRIVATE_MANAGER_OR_FUND_VEHICLE",
       "classification_note": "Oman PE/VC manager or vehicle; ITHCA/OIA official evidence available for several entities, with ownership data dated 31 Dec 2024 where specified.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "OMAN_PE_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-107",
@@ -3850,7 +3946,7 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_PRIVATE_CAPITAL_MANAGER",
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD",
       "aliases": [
         "Arcapita Investment Management"
       ]
@@ -3886,7 +3982,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-113",
@@ -3919,7 +4016,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-114",
@@ -3952,7 +4050,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-115",
@@ -3985,7 +4084,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-116",
@@ -4018,7 +4118,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-117",
@@ -4051,7 +4152,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-118",
@@ -4084,7 +4186,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-119",
@@ -4117,7 +4220,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-120",
@@ -4150,7 +4254,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-121",
@@ -4183,7 +4288,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-122",
@@ -4216,7 +4322,8 @@
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-123",
@@ -4247,7 +4354,8 @@
       "evidence_countries": [
         "Saudi Arabia"
       ],
-      "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025"
+      "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025",
+      "entity_layer": "DIRECT_PE_INVESTOR"
     },
     {
       "candidate_id": "WP22-MGR-124",
@@ -4278,7 +4386,8 @@
       "evidence_countries": [
         "Saudi Arabia ecosystem"
       ],
-      "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025"
+      "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-125",
@@ -4309,7 +4418,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REGULATED_FUND_MANAGER_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-126",
@@ -4340,7 +4450,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "INFRASTRUCTURE_PE_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-127",
@@ -4371,7 +4482,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "PRIVATE_CREDIT_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-128",
@@ -4402,7 +4514,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REAL_ASSET_PRIVATE_MARKETS_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-129",
@@ -4433,7 +4546,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "PRIVATE_CREDIT_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-130",
@@ -4464,7 +4578,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REGULATED_FUND_MANAGER_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-131",
@@ -4495,7 +4610,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REGULATED_FUND_MANAGER_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-132",
@@ -4526,7 +4642,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REGULATED_FUND_MANAGER_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-133",
@@ -4557,7 +4674,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REGULATED_FUND_MANAGER_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-134",
@@ -4588,7 +4706,8 @@
       "evidence_countries": [
         "Bahrain"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REGULATED_FUND_MANAGER_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-135",
@@ -4619,7 +4738,8 @@
       "evidence_countries": [
         "Bahrain"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REGULATED_FUND_MANAGER_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-136",
@@ -4650,7 +4770,8 @@
       "evidence_countries": [
         "Bahrain"
       ],
-      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY",
+      "entity_layer": "REGULATED_SME_FUND_MANAGER_LEAD"
     },
     {
       "candidate_id": "WP22-MGR-137",
@@ -4681,7 +4802,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
+      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
+      "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-138",
@@ -4712,7 +4834,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "DIRECT_PRIVATE_INVESTMENT_PLATFORM"
+      "intelligence_layer": "DIRECT_PRIVATE_INVESTMENT_PLATFORM",
+      "entity_layer": "MUBADALA_ANCHOR_SHAREHOLDER_NOT_SOVEREIGN_FUND"
     },
     {
       "candidate_id": "WP22-MGR-139",
@@ -4743,7 +4866,8 @@
       "evidence_countries": [
         "Kuwait / UAE"
       ],
-      "intelligence_layer": "HISTORICAL_PREDECESSOR"
+      "intelligence_layer": "HISTORICAL_PREDECESSOR",
+      "entity_layer": "HISTORICAL_PREDECESSOR"
     },
     {
       "candidate_id": "WP22-MGR-140",
@@ -4774,7 +4898,8 @@
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
+      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
+      "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
     },
     {
       "candidate_id": "WP22-MGR-141",
@@ -4805,7 +4930,8 @@
       "evidence_countries": [
         "Saudi Arabia"
       ],
-      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
+      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
+      "entity_layer": "DIRECT_PE_INVESTOR"
     }
   ],
   "duplicate_resolution": "Exact-name duplicates merged into one candidate with multiple source evidence entries; brand/legal entity aliases remain unresolved and must be manually reconciled.",
