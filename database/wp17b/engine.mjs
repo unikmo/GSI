@@ -15,7 +15,8 @@ const profileCandidates=(client,profiles)=>{
  const requested=(client.sectors??[]).map(x=>String(x).toUpperCase());
  const terms=(client.terms??[]).join(" ");
  const termSector=Object.entries(sectorPatterns).filter(([,re])=>re.test(terms)).map(([k])=>k);
- const sectors=[...new Set([...requested,...termSector])];
+ if((client.terms??[]).length&&!termSector.length)return [];
+ const sectors=termSector.length?termSector:requested;
  return profiles.flatMap(p=>{
   const actor=p.actor??p.institution??p.manager, source=p.source??p.source_url;
   const strategy=[p.strategy,p.scope,p.routes,p.geography].filter(Boolean).join(" "), geo=String(p.geography??"");
