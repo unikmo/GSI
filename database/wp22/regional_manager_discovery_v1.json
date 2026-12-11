@@ -11,8 +11,8 @@
     "Bahrain",
     "Oman"
   ],
-  "candidate_count": 122,
-  "unique_manager_names": 122,
+  "candidate_count": 136,
+  "unique_manager_names": 136,
   "methodology": "Bounded discovery from official SVC-sponsored FY2025 Saudi PE report, official regulator registers, official manager pages and selected secondary directories. Candidate rows are not verified legal entities, active funds or current investment mandates. WP-22A completion adds explicit layer classification, 2025 SVC fund-panel vs active-investor distinction, regulatory-lead separation, alias corrections and country coverage-gap disclosure. It does not claim that every candidate is a verified active GP.",
   "important_controls": [
     "Do not count public sovereign or government LP programmes as independent PE/VC GPs.",
@@ -4215,8 +4215,443 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null
+    },
+    {
+      "candidate_id": "WP22-MGR-123",
+      "manager": "Artal Capital",
+      "anchor_country": "Saudi Arabia",
+      "capital_type": "PE / investment manager",
+      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
+      "regional_evidence": "Named in the SVC/MAGNiTT FY2025 Saudi PE active investor list; manager legal entity, strategy and current activity require verification.",
+      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "OFFICIAL_ECOSYSTEM_REPORT_IDENTIFICATION",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+          "regional_evidence": "Named in the SVC/MAGNiTT FY2025 Saudi PE active investor list; manager legal entity, strategy and current activity require verification.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "SVC_FY2025_PE_ACTIVE_INVESTOR"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ],
+      "intelligence_layer": "DIRECT_PE_INVESTOR_REPORTED_2025"
+    },
+    {
+      "candidate_id": "WP22-MGR-124",
+      "manager": "Seedra Ventures",
+      "anchor_country": "Saudi Arabia ecosystem",
+      "capital_type": "VC manager",
+      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
+      "regional_evidence": "Named in the SVC/MAGNiTT FY2025 Saudi VC fund panel; current legal manager and activity require verification.",
+      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "OFFICIAL_ECOSYSTEM_REPORT_IDENTIFICATION",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+          "regional_evidence": "Named in the SVC/MAGNiTT FY2025 Saudi VC fund panel; current legal manager and activity require verification.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "SVC_FY2025_VC_FUND_PANEL"
+        }
+      ],
+      "source_urls": [
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia ecosystem"
+      ],
+      "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025"
+    },
+    {
+      "candidate_id": "WP22-MGR-125",
+      "manager": "Crosswind Capital Fund Management Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Regulated fund manager — strategy to verify",
+      "ownership_layer": "INTERNATIONAL_OR_REGIONAL_MANAGER_NOT_YET_VERIFIED",
+      "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; underlying fund strategy must be verified.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/crosswind-capital-fund-management-limited-220171",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/crosswind-capital-fund-management-limited-220171",
+          "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; underlying fund strategy must be verified.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/crosswind-capital-fund-management-limited-220171"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-126",
+      "manager": "I Squared Capital Advisors (ME) Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Infrastructure PE fund manager",
+      "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
+      "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; infrastructure investment strategy also supported by manager identity, but Gulf mandate/vehicle must be linked to specific fund.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/i-squared-capital-advisors-me-limited-240016",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/i-squared-capital-advisors-me-limited-240016",
+          "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; infrastructure investment strategy also supported by manager identity, but Gulf mandate/vehicle must be linked to specific fund.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/i-squared-capital-advisors-me-limited-240016"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-127",
+      "manager": "Vantage Capital Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Private debt / mezzanine manager",
+      "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
+      "regional_evidence": "ADGM FSRA register shows active firm with Managing a Collective Investment Fund and credit-related permissions; classify as private credit rather than PE until strategy evidence says otherwise.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/vantage-capital-limited-240031",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/vantage-capital-limited-240031",
+          "regional_evidence": "ADGM FSRA register shows active firm with Managing a Collective Investment Fund and credit-related permissions; classify as private credit rather than PE until strategy evidence says otherwise.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/vantage-capital-limited-240031"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-128",
+      "manager": "Gaw Capital Advisors (ME) Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Real estate / private markets fund manager",
+      "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
+      "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; exact strategy and Gulf fund mapping required.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/gaw-capital-advisors-me-limited-260018",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/gaw-capital-advisors-me-limited-260018",
+          "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; exact strategy and Gulf fund mapping required.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/gaw-capital-advisors-me-limited-260018"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-129",
+      "manager": "Fasanara Capital (AD) Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Private credit / alternative fund manager",
+      "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
+      "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; classify strategy as private credit/alternative pending fund-level verification.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/fasanara-capital-ad-limited-250117",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/fasanara-capital-ad-limited-250117",
+          "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; classify strategy as private credit/alternative pending fund-level verification.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/fasanara-capital-ad-limited-250117"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-130",
+      "manager": "Al Dhabi Capital Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Investment fund manager — strategy to verify",
+      "ownership_layer": "INTERNATIONAL_OR_REGIONAL_MANAGER_NOT_YET_VERIFIED",
+      "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; investment strategy and fund exposure not yet established.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/al-dhabi-capital-limited-160019",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/al-dhabi-capital-limited-160019",
+          "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; investment strategy and fund exposure not yet established.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/al-dhabi-capital-limited-160019"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-131",
+      "manager": "M Capital Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Investment fund manager — strategy to verify",
+      "ownership_layer": "INTERNATIONAL_OR_REGIONAL_MANAGER_NOT_YET_VERIFIED",
+      "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; investment strategy and fund exposure not yet established.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/m-capital-limited-250027",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/m-capital-limited-250027",
+          "regional_evidence": "ADGM FSRA register shows active firm and Managing a Collective Investment Fund permission; investment strategy and fund exposure not yet established.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/m-capital-limited-250027"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-132",
+      "manager": "Axios Capital Ltd",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Investment fund manager — strategy to verify",
+      "ownership_layer": "INTERNATIONAL_OR_REGIONAL_MANAGER_NOT_YET_VERIFIED",
+      "regional_evidence": "ADGM FSRA register shows active firm with Managing a Collective Investment Fund permission; investment strategy and fund exposure not yet established.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/axios-capital-ltd-260052",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/axios-capital-ltd-260052",
+          "regional_evidence": "ADGM FSRA register shows active firm with Managing a Collective Investment Fund permission; investment strategy and fund exposure not yet established.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/axios-capital-ltd-260052"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-133",
+      "manager": "Arada Capital Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Corporate-associated fund manager — strategy to verify",
+      "ownership_layer": "CORPORATE_VENTURE_OR_REAL_ASSET_PLATFORM",
+      "regional_evidence": "ADGM FSRA register shows active firm with Managing a Collective Investment Fund permission from 7 December 2026; this is a recent regulatory permission, not proof of an active PE fund.",
+      "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/arada-capital-limited-250104",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/arada-capital-limited-250104",
+          "regional_evidence": "ADGM FSRA register shows active firm with Managing a Collective Investment Fund permission from 7 December 2026; this is a recent regulatory permission, not proof of an active PE fund.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADGM_ACTIVE_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/arada-capital-limited-250104"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-134",
+      "manager": "BAGS Capital B.S.C. (c)",
+      "anchor_country": "Bahrain",
+      "capital_type": "Regulated investment business / fund manager",
+      "ownership_layer": "INDEPENDENT_OR_REGULATED_MANAGER_STRATEGY_TO_VERIFY",
+      "regional_evidence": "CBB July 2025 register lists MENA Grain Supply, MENA Maritime and MENA Terminal and Silos funds under BAGS Capital; this evidences fund management, not necessarily PE.",
+      "source_url": "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "CBB_FUND_REGISTER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf",
+          "regional_evidence": "CBB July 2025 register lists MENA Grain Supply, MENA Maritime and MENA Terminal and Silos funds under BAGS Capital; this evidences fund management, not necessarily PE.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "CBB_REGISTERED_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-135",
+      "manager": "Blue Aster Capital B.S.C. (c)",
+      "anchor_country": "Bahrain",
+      "capital_type": "Regulated investment business / fund manager",
+      "ownership_layer": "INDEPENDENT_OR_REGULATED_MANAGER_STRATEGY_TO_VERIFY",
+      "regional_evidence": "CBB July 2025 register lists Blue Aster Capital Fund PCC with digital asset and multi-asset fund cells; strategy is not conventional PE/VC.",
+      "source_url": "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "CBB_FUND_REGISTER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf",
+          "regional_evidence": "CBB July 2025 register lists Blue Aster Capital Fund PCC with digital asset and multi-asset fund cells; strategy is not conventional PE/VC.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "CBB_REGISTERED_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-136",
+      "manager": "Gulf One Capital B.S.C. (c)",
+      "anchor_country": "Bahrain",
+      "capital_type": "Regulated investment business / SME fund manager",
+      "ownership_layer": "INDEPENDENT_OR_REGULATED_MANAGER_STRATEGY_TO_VERIFY",
+      "regional_evidence": "CBB July 2025 register lists Gulf One SME Opportunities Fund; classify as SME/private capital lead pending strategy and current status verification.",
+      "source_url": "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "CBB_FUND_REGISTER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED",
+      "current_activity": "NOT_VERIFIED",
+      "funds_and_vehicles": "NOT_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf",
+          "regional_evidence": "CBB July 2025 register lists Gulf One SME Opportunities Fund; classify as SME/private capital lead pending strategy and current status verification.",
+          "anchor_country": "Bahrain",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "CBB_REGISTERED_FUND_MANAGER"
+        }
+      ],
+      "source_urls": [
+        "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf"
+      ],
+      "evidence_countries": [
+        "Bahrain"
+      ],
+      "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
     }
   ],
   "duplicate_resolution": "Exact-name duplicates merged into one candidate with multiple source evidence entries; brand/legal entity aliases remain unresolved and must be manually reconciled.",
-  "completed_on": "2026-12-11"
+  "completed_on": "2026-12-11",
+  "additions_2026_12_11": 14
 }
