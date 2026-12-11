@@ -2710,12 +2710,12 @@
       "manager": "Dubai Future District Fund",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "GOVERNMENT_OR_SOVEREIGN_LINK_REQUIRES_VERIFICATION",
+      "ownership_layer": "PUBLIC_DUBAI_PROGRAMME",
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "PUBLIC_VC_FUND_OF_FUNDS_OFFICIAL_PAGE_CONFIRMED",
+      "current_activity": "CURRENT_PUBLIC_VC_FUND_OF_FUNDS_PLATFORM",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2728,28 +2728,31 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://dfdf.vc/",
+        "https://www.dubaifuture.ae/dubai-future-district-fund/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
+      "intelligence_layer": "PUBLIC_LP_OR_PROGRAMME",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "PUBLIC_CAPITAL_PROGRAMME",
+      "manager_evidence_note": "Official pages identify Dubai Future District Fund as Dubai's VC fund-of-funds and direct investment platform, AED 1bn initial commitment, anchored by DIFC and Dubai Future Foundation; current site reports 20 FoF investments and 22 direct startup investments. Fund size is not current dry powder.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-072",
       "manager": "Dtec Ventures",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
+      "ownership_layer": "GOVERNMENT_BACKED_DUBAI_SILICON_OASIS_AUTHORITY",
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "GOVERNMENT_BACKED_VC_FUND_OFFICIAL_PAGE_CONFIRMED",
+      "current_activity": "OFFICIAL_EARLY_STAGE_VC_FUND_PROFILE",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2762,16 +2765,20 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://dtec.ae/ventures/",
+        "https://dtec.ae/ventures/about/",
+        "https://dtec.ae/ventures/portfolio/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
+      "intelligence_layer": "PUBLIC_LP_OR_PROGRAMME",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "PUBLIC_VC_PLATFORM",
+      "manager_evidence_note": "Official site identifies Dtec Ventures as the VC fund of Dubai Silicon Oasis Authority; early-stage technology focus and 20+ investments.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-073",
@@ -2782,8 +2789,8 @@
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_VENTURE_BUILDER_IDENTITY_NOT_PE_VC_GP",
+      "current_activity": "VENTURE_BUILDER_AND_INCUBATOR; NOT A VC FUND",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2796,7 +2803,8 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://fastercapital.com/about.html",
+        "https://fastercapital.com/faq.html"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -2805,7 +2813,9 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "VENTURE_BUILDER_NOT_PE_VC_GP",
+      "manager_evidence_note": "Official site describes a Dubai venture builder/online incubator. Its FAQ explicitly says it is not an angel investor or venture-capital fund. Exclude from PE/VC GP rankings.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-074",
@@ -2816,8 +2826,8 @@
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_VC_MANAGER_AND_ADGM_AUTHORITY_CONFIRMED",
+      "current_activity": "OFFICIAL_EARLY_STAGE_VC_MANAGER_PROFILE",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2830,7 +2840,8 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://plus.vc/about",
+        "https://plus.vc/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -2839,19 +2850,21 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER",
+      "manager_evidence_note": "Official pages identify Plus VC Management Limited as an ADGM FSRA-authorised fund manager; seed-stage MENA tech investing and follow-on through Series A.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-075",
       "manager": "Nama Ventures",
-      "anchor_country": "United Arab Emirates",
+      "anchor_country": "Saudi Arabia",
       "capital_type": "VC / growth / private investment platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "SAUDI_CMA_LICENSED_VC_MANAGER_CONFIRMED",
+      "current_activity": "CMA_MANAGING_INVESTMENTS_LICENSED_2024",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2864,16 +2877,19 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://www.namaventures.com/",
+        "https://www.namaventures.com/team/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
+      "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER",
+      "manager_evidence_note": "Official site identifies Nama Ventures Capital Company as Saudi CMA-licensed for managing investments under licence 24293-02 dated 4 Sep 2024; this is Saudi, not UAE, manager.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-076",
@@ -2884,8 +2900,8 @@
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_DIRECT_PRIVATE_INVESTOR_PROFILE_CONFIRMED",
+      "current_activity": "OFFICIAL_PRIVATE_INVESTMENT_PORTFOLIO_PROFILE",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2898,7 +2914,7 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://www.dashventures.com/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -2907,7 +2923,9 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "DIRECT_PRIVATE_EQUITY_INVESTOR",
+      "manager_evidence_note": "Official page reports $100m+ total capital deployed in private investments, investing since 2011, across 10 countries. This supports a direct-investor classification; no third-party GP/fund structure established.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-077",
@@ -2918,8 +2936,8 @@
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_VC_MANAGER_AND_FUND_FIRST_CLOSE_CONFIRMED",
+      "current_activity": "ILIAD_FUND_I_FIRST_CLOSE_ANNOUNCED_2024-12-10",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2932,7 +2950,8 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://www.iliad-partners.com/about",
+        "https://www.iliad-partners.com/news/iliad-fund-announcement"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -2941,7 +2960,9 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER",
+      "manager_evidence_note": "Official manager page confirms UAE-based early-stage B2B VC. Fund I first close announced at $50m on 10 Dec 2024; named backers include Jada Fund of Funds (PIF company), Olayan Family and Masarrah Investment Company; individual LP commitments undisclosed.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-078",
@@ -3020,8 +3041,8 @@
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "FUND_VEHICLE_PARENT_MANAGER_IDENTIFIED",
+      "current_activity": "FUND_VEHICLE_OF_SALICA_INVESTMENTS",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -3034,7 +3055,7 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://salicainvestments.com/fund/oryx-fund/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -3043,7 +3064,13 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "VENTURE_CAPITAL_FUND_VEHICLE",
+      "parent_manager": "Salica Investments",
+      "aliases": [
+        "Salica Oryx Fund"
+      ],
+      "manager_evidence_note": "Oryx Fund is a MENA-focused early-stage tech vehicle managed by Salica Investments, not a separate manager.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-081",
@@ -3054,8 +3081,8 @@
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_ANGEL_PLATFORM_IDENTITY_CONFIRMED_NOT_FUND_GP",
+      "current_activity": "ANGEL_INVESTOR_NETWORK_AND_INVESTMENT_PLATFORM",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -3068,7 +3095,8 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://womena.co/about-us/",
+        "https://womena.co/entrepreneurs/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -3077,7 +3105,9 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "ANGEL_INVESTMENT_PLATFORM",
+      "manager_evidence_note": "Official pages describe an angel investment platform/network facilitating investments by members; not established as a third-party PE/VC fund GP.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-082",
@@ -3118,12 +3148,12 @@
       "manager": "DisruptAD",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "GOVERNMENT_OR_SOVEREIGN_LINK_REQUIRES_VERIFICATION",
+      "ownership_layer": "ADQ_SOVEREIGN_SUBSIDIARY_PLATFORM",
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "SOVEREIGN_OWNED_VC_PLATFORM_OFFICIAL_ADQ_PAGE_CONFIRMED",
+      "current_activity": "ADQ_VENTURE_CAPITAL_PLATFORM",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -3136,28 +3166,31 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://ar.adq.ae/newsroom/adq-consolidates-its-venture-capital-efforts-under-disruptad-platform/",
+        "https://www.adq.ae/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
       ],
-      "intelligence_layer": "UAE_MANAGER_OR_PLATFORM_DISCOVERY",
+      "intelligence_layer": "PUBLIC_CAPITAL_PROVIDER",
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "PUBLIC_VC_PLATFORM",
+      "manager_evidence_note": "ADQ official source describes DisruptAD as ADQ's venture platform consolidating its VC efforts; retain under sovereign/public capital, not independent private GPs.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-084",
       "manager": "e& capital",
       "anchor_country": "United Arab Emirates",
       "capital_type": "VC / growth / private investment platform",
-      "ownership_layer": "CORPORATE_VENTURE_PLATFORM",
+      "ownership_layer": "CORPORATE_PARENT_E_AND",
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
       "source_url": "https://uaeventurecapital.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "CORPORATE_VC_ARM_OFFICIAL_PARENT_REPORT_CONFIRMED",
+      "current_activity": "CORPORATE_VC_PLATFORM",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -3170,7 +3203,7 @@
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://www.eand.com/content/dam/eand/assets/docs/annual-report/2023/integratedreport-en-2023.pdf"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -3179,7 +3212,9 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "CORPORATE_VENTURE_PLATFORM",
+      "manager_evidence_note": "e& 2023 Integrated Annual Report identifies e& capital as its USD 250m corporate venture capital arm; this is corporate strategic capital, not independent PE/VC GP.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-085",
@@ -4240,8 +4275,8 @@
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
       "source_url": "https://www.alefcapital-bh.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_BAHRAIN_INVESTMENT_FIRM_AND_PE_STRATEGY_CONFIRMED",
+      "current_activity": "CBB_CATEGORY_1_INVESTMENT_FIRM",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4263,7 +4298,9 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "DIRECT_PRIVATE_INVESTMENT_PLATFORM",
+      "manager_evidence_note": "Official site identifies Bahrain CBB Category 1 investment firm with direct private equity/corporate investments, real estate and asset management; not automatically a third-party GP.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-115",
@@ -4308,8 +4345,8 @@
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
       "source_url": "https://www.tanamicapital.com/about/overview",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_BAHRAIN_AND_SAUDI_REGULATORY_STATUS_CONFIRMED",
+      "current_activity": "BAHRAIN_CATEGORY_2_AND_SAUDI_CMA_MI; MUMTALAKAT_STRATEGIC_INVESTMENT_ANNOUNCED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4322,7 +4359,9 @@
         }
       ],
       "source_urls": [
-        "https://www.tanamicapital.com/about/overview"
+        "https://www.tanamicapital.com/about/overview",
+        "https://www.tanamicapital.com/",
+        "https://www.mumtalakat.bh/news-media/press-releases/on-the-sidelines-of-gateway-gulf-2026-mumtalakat-announces-strategic-investment-in-tanami"
       ],
       "evidence_countries": [
         "Bahrain"
@@ -4331,7 +4370,9 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "PRIVATE_MARKETS_INVESTMENT_PLATFORM",
+      "manager_evidence_note": "Official disclosures identify Tanami Capital BSC as CBB Category 2, launched 25 Sep 2025, and wholly owned by Tanami Capital Holdings Limited; Saudi subsidiary is 100% owned by the Bahrain entity and CMA-licensed. Mumtalakat announced a strategic investment on 2 Nov 2026; stake and amount undisclosed.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-117",
@@ -4376,8 +4417,8 @@
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
       "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_CBB_CATEGORY_1_INVESTMENT_FIRM_CONFIRMED_STRATEGY_UNCLEAR",
+      "current_activity": "CBB_CATEGORY_1_INVESTMENT_FIRM",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4390,7 +4431,7 @@
         }
       ],
       "source_urls": [
-        "https://regulatoratlas.com/en/country/bh/investment-firm"
+        "https://arab.capital/about/"
       ],
       "evidence_countries": [
         "Bahrain"
@@ -4399,19 +4440,21 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "manager_evidence_note": "Official site confirms CBB Category 1 investment firm and fund-management/portfolio-management services; specific PE/VC mandate not established.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-119",
       "manager": "GFH Capital",
-      "anchor_country": "Bahrain",
+      "anchor_country": "Saudi Arabia",
       "capital_type": "PE / investment / venture platform",
-      "ownership_layer": "INDEPENDENT_OR_REGULATED_MANAGER_STRATEGY_TO_VERIFY",
+      "ownership_layer": "WHOLLY_OWNED_GFHBANK_BAHRAIN_SUBSIDIARY",
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
       "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "SAUDI_CMA_LICENSED_INVESTMENT_MANAGER_SUBSIDIARY_CONFIRMED",
+      "current_activity": "SAUDI_CMA_LICENSED; OPERATIONS_COMMENCED_2020-02-20",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4424,7 +4467,8 @@
         }
       ],
       "source_urls": [
-        "https://regulatoratlas.com/en/country/bh/investment-firm"
+        "https://gfh-capital.com/investor-relations/",
+        "https://gfh-capital.com/"
       ],
       "evidence_countries": [
         "Bahrain"
@@ -4433,7 +4477,9 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "manager_evidence_note": "Official GFH Capital disclosures identify a Saudi closed joint-stock company, wholly owned by GFH Bank BSC (Bahrain), CMA licence 19200-30 and investment-management/fund-operations/arranging/advisory activities; do not treat as Bahrain-domiciled GP.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-120",
@@ -4444,8 +4490,8 @@
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
       "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_CBB_CATEGORY_1_ASSET_MANAGER_CONFIRMED_STRATEGY_UNCLEAR",
+      "current_activity": "CBB_CATEGORY_1_INVESTMENT_BUSINESS_FIRM",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4458,7 +4504,7 @@
         }
       ],
       "source_urls": [
-        "https://regulatoratlas.com/en/country/bh/investment-firm"
+        "https://osool.com.bh/"
       ],
       "evidence_countries": [
         "Bahrain"
@@ -4467,7 +4513,9 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "manager_evidence_note": "Official site identifies Osool Asset Management BSC(c), formerly SIO Asset Management Company, licensed by CBB as Category 1; PE/VC strategy not established.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-121",
@@ -4478,8 +4526,8 @@
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
       "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_CBB_CATEGORY_1_INVESTMENT_FIRM_CONFIRMED_STRATEGY_UNCLEAR",
+      "current_activity": "CBB_CATEGORY_1_INVESTMENT_FIRM",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4492,7 +4540,8 @@
         }
       ],
       "source_urls": [
-        "https://regulatoratlas.com/en/country/bh/investment-firm"
+        "https://www.jequitypartners.com/about/",
+        "https://www.jequitypartners.com/"
       ],
       "evidence_countries": [
         "Bahrain"
@@ -4501,7 +4550,9 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "manager_evidence_note": "Official site identifies Bahrain Category 1 investment firm, CR 78583, incorporated 2 Aug 2011, paid-up capital USD 12m; private PE/VC GP mandate not established.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-122",
