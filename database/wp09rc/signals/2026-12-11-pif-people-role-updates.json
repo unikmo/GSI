@@ -1,0 +1,108 @@
+{
+  "run_id": "GSI-PEOPLE-WATCH-2026-12-11",
+  "observed_date": "2026-12-11",
+  "baseline_branch": "research/v9-8-historical-and-consortium-2026-11-15",
+  "status": "STAGED_PENDING_QA_NOT_DECISION_GRADE",
+  "comparison": {
+    "people_master": "PI-000049 Maram Al Johani; PI-000063 Fahad AlSaif",
+    "role_evidence": "Maram recorded as Acting Chief of Staff (2025); Fahad recorded as Head of Investment Strategy and Economic Insights Division (2024). No corresponding newer roles found in current role-evidence rows.",
+    "signal_history": "No matching personnel signal found in the 11 prior staged investment signals.",
+    "prior_monitoring": "Both updates were surfaced in the 2026-12-09 monitoring response; this file records them for controlled reconciliation and is not a new notification."
+  },
+  "signals": [
+    {
+      "signal_id": "PPL-20261211-001",
+      "person_id": "PI-000049",
+      "name": "Maram Al Johani",
+      "institution_id": "PIF",
+      "institution": "Public Investment Fund",
+      "relationship_type": "Direct employment",
+      "prior_role": "Acting Chief of Staff",
+      "prior_role_source": "https://www.pif.gov.sa/fr/news-and-insights/press-releases/2025/pif-appoints-saad-alkroud-as-head-of-local-real-estate-investment-division-and-maram-al-johani-as-acting-chief-of-staff/",
+      "current_role": "Chief of Staff and Secretary General to the Board and Board Committees",
+      "current_role_source": "https://www.pif.gov.sa/en/who-we-are/our-leadership/",
+      "event_type": "Acting-to-current-title/status update; expanded formal governance remit",
+      "effective_date": null,
+      "publication_date": null,
+      "observed_date": "2026-12-11",
+      "prior_role_end_date": null,
+      "evidence_grade": "Official employer leadership page; prior acting appointment official PIF release",
+      "confidence": "High for current published title; effective date and formal appointment date not disclosed",
+      "status": "STAGED_FOR_ROLE_EVIDENCE_RECONCILIATION",
+      "notes": "Do not infer the effective date. Current PIF page identifies her as Chief of Staff and Secretary General to the Board and Board Committees. Existing record preserves the 2025 acting title."
+    },
+    {
+      "signal_id": "PPL-20261211-002",
+      "person_id": "PI-000063",
+      "name": "Fahad Abduljalil Al-Saif",
+      "institution_id": "PIF",
+      "institution": "Public Investment Fund",
+      "relationship_type": "Former direct employment; current PIF board membership",
+      "prior_role": "Head of Investment Strategy and Economic Insights Division; previously led Global Capital Finance",
+      "prior_role_source": "https://misa.gov.sa/member/fahad-a-al-saif/",
+      "current_roles": [
+        {
+          "institution": "Kingdom of Saudi Arabia, Ministry of Investment",
+          "role": "Minister of Investment",
+          "effective_date": "2026-02-12",
+          "source": "https://misa.gov.sa/member/fahad-a-al-saif/"
+        },
+        {
+          "institution": "Public Investment Fund",
+          "role": "Board Member",
+          "effective_date": null,
+          "source": "https://www.pif.gov.sa/en/who-we-are/our-leadership/"
+        }
+      ],
+      "role_departures": [
+        {
+          "institution": "Emaar, The Economic City",
+          "role": "Chairman of the Board and Executive Committee",
+          "effective_date": "2026-02-19",
+          "publication_date": "2026-02-19",
+          "source": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=23&anId=93226&cs=4220&locale=en"
+        },
+        {
+          "institution": "ACWA Power",
+          "role": "Non-Executive Director",
+          "effective_date": "2026-02-23",
+          "publication_date": "2026-02-23",
+          "source": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&anId=93257&cs=2082&locale=en"
+        }
+      ],
+      "publication_date": "2026-02-12 (ministerial appointment); subsequent issuer filings 2026-02-19 and 2026-02-23",
+      "observed_date": "2026-12-11",
+      "evidence_grade": "Official Ministry of Investment biography, PIF leadership page and Saudi Exchange issuer filings",
+      "confidence": "High",
+      "status": "STAGED_FOR_ROLE_EVIDENCE_RECONCILIATION",
+      "notes": "The ministerial appointment date is 12 February 2026. PIF's current directory lists him as a Board Member, not executive management. Emaar EC and ACWA Power departures are separately evidenced by issuer filings. Preserve historical PIF and portfolio-company roles; do not infer continuing operational authority."
+    }
+  ],
+  "coverage": {
+    "institutions_with_official_pages_reviewed": 4,
+    "institutions": [
+      "PIF",
+      "Mubadala",
+      "Oman Investment Authority",
+      "Kuwait Investment Authority"
+    ],
+    "official_pages_reviewed": 7,
+    "page_types": [
+      "newsroom",
+      "leadership",
+      "board",
+      "investment committee"
+    ],
+    "coverage_limit": "No comprehensive rotation of direct/indirect subsidiaries, portfolio companies, Gulf PE/VC managers or professional advisers was completed in this run. OIA and KIA leadership pages were checked for current roster changes; no material change was confirmed from those pages."
+  },
+  "qa": {
+    "decision_grade": false,
+    "canonical_master_modified": false,
+    "supabase_modified": false,
+    "notification_repeat_suppressed": true,
+    "pending": [
+      "Confirm Maram Al Johani effective date from an explicit appointment disclosure, if published.",
+      "Reconcile Fahad Al-Saif role history and dated departures into canonical role evidence without overwriting historical records."
+    ]
+  }
+}
