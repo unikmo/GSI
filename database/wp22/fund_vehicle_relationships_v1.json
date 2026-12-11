@@ -79,7 +79,8 @@
       ],
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
       "notes": "Official OIA page describes a $200m fund and 50:50 partnership; do not infer funding/deployment status from fund size.",
-      "record_type": "FUND_OR_VEHICLE"
+      "record_type": "FUND_OR_VEHICLE",
+      "manager_candidate_id": "WP22-MGR-104"
     },
     {
       "id": "WP22-FUND-004",
@@ -110,7 +111,8 @@
       ],
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
       "notes": "Official OIA page describes $250m fund; fund size is not evidence that $250m has been called or deployed.",
-      "record_type": "FUND_OR_VEHICLE"
+      "record_type": "FUND_OR_VEHICLE",
+      "manager_candidate_id": "WP22-MGR-105"
     },
     {
       "id": "WP22-FUND-005",
@@ -125,7 +127,8 @@
       "anchor": "Future Fund Oman",
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
       "notes": "Official OIA page describes a $200m fund launched jointly with Templewater; exact ownership, capital calls and deployment not established.",
-      "record_type": "FUND_OR_VEHICLE"
+      "record_type": "FUND_OR_VEHICLE",
+      "manager_candidate_id": "WP22-MGR-106"
     },
     {
       "id": "WP22-FUND-006",
@@ -388,9 +391,11 @@
       "source_url": "https://www.rasmalventures.com/public/en/blog/rasmal-ventures-joins-forces-with-qia-to-supercharge-menas-startup-revolution",
       "source_publication_date": "2025-02-05",
       "source_checked": "2026-12-11",
-      "notes": "Rasmal states the fund launched in June 2024 and secured strategic funding from QIA. The $100m figure is the fund's goal for total investment commitments, not verified closed commitments, QIA's amount or deployed capital.",
+      "notes": "Rasmal states the fund launched in June 2024 and secured strategic funding from QIA. The $100m figure is the fund's goal for total investment commitments, not verified closed commitments, QIA's amount or deployed capital. Rasmal's article describes QIA's programme as $1bn at the time of its announcement; the current QIA programme page in the pre-existing WP22-FUND-006 record reports $3bn. These are source/time-specific programme references, not Rasmal's commitment amount.",
       "manager_candidate_id": "WP22-MGR-094",
-      "record_type": "FUND_OR_VEHICLE"
+      "record_type": "FUND_OR_VEHICLE",
+      "programme_reference_usd_millions": 1000,
+      "programme_reference_source": "Rasmal's 2025 announcement describes QIA's Fund of Funds as $1bn; the current QIA programme page in the existing WP-22 record describes $3bn. Preserve source-specific dated programme figures; neither is Rasmal's fund commitment."
     },
     {
       "id": "WP22-FUND-014",
