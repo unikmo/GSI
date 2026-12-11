@@ -3335,8 +3335,8 @@
       "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
       "source_url": "https://www.rasmalventures.com/en/about",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_PROFILE_CONFIRMED_ECOSYSTEM_LP_SELECTION_NOT_ESTABLISHED",
+      "current_activity": "MANAGER_PROFILE_CURRENT; FUNDRAISING_AND_CURRENT_APPETITE_UNVERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -3358,7 +3358,7 @@
       "classification_note": "Qatar VC / Fund-of-Funds ecosystem lead; selection, legal manager and exact LP commitment must be separately verified.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "QATAR_VC_MANAGER_CANDIDATE",
+      "entity_layer": "QATAR_VC_MANAGER",
       "aliases": [
         "Rasmal"
       ]
