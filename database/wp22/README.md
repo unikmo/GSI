@@ -153,3 +153,59 @@ Every recommendation must state why a sovereign is or is not suitable, why a PE/
 3. Close the named regulatory and country gaps in the coverage matrix without restarting broad discovery.
 4. Complete WP-22D/E: integrated capital-suitability and commercial-partnership outputs, separately ranked.
 5. Run WP-21 and WP-22 regression together; preserve QIAGEN/QIA, stale-role and undisclosed-cheque negative controls.
+
+
+## WP-22B — Fund and vehicle reconciliation (bounded first pass)
+
+**Status:** PARTIAL / PROVISIONAL — 20 fund, vehicle and LP-programme relationship records staged; not deployment-certified and not accepted as complete.  
+**As of:** 2026-12-11  
+**Register:** `fund_vehicle_relationships_v1.json` (schema 1.1)
+
+### Work completed
+
+- Preserved the seven pre-existing records and appended 13 additional sourced relationships.
+- Linked fund records to existing WP-22 manager candidate IDs where the manager is in the discovery register.
+- Added first-close/commitment and investment-vehicle records for Jadwa, Investcorp, Aliph Capital, Rasmal Ventures, Shorooq, Merak Capital and Impact46.
+- Retained the Oman Future Fund / Phaze / IDG / eWTP / Templewater relationships and the QIA Fund of Funds programme.
+- Separated fund, platform and sovereign LP programme record types.
+- Kept target size, announced fund size, first-close commitments, investor commitments, investment capacity, called/deployed capital and individual LP amounts distinct.
+- Preserved undisclosed amounts as null. No aggregate programme or platform amount is allocated to an underlying fund without source evidence.
+
+### Coverage represented in the register
+
+The 20 records are not 20 independently verified active funds: they include fund vehicles, one cross-border platform and one sovereign LP programme. Geography labels overlap.
+
+| Geography label | Records |
+|---|---:|
+| Oman | 5 |
+| Qatar | 3 |
+| Saudi Arabia | 8 |
+| UAE | 2 |
+| ADGM | 1 |
+| GCC-wide | 1 |
+
+### Material fund-level relationships now evidenced
+
+- **Jadwa GCC Private Equity Fund 1:** SAR 1.0bn total commitments at first close (19 November 2024); first three investments reported but not named in the release.
+- **Jadwa GCC Diversified Private Credit Fund:** target up to SAR 750m; first close above SAR 300m; initial deployments reported with Lendo and JeelPay; individual amounts undisclosed.
+- **Investcorp Saudi Pre-IPO Growth Fund:** $500m fund; Jada Fund of Funds (PIF subsidiary) commitment confirmed, amount undisclosed; TruKKer and NourNet identified in Investcorp releases.
+- **Investcorp Golden Horizon Cooperation Fund:** $750m final-close platform; LPs named include CIC, Jada, SVC, Silk Road Fund and Bank of China; no individual commitments disclosed. Do not double-count its linked SPIPO platform.
+- **Aliph Fund I:** $250m target; ADQ commitment of $125m; Jada and SVC investments confirmed with amounts undisclosed; The Petshop, Sanipex and Al Rayan Medical Colleges listed as Fund I portfolio companies.
+- **Rasmal Innovation Fund I:** QIA strategic funding confirmed; Rasmal's $100m figure is a commitment goal, not confirmed closed capital or QIA's contribution.
+- **Presight–Shorooq Fund I:** $100m planned investment capacity announced; not recorded as closed commitments. Presight and Shorooq are disclosed as principal investors, without amounts.
+- **Shorooq Nahda Fund II:** Badir Fund (Arab Fund for Economic and Social Development) investment confirmed; amount and fund size undisclosed.
+- **Merak Capital:** official timeline identifies Technology Ventures Fund (SAR 131.25m), Gaming Fund (SAR 306m) and Fashion Fund (SAR 300m, with Cultural Development Fund support). Current called/deployed amounts and LP schedules are not established.
+- **Impact46:** Fund III and Gaming Fund are reported as actively investing; ticket sizes are not fund sizes. The SAR 150m gaming-fund site highlight is not attributed to the named Gaming Fund record pending confirmation.
+
+### Open reconciliation gaps
+
+1. Obtain fund constitutive names, legal vehicles, registration identifiers and manager-to-fund mandates for records where only the brand or programme is public.
+2. Identify exact LP entities and commitment amounts where not disclosed; do not infer them from sovereign programme sizes.
+3. Refresh current fund status, investment period, calls, deployed capital, exits and remaining capacity.
+4. Attribute portfolio companies to the exact fund rather than the manager or umbrella platform; resolve SPIPO / Golden Horizon overlap before any capital aggregation.
+5. Map the remaining 141-candidate manager universe in bounded batches; this first pass is weighted to Saudi Arabia, UAE, Qatar and Oman, with Kuwait and Bahrain fund-level mapping still thin.
+6. Obtain a distinct human or separate-model QA challenge before marking WP-22B accepted. The current review was a sequential pass by the same model and is not independent.
+
+### Acceptance state
+
+**PROVISIONAL.** The current register is a useful sourced first pass, not a complete regional fund universe. Current appetite, dry powder, fund investment periods and unreported LP commitments remain unknown. No decision-grade promotion, Supabase write, main-branch merge, publication or investor outreach has been performed.
