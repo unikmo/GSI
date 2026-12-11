@@ -20,7 +20,7 @@ export function assess(client,snapshot){
  const profiles=layers.slice(0,2).flatMap(x=>x.profiles);
  const historical=corrected({...client,limit:10000},db);
  const shortlist=historical.shortlist.flatMap(g=>{
- const records=g.records.filter(x=>{const r=byId.get(x.record_id);return sourceURL(r.primary_source)&&(terms.some(t=>phrase(r.target_or_event,t))||x.fit.sector==="HISTORICAL_MATCH")&&x.geography!=="OUTSIDE_OR_UNKNOWN"&&eligibility(client,r,x,profiles).status!=="EXCLUDED";}).map(x=>{
+ const records=g.records.filter(x=>{const r=byId.get(x.record_id);return sourceURL(r.primary_source)&&x.geography!=="OUTSIDE_OR_UNKNOWN"&&eligibility(client,r,x,profiles).status!=="EXCLUDED";}).map(x=>{
  const r=byId.get(x.record_id);
  const roles=db.roles.filter(p=>norm(p["Institution label"])===norm(r.investing_entity)&&people.has(p["Person ID"])&&currentRole(p)).map(p=>({person_id:p["Person ID"],name:p.Name,role:p.Role,institution:p["Institution label"],source:p["Source URL as recorded"],temporal_status:p["Temporal status"],authority:"NOT_ESTABLISHED"}));
  const professional=accessIntelligence(r.investing_entity,db);
