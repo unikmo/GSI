@@ -1406,7 +1406,9 @@
       ],
       "source_publication_date": "2026-05-06; 2026-06-10",
       "source_checked": "2026-12-11",
-      "notes": "First close in February 2026 exceeded SAR 270m / $70m. Fundraising continues toward reported $100m–$120m target. SVC investment confirmed in June 2026; amount undisclosed. The fund is actively deploying; no current remaining capital or calls schedule is public. At least 50% of fund capital is to be allocated to Saudi-based companies."
+      "notes": "First close in February 2026 exceeded SAR 270m / $70m. Fundraising continues toward reported $100m–$120m target. SVC investment confirmed in June 2026; amount undisclosed. The fund is actively deploying; no current remaining capital or calls schedule is public. At least 50% of fund capital is to be allocated to Saudi-based companies. The reported first-close figures are greater than SAR 270m / $70m; stored numeric values represent the disclosed lower bound, not an exact final close amount.",
+      "first_close_commitments_sar_operator": "over",
+      "first_close_commitments_usd_operator": "over"
     },
     {
       "id": "WP22-FUND-051",
