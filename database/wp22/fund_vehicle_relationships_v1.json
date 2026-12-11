@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "work_package": "WP-22B",
-  "status": "BOUNDED_FUND_VEHICLE_RECONCILIATION_PARTIAL; 40_RELATIONSHIP_RECORDS_STAGED_NOT_DEPLOYMENT_CERTIFIED",
+  "status": "BOUNDED_FUND_VEHICLE_RECONCILIATION_PARTIAL; 47_ADDITIONAL_RELATIONSHIP_RECORDS_STAGED_NOT_DEPLOYMENT_CERTIFIED",
   "as_of": "2026-12-11",
   "rules": [
     "Fund size is not capital deployed or available dry powder.",
@@ -80,7 +80,8 @@
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
       "notes": "Official OIA page describes a $200m fund and 50:50 partnership; do not infer funding/deployment status from fund size.",
       "record_type": "FUND_OR_VEHICLE",
-      "manager_candidate_id": "WP22-MGR-104"
+      "manager_candidate_id": "WP22-MGR-104",
+      "manager": "IDG Capital"
     },
     {
       "id": "WP22-FUND-004",
@@ -112,7 +113,8 @@
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
       "notes": "Official OIA page describes $250m fund; fund size is not evidence that $250m has been called or deployed.",
       "record_type": "FUND_OR_VEHICLE",
-      "manager_candidate_id": "WP22-MGR-105"
+      "manager_candidate_id": "WP22-MGR-105",
+      "manager": "eWTP Arabia Capital"
     },
     {
       "id": "WP22-FUND-005",
@@ -128,7 +130,8 @@
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
       "notes": "Official OIA page describes a $200m fund launched jointly with Templewater; exact ownership, capital calls and deployment not established.",
       "record_type": "FUND_OR_VEHICLE",
-      "manager_candidate_id": "WP22-MGR-106"
+      "manager_candidate_id": "WP22-MGR-106",
+      "manager": "Templewater"
     },
     {
       "id": "WP22-FUND-006",
@@ -1260,15 +1263,291 @@
       "source_publication_date": "November 2026 (3Q2026 earnings presentation)",
       "source_checked": "2026-12-11",
       "notes": "Derayah's 3Q2026 investor presentation places a local VC fund in the planned 4Q2026 launch pipeline with SAR 300m target raise. No later public launch confirmation found in this bounded check; do not treat as launched or committed."
+    },
+    {
+      "id": "WP22-FUND-047",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Nuwa Capital",
+      "manager_candidate_id": "WP22-MGR-026",
+      "fund_or_platform": "Nuwa Venture Fund I",
+      "jurisdiction": "MENAT / GCC / Turkey",
+      "instrument": "Early-stage venture capital fund",
+      "vintage_year": 2021,
+      "status": "LAUNCHED; DEPLOYMENT_45_PERCENT_AS_REPORTED_IN_2023; CURRENT_STATUS_TO_REFRESH",
+      "fund_size_usd_millions": 100,
+      "capital_deployed_percent": 45,
+      "capital_deployed_as_of": "2023",
+      "capital_deployed_usd_millions": null,
+      "portfolio_companies": [
+        "eyewa",
+        "homzmart",
+        "erad",
+        "baraka",
+        "Calo",
+        "Sylndr"
+      ],
+      "lp_investors": null,
+      "source_url": "https://cdnc.heyzine.com/files/uploaded/v2/e05caaff35d02ebbb9cd1fb5009a48a4b8325d75.pdf#page=51",
+      "additional_source_urls": [
+        "https://dfdf.vc/insights/emerging-fund-manager-series-in-conversation-with-khaled-talhouni-managing-partner-of-nuwa-capital/"
+      ],
+      "source_publication_date": "2023 annual report; 2026-09-30 manager interview",
+      "source_checked": "2026-12-11",
+      "notes": "Dubai Future District Fund's 2023 annual report identifies Nuwa Venture Fund I, GP Nuwa Capital, $100m vehicle, 2021 vintage, 30+ portfolio companies and 45% deployed at report date. LP identities and individual commitments are not disclosed in this source. DFDF's 2026 interview discusses the move toward larger institutional LPs for Fund II; it does not confirm DFDF as Fund I LP. 45% deployment is historical, not current dry powder."
+    },
+    {
+      "id": "WP22-FUND-048",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Raed Ventures",
+      "manager_candidate_id": "WP22-MGR-039",
+      "fund_or_platform": "Raed III L.P.",
+      "jurisdiction": "Saudi Arabia / MENA",
+      "instrument": "Early-stage venture capital fund",
+      "announcement_date": "2024-12-19",
+      "status": "LAUNCHED; SVC_INVESTMENT_CONFIRMED; FUND_SIZE_AND_COMMITMENT_AMOUNT_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "lp_investors": [
+        {
+          "investor": "Saudi Venture Capital (SVC)",
+          "parent": "SME Bank / National Development Fund",
+          "relationship": "Fund investor / LP",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "stage": "Seed and Series A",
+      "sectors": [
+        "Fintech",
+        "Enterprise software",
+        "B2B SaaS"
+      ],
+      "geography": "Saudi Arabia and UAE, wider MENA",
+      "source_url": "https://www.spa.gov.sa/en/N2230339",
+      "additional_source_urls": [
+        "https://raed.vc/portfolio/"
+      ],
+      "source_publication_date": "2024-12-19",
+      "source_checked": "2026-12-11",
+      "notes": "Saudi Press Agency reports SVC investment in Raed III L.P., managed by Raed Ventures. Neither fund size nor SVC ticket disclosed. Raed's current portfolio page lists 53 companies, but those companies are not attributed to Raed III individually and are not copied as fund-level holdings."
+    },
+    {
+      "id": "WP22-FUND-049",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Khwarizmi Partners / Khwarizmi Ventures",
+      "manager_candidate_id": "WP22-MGR-011",
+      "fund_or_platform": "Khwarizmi Venture Capital Fund I",
+      "jurisdiction": "Saudi Arabia / GCC",
+      "instrument": "Early-stage venture capital fund",
+      "vintage_year": 2021,
+      "status": "HISTORICAL_FUND; FIVE_EXITS_REPORTED_BY_2026; 2025_REPORT_SAYS_APPROX_80_PERCENT_DEPLOYED",
+      "fund_size_usd_millions": 70,
+      "capital_deployed_percent": 80,
+      "capital_deployed_as_of": "2025 (manager interview reported 2025-06-02)",
+      "capital_deployed_usd_millions": null,
+      "portfolio_companies": [
+        "Calo",
+        "Eyewa",
+        "SiFi",
+        "Tamara",
+        "HALA",
+        "TruKKer",
+        "Soum"
+      ],
+      "source_url": "https://www.wamda.com/index.php/en/2026/05/khwarizmi-ventures-launches-fund-ii-70m-close-gcc-startups",
+      "additional_source_urls": [
+        "https://en.sharikatmubasher.com/news/article/21488971/Khwarizmi-Ventures-to-launch-%24120mn-VC-fund-by-end-2025"
+      ],
+      "source_publication_date": "2026-05-06; 2025-06-02",
+      "source_checked": "2026-12-11",
+      "notes": "Fund I launched at $70m in 2021. The 2025 interview reported approximately 80% deployed, with the remaining 20% reserved for follow-ons; this is a dated manager statement, not current dry powder. Five exits reported within the first five years. Named companies are manager-reported Fund I portfolio companies."
+    },
+    {
+      "id": "WP22-FUND-050",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Khwarizmi Partners / Khwarizmi Ventures",
+      "manager_candidate_id": "WP22-MGR-011",
+      "fund_or_platform": "Khwarizmi Venture Capital Fund II",
+      "jurisdiction": "Saudi Arabia / GCC",
+      "instrument": "Early-stage venture capital fund",
+      "announcement_date": "2026-05-06",
+      "status": "FIRST_CLOSE_CONFIRMED; ACTIVELY_DEPLOYING; FUNDRAISING_CONTINUES",
+      "target_fund_size_usd_millions": 100,
+      "target_fund_size_range_usd_millions": [
+        100,
+        120
+      ],
+      "first_close_commitments_sar_millions": 270,
+      "first_close_commitments_usd_millions": 70,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "lp_investors": [
+        {
+          "investor": "Saudi Venture Capital (SVC)",
+          "relationship": "Fund investor / LP",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Saudi institutional investors",
+          "relationship": "LP group; names and allocations undisclosed",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Saudi family offices",
+          "relationship": "LP group; names and allocations undisclosed",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "stage": "Seed and Series A",
+      "geography": "GCC, with at least 50% of capital allocated to Saudi-based startups",
+      "source_url": "https://www.wamda.com/index.php/en/2026/05/khwarizmi-ventures-launches-fund-ii-70m-close-gcc-startups",
+      "additional_source_urls": [
+        "https://www.wamda.com/en/2026/06/saudi-venture-capital-backs-khwarizmi-venture-capital-fund-2"
+      ],
+      "source_publication_date": "2026-05-06; 2026-06-10",
+      "source_checked": "2026-12-11",
+      "notes": "First close in February 2026 exceeded SAR 270m / $70m. Fundraising continues toward reported $100m–$120m target. SVC investment confirmed in June 2026; amount undisclosed. The fund is actively deploying; no current remaining capital or calls schedule is public. At least 50% of fund capital is to be allocated to Saudi-based companies."
+    },
+    {
+      "id": "WP22-FUND-051",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Vision Ventures",
+      "manager_candidate_id": "WP22-MGR-031",
+      "fund_or_platform": "Saqr Fund II",
+      "jurisdiction": "Saudi Arabia / MENA",
+      "instrument": "Early-stage venture capital fund",
+      "announcement_date": "2024-10-15",
+      "status": "TARGET_AND_SVC_COMMITMENT_CONFIRMED; FINAL_CLOSE_AND_CURRENT_DEPLOYMENT_UNDISCLOSED",
+      "target_fund_size_usd_millions": 90,
+      "lp_investors": [
+        {
+          "investor": "Saudi Venture Capital (SVC)",
+          "parent": "SME Bank / National Development Fund",
+          "relationship": "Anchor investor / LP",
+          "commitment_amount_usd_millions": 15
+        }
+      ],
+      "stage": "Pre-seed to pre-Series B",
+      "geography": "Saudi Arabia and MENA",
+      "source_url": "https://www.spa.gov.sa/en/N2189574",
+      "additional_source_urls": [
+        "https://visionvc.co/portfolio/"
+      ],
+      "source_publication_date": "2024-10-15",
+      "source_checked": "2026-12-11",
+      "notes": "SPA confirms a $90m target and $15m SVC investment. Fund final close, additional LPs, calls, deployment and remaining capital not disclosed. Vision's website attributes individual portfolio companies to Saqr Fund I or II; only those explicitly labelled II should be mapped to this vehicle."
+    },
+    {
+      "id": "WP22-FUND-052",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "SEEDRA Ventures",
+      "manager_candidate_id": "WP22-MGR-124",
+      "fund_or_platform": "SEEDRA Ventures Fund II",
+      "jurisdiction": "Saudi Arabia",
+      "instrument": "Early-stage venture capital fund",
+      "first_close_date": "2024-Q2",
+      "status": "FIRST_CLOSE_CONFIRMED; OVERSUBSCRIBED_REPORTED_2026; SVC_AND_JADA_INVESTMENTS_CONFIRMED",
+      "fund_size_sar_millions": null,
+      "fund_size_usd_millions": null,
+      "capital_committed_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "lp_investors": [
+        {
+          "investor": "Jada Fund of Funds Company",
+          "parent": "Public Investment Fund (PIF)",
+          "relationship": "LP commitment confirmed",
+          "commitment_amount_sar_millions": null
+        },
+        {
+          "investor": "Saudi Venture Capital (SVC)",
+          "parent": "SME Bank / National Development Fund",
+          "relationship": "Fund investment confirmed",
+          "commitment_amount_sar_millions": null
+        }
+      ],
+      "stage": "Early-stage",
+      "sectors": [
+        "AI",
+        "Fintech",
+        "Proptech",
+        "SaaS",
+        "Logistics",
+        "Technology-enabled businesses"
+      ],
+      "source_url": "https://www.wamda.com/2024/11/jada-fund-funds-invests-seedra-ventures-second-fund",
+      "additional_source_urls": [
+        "https://www.wamda.com/index.php/ar/2026/07/svc-invests-seedra-ventures-fund-ii-saudi-tech-startups",
+        "https://www.zawya.com/en/press-release/companies-news/saudi-venture-capital-invests-in-seedra-ventures-fund-ii-403115"
+      ],
+      "source_publication_date": "2024-11-21; 2026-07-20",
+      "source_checked": "2026-12-11",
+      "notes": "Jada announced a commitment to Fund II; first close occurred in Q2 2024. SVC investment announced July 2026. Manager stated fund was oversubscribed; size and both LP ticket amounts remain undisclosed. SEEDRA's company share capital of SAR 7m is not fund size and is not copied into this fund record."
+    },
+    {
+      "id": "WP22-FUND-053",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "ewpartners",
+      "manager_candidate_id": "WP22-MGR-009",
+      "fund_or_platform": "ewpartners Technology Innovation Fund II",
+      "jurisdiction": "GCC",
+      "instrument": "Expansion-stage technology and technology-enabled private equity fund",
+      "announcement_date": "2024-10-03",
+      "status": "FUND_SIZE_AND_OIA_COMMITMENT_CONFIRMED; CURRENT_DEPLOYMENT_UNDISCLOSED",
+      "fund_size_usd_millions": 1000,
+      "capital_committed_usd_millions": null,
+      "lp_investors": [
+        {
+          "investor": "Oman Investment Authority (OIA)",
+          "relationship": "Sovereign LP commitment",
+          "commitment_amount_usd_millions": 150
+        }
+      ],
+      "stage": "Expansion stage",
+      "sectors": [
+        "Technology",
+        "Technology-enabled businesses"
+      ],
+      "geography": "GCC",
+      "source_url": "https://ewpartners.fund/news/30",
+      "additional_source_urls": [
+        "https://www.preqin.com/data/profile/fund-manager/ewpartners/466072"
+      ],
+      "source_publication_date": "2024-10-03",
+      "source_checked": "2026-12-11",
+      "notes": "ewpartners announcement states OIA committed $150m to the $1bn Technology Innovation Fund II. Do not equate the OIA ticket with total fund commitments or capital deployed. A separate local Oman fund arrangement with Future Fund Oman is not conflated with this GCC vehicle."
+    },
+    {
+      "id": "WP22-FUND-054",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Gulf Capital",
+      "manager_candidate_id": "WP22-MGR-137",
+      "fund_or_platform": "GC Equity Partners III",
+      "jurisdiction": "GCC / Middle East",
+      "instrument": "Private equity fund",
+      "vintage_year": 2014,
+      "status": "HISTORICAL_CLOSED_FUND; CURRENT_FUNDING_CAPACITY_NOT_ESTABLISHED",
+      "target_fund_size_usd_millions": 550,
+      "fund_size_usd_millions": 750,
+      "capital_committed_usd_millions": 750,
+      "capital_deployed_usd_millions": null,
+      "lp_investors": "Primarily international investors; individual LP identities and commitments not disclosed in available cited release",
+      "source_url": "https://www.gulfcapital.com/2015/04/gulf-capital-the-gateway-to-alternative-investments-in-the-middle-east",
+      "additional_source_urls": [
+        "https://www.thenationalnews.com/business/abu-dhabi-based-gulf-capital-wraps-up-overflowing-private-equity-fund-1.308933"
+      ],
+      "source_publication_date": "2014-10; 2015-04-30",
+      "source_checked": "2026-12-11",
+      "notes": "Gulf Capital confirmed GC Equity Partners III closed at $750m, above its $550m target. This is a historical fund close; the company's contemporaneous $3.3bn AUM covered four business units and is not the size of this fund. No current dry powder or remaining fund investment period inferred."
     }
   ],
   "reconciliation_summary": {
     "prior_relationship_records": 7,
     "added_relationship_records": 13,
-    "total_relationship_records": 46,
-    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments. Audited uncalled LP commitments are recorded as obligations, not as deployable capital or GP dry powder. Strategic investments into a manager/platform are kept in manager_capital_relationships; where the instrument is undisclosed, do not classify as equity. Manager-wide AUM and fund aggregate AUM are not allocated to named funds; disclosed LP commitments and called tranches are separately typed. Pipeline funds remain planned until launch is verified.",
-    "additional_relationship_records": 39,
-    "manager_capital_relationship_records": 1
+    "total_relationship_records": 54,
+    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments. Audited uncalled LP commitments are recorded as obligations, not as deployable capital or GP dry powder. Strategic investments into a manager/platform are kept in manager_capital_relationships; where the instrument is undisclosed, do not classify as equity. Manager-wide AUM and fund aggregate AUM are not allocated to named funds; disclosed LP commitments and called tranches are separately typed. Pipeline funds remain planned until launch is verified. Company share capital is not fund capital; a fund's announced target is not a close; manager/platform committed capital is stored separately from fund records; dated deployment percentages are never used as current dry powder.",
+    "additional_relationship_records": 47,
+    "manager_capital_relationship_records": 2,
+    "manager_candidate_links": 52
   },
   "manager_capital_relationships": [
     {
@@ -1286,6 +1565,52 @@
       "source_publication_date": "2026-11-02",
       "source_checked": "2026-12-11",
       "notes": "Mumtalakat announced a strategic investment in Tanami. The public announcement does not disclose whether the instrument is equity or another form of strategic capital, nor the amount, stake, investing vehicle or completion/funding evidence. Do not record as a commitment to a Tanami-managed fund."
+    },
+    {
+      "id": "WP22-MGR-CAP-002",
+      "manager": "Fajr Capital",
+      "manager_candidate_id": "WP22-MGR-112",
+      "relationship": "Founding platform capital / committed capital at financial close (not allocated to a named fund)",
+      "announcement_date": "2009",
+      "committed_capital_usd_millions": 700,
+      "committed_capital_operator": "over",
+      "investors": [
+        {
+          "name": "Abu Dhabi Investment Council",
+          "type": "Sovereign investment institution"
+        },
+        {
+          "name": "Brunei Investment Agency",
+          "type": "Sovereign wealth fund"
+        },
+        {
+          "name": "Government of Brunei Darussalam",
+          "type": "Government"
+        },
+        {
+          "name": "HSBC",
+          "type": "Financial institution"
+        },
+        {
+          "name": "Khazanah Nasional Berhad",
+          "type": "Government-linked strategic investment fund"
+        },
+        {
+          "name": "Mohammed Alsubeaei & Sons Investment Company (MASIC)",
+          "type": "Private investment company"
+        },
+        {
+          "name": "Lembaga Tabung Haji",
+          "type": "Institutional investor"
+        }
+      ],
+      "source_url": "https://fajrcapital.com/overview",
+      "additional_source_urls": [
+        "https://fajrcapital.com/investors"
+      ],
+      "source_publication_date": "2009 financial close (reported on current overview page)",
+      "source_checked": "2026-12-11",
+      "notes": "Fajr's official overview says more than $700m committed capital at 2009 financial close from sovereign and private investors. This is founding platform-level capital; the public source does not allocate it to a named fund or disclose each investor's amount. Do not treat as current AUM or available capital."
     }
   ]
 }
