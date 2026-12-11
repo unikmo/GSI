@@ -4182,10 +4182,10 @@
     {
       "candidate_id": "WP22-MGR-112",
       "manager": "Fajr Capital",
-      "anchor_country": "Bahrain",
+      "anchor_country": "United Arab Emirates",
       "capital_type": "PE / investment / venture platform",
       "ownership_layer": "INDEPENDENT_OR_REGULATED_MANAGER_STRATEGY_TO_VERIFY",
-      "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
+      "regional_evidence": "Official Fajr Capital career page identifies DIFC, Dubai as its address; classify operating base as UAE rather than Bahrain, while retaining GCC regional mandate.",
       "source_url": "https://fajrcapital.com/careers",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
@@ -4210,10 +4210,12 @@
       "source_urls": [
         "https://regulatoratlas.com/en/country/bh/investment-firm",
         "https://fajrcapital.com/careers",
-        "Official page describes Fajr as a private equity firm investing in financial services and the real economy; current fund/vintage details still require verification."
+        "Official page describes Fajr as a private equity firm investing in financial services and the real economy; current fund/vintage details still require verification.",
+        "https://fajrcapital.com/careers"
       ],
       "evidence_countries": [
-        "Bahrain"
+        "United Arab Emirates",
+        "Bahrain/GCC"
       ],
       "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
