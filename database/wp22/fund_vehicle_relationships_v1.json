@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "work_package": "WP-22B",
-  "status": "BOUNDED_FUND_VEHICLE_RECONCILIATION_PARTIAL; 22_ADDITIONAL_FUND_OR_PROGRAMME_RECORDS_STAGED_NOT_DEPLOYMENT_CERTIFIED",
+  "status": "BOUNDED_FUND_VEHICLE_RECONCILIATION_PARTIAL; 23_ADDITIONAL_RELATIONSHIP_RECORDS_STAGED_NOT_DEPLOYMENT_CERTIFIED",
   "as_of": "2026-12-11",
   "rules": [
     "Fund size is not capital deployed or available dry powder.",
@@ -802,7 +802,7 @@
     "added_relationship_records": 13,
     "total_relationship_records": 30,
     "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments. Audited uncalled LP commitments are recorded as obligations, not as deployable capital or GP dry powder. Strategic investments into a manager/platform are kept in manager_capital_relationships; where the instrument is undisclosed, do not classify as equity.",
-    "additional_relationship_records": 22,
+    "additional_relationship_records": 23,
     "manager_capital_relationship_records": 1
   },
   "manager_capital_relationships": [
