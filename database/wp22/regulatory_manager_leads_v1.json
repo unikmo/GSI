@@ -34,7 +34,7 @@
       "last_update": "2026-12-11"
     }
   },
-  "lead_count": 48,
+  "lead_count": 57,
   "leads": [
     {
       "id": "WP22-REG-KSA-001",
@@ -596,6 +596,110 @@
       "pe_vc_strategy": "AS_STATED_OR_UNKNOWN",
       "candidate_type": "REGULATED_FUND_MANAGER_LEAD",
       "do_not_rank_as_pe_vc_until_strategy_verified": true
+    },
+    {
+      "id": "WP22-REG-BHR-010",
+      "name": "Alef Capital B.S.C. (c)",
+      "country": "Bahrain",
+      "source": "bahrain_cbb",
+      "regulatory_status": "CBB_CATEGORY_1_INVESTMENT_FIRM_CONFIRMED_BY_OFFICIAL_MANAGER_DISCLOSURE",
+      "pe_vc_strategy": "DIRECT_PRIVATE_EQUITY_AND_CORPORATE_INVESTMENTS_STATED; NOT THIRD_PARTY_FUND_GP_CONFIRMED",
+      "candidate_type": "DIRECT_PRIVATE_INVESTMENT_PLATFORM",
+      "do_not_rank_as_independent_PE_VC_GP": true,
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://www.alefcapital-bh.com/"
+    },
+    {
+      "id": "WP22-REG-BHR-011",
+      "name": "Tanami Capital B.S.C.",
+      "country": "Bahrain",
+      "source": "tanami_official_disclosures",
+      "regulatory_status": "CBB_CATEGORY_2_INVESTMENT_BUSINESS_FIRM; COMMENCED_2025-09-25",
+      "pe_vc_strategy": "PRIVATE_MARKETS_PLATFORM_INCLUDES_PE_PRIVATE_CREDIT_REAL_ASSETS; UNDERLYING_MANAGER_ROLE_NOT_ESTABLISHED",
+      "candidate_type": "PRIVATE_MARKETS_INVESTMENT_PLATFORM",
+      "ownership": "100% Tanami Capital Holdings Limited; Mumtalakat strategic investment announced 2026-11-02, amount/stake undisclosed",
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://www.tanamicapital.com/about/overview"
+    },
+    {
+      "id": "WP22-REG-KSA-015",
+      "name": "Tanami Capital for Investment",
+      "country": "Saudi Arabia",
+      "source": "tanami_official_disclosures",
+      "regulatory_status": "CMA_MI_LICENSE_25333-02; COMMENCED_2026-08-19",
+      "pe_vc_strategy": "PRIVATE_MARKETS_PLATFORM; NOT THIRD_PARTY_PE_VC_GP_CONFIRMED",
+      "candidate_type": "PRIVATE_MARKETS_INVESTMENT_PLATFORM",
+      "ownership": "100% subsidiary of Tanami Capital B.S.C.",
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://www.tanamicapital.com/about/overview"
+    },
+    {
+      "id": "WP22-REG-KSA-016",
+      "name": "GFH Capital",
+      "country": "Saudi Arabia",
+      "source": "gfh_capital_official_disclosures",
+      "regulatory_status": "CMA_LICENSE_19200-30; OPERATIONS_COMMENCED_2020-02-20",
+      "pe_vc_strategy": "INVESTMENT_MANAGEMENT_AND_FUND_OPERATIONS; SPECIFIC_PE_VC_MANDATE_NOT_ESTABLISHED",
+      "candidate_type": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "ownership": "Wholly owned subsidiary of GFH Bank B.S.C., Bahrain",
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://gfh-capital.com/investor-relations/"
+    },
+    {
+      "id": "WP22-REG-BHR-012",
+      "name": "Oasis Capital B.S.C. (c)",
+      "country": "Bahrain",
+      "source": "oasiscapital_official",
+      "regulatory_status": "CBB_CATEGORY_1_INVESTMENT_BUSINESS_FIRM",
+      "pe_vc_strategy": "DIRECT_PRIVATE_EQUITY_CONTROL_AND_SIGNIFICANT_MINORITY_INVESTING_CONFIRMED",
+      "candidate_type": "DIRECT_PRIVATE_EQUITY_INVESTOR",
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://oasiscapital.com.bh/our-approach/"
+    },
+    {
+      "id": "WP22-REG-BHR-013",
+      "name": "Arabian Gulf Capital B.S.C. (c)",
+      "country": "Bahrain",
+      "source": "arabian_gulf_capital_official",
+      "regulatory_status": "CBB_CATEGORY_1_INVESTMENT_FIRM",
+      "pe_vc_strategy": "FUND_MANAGEMENT_AND_PORTFOLIO_MANAGEMENT_STATED; PE_VC_STRATEGY_UNCLEAR",
+      "candidate_type": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://arab.capital/about/"
+    },
+    {
+      "id": "WP22-REG-BHR-014",
+      "name": "Osool Asset Management B.S.C. (c)",
+      "country": "Bahrain",
+      "source": "osool_official",
+      "regulatory_status": "CBB_CATEGORY_1_INVESTMENT_BUSINESS_FIRM",
+      "pe_vc_strategy": "GENERAL_ASSET_MANAGEMENT; PE_VC_STRATEGY_NOT_ESTABLISHED",
+      "candidate_type": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://osool.com.bh/"
+    },
+    {
+      "id": "WP22-REG-BHR-015",
+      "name": "J Equity Partners B.S.C. (c)",
+      "country": "Bahrain",
+      "source": "jequity_official",
+      "regulatory_status": "CBB_CATEGORY_1_INVESTMENT_FIRM; CR_78583",
+      "pe_vc_strategy": "ALTERNATIVE_INVESTMENT_AND_ADVISORY; PE_VC_FUND_MANAGER_ROLE_NOT_ESTABLISHED",
+      "candidate_type": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://www.jequitypartners.com/about/"
+    },
+    {
+      "id": "WP22-REG-KSA-017",
+      "name": "GFH Capital",
+      "country": "Saudi Arabia",
+      "source": "gfh_capital_official_disclosures",
+      "regulatory_status": "CMA_LICENSE_19200-30; OPERATIONS_COMMENCED_2020-02-20",
+      "pe_vc_strategy": "INVESTMENT_MANAGEMENT_AND_FUND_OPERATIONS; SPECIFIC_PE_VC_MANDATE_NOT_ESTABLISHED",
+      "candidate_type": "REGULATED_INVESTMENT_MANAGER_LEAD",
+      "ownership": "Wholly owned subsidiary of GFH Bank B.S.C., Bahrain",
+      "do_not_rank_as_pe_vc_until_strategy_verified": true,
+      "source_url": "https://gfh-capital.com/investor-relations/"
     }
   ]
 }
