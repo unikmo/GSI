@@ -20,7 +20,7 @@ No separate people master is to be created. Preserve existing PI identifiers, in
 
 ## Current WP-22A discovery and verification position
 
-The canonical discovery register contains **141 candidate rows** across Saudi Arabia, UAE, Qatar, Kuwait, Bahrain and Oman. A further **56 regulatory leads** are separately staged (with overlap) for source-driven follow-up. This is a bounded, source-attributed discovery universe, **not** a claim that 141 active independent PE/VC GPs have been verified.
+The canonical discovery register contains **141 candidate rows** covering Saudi Arabia, UAE, Qatar, Kuwait, Bahrain and Oman, plus international managers with evidenced Gulf activity. A further **56 regulatory leads** are separately staged (with overlap) for source-driven follow-up. This is a bounded, source-attributed discovery universe, **not** a claim that 141 active independent PE/VC GPs have been verified.
 
 A separate regulatory register contains **56 regulatory leads** (Saudi Arabia 16, Kuwait 15, Bahrain 15, UAE 10). These overlap with the discovery register and must not be added as if they were 56 new firms. These overlap with the 141 discovery rows and must not be added as if they were 48 new firms. They include investment companies and fund managers whose PE/VC mandate is not established by registration alone.
 
