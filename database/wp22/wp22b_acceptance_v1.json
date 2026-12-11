@@ -94,9 +94,24 @@
   ],
   "ci_evidence": {
     "status": "LATEST_BRANCH_COMMIT_RUN_PENDING",
-    "latest_register_commit": "4a4d64889322d2e16bc9c17ed0d8b3e909082b04",
+    "latest_register_commit": "42add9f2f3b36412b2d1c3b03fa61ef4f77315af",
     "run_number": null,
     "run_id": null,
-    "url": null
+    "url": null,
+    "prior_batch3_run_number": 211,
+    "prior_batch3_run_id": 48794211176,
+    "prior_batch3_run_status": "in_progress",
+    "prior_batch3_run_url": "https://github.com/unikmo/GSI/actions/runs/48794211176"
+  },
+  "validation": {
+    "validator": "CariFive Project Edition v0.6.1 qa/validate_handoff.py",
+    "record": "WP22B-batch3-handoff.json",
+    "result": "FAIL_EXPECTED_FAIL_CLOSED",
+    "errors": [
+      "HIGH review must be a separate model invocation or a human, not a sequential pass",
+      "HIGH independent review requires invocation/human receipt",
+      "completion_gate.status BLOCKED is not releaseable (must be COMPLETE)"
+    ],
+    "interpretation": "No unexpected schema/data-shape errors; task remains blocked because independent QA is unavailable and material gaps remain."
   }
 }
