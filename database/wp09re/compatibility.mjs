@@ -3,7 +3,7 @@ const taxonomy={AI_DIGITAL:/\b(ai|artificial intelligence|data cent(?:er|re)s?|c
 function sectors(r){return Object.entries(taxonomy).filter(([k,re])=>re.test([r.target_or_event,r.verified_claim_scope].filter(Boolean).join(" "))).map(([k])=>k)}
 function compatibility(c,r){
  const tags=sectors(r), requested=c.sectors??[];
- const sector=!requested.length?"NOT_REQUESTED":!tags.length?"UNKNOWN":requested.some(x=>tags.includes(x))?"HISTORICAL_MATCH":"NO_TAG_MATCH";
+ const sectorAliases={AI_DIGITAL:"AI_DIGITAL",ENERGY:"ENERGY",HEALTHCARE:"HEALTH",HEALTH:"HEALTH",LOGISTICS:"LOGISTICS",FINANCIAL_SERVICES:"FINANCE",FINANCE:"FINANCE",REAL_ESTATE:"REAL_ESTATE",INDUSTRIALS:"INDUSTRIAL",INDUSTRIAL:"INDUSTRIAL",CONSUMER:"CONSUMER"};\n const canonical=requested.map(x=>sectorAliases[String(x).toUpperCase()]??String(x).toUpperCase());\n const sector=!requested.length?"NOT_REQUESTED":!tags.length?"UNKNOWN":canonical.some(x=>tags.includes(x))?"HISTORICAL_MATCH":"NO_TAG_MATCH";
  const mandate=(c.documentedMandates??[]).some(m=>norm(m.investing_entity)===norm(r.investing_entity)&&m.source_url&&m.as_of&&m.sectors?.some(x=>requested.includes(x)))?"DOCUMENTED_MATCH":"UNKNOWN";
  const type=norm(r.event_type);const instrument=/loan|debt|credit/.test(type)?"DEBT":/equity|stake|share|acquisition/.test(type)?"EQUITY":/fund.commitment|lp.commitment/.test(type)?"FUND_COMMITMENT":"UNKNOWN";
  const instrument_fit=!c.instrument?"NOT_REQUESTED":instrument==="UNKNOWN"?"UNKNOWN":instrument===c.instrument?"HISTORICAL_MATCH":"HISTORICAL_DIFFERENCE";
