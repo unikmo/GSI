@@ -27,7 +27,7 @@ A separate regulatory register contains **56 regulatory leads** (Saudi Arabia 16
 ### Candidate and regulatory layers
 
 - **141 discovery candidates** across six GCC countries, with stable IDs and row-level evidence/status.
-- **20 official manager identity/strategy profiles**; these confirm manager identity and stated strategy, not current appetite or dry powder.
+- **20 official manager, investor or platform identity/strategy profiles**; these confirm the stated entity role and strategy, not current appetite or dry powder.
 - **39 names** identified in the FY2025 SVC fund/manager panels; exact legal entity, current fund status and current mandate still require verification.
 - **16 direct PE investors** reported active in the FY2025 SVC/MAGNiTT Saudi PE report; these are not automatically third-party GPs.
 - **4 public/sovereign-backed capital providers** in a separate layer.
