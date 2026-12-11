@@ -157,7 +157,7 @@ Every recommendation must state why a sovereign is or is not suitable, why a PE/
 
 ## WP-22B — Fund and vehicle reconciliation (bounded first pass)
 
-**Status:** PARTIAL / PROVISIONAL — 30 fund, vehicle, LP-programme and LP-commitment aggregate records staged, plus one separately typed manager-equity relationship. Not deployment-certified and not accepted as complete.  
+**Status:** PARTIAL / PROVISIONAL — 30 fund, vehicle, LP-programme and LP-commitment aggregate records staged, plus one separately typed manager-capital relationship. Not deployment-certified and not accepted as complete.  
 **As of:** 2026-12-11  
 **Register:** `fund_vehicle_relationships_v1.json` (schema 1.1)
 
@@ -168,7 +168,7 @@ Every recommendation must state why a sovereign is or is not suitable, why a PE/
 - Added fund/vehicle evidence for Jadwa, Investcorp, Aliph Capital, Rasmal Ventures, Shorooq, Merak Capital, Impact46, Kamco Invest and Arcapita.
 - Added Markaz's aggregate PE/VC LP programme and Kamco's audited aggregate uncalled PE-fund commitments without inventing underlying fund names.
 - Added the KAMCO KPEOF liquidation status from audited 2025 financial statements, the $45m JEDI Fund's almost-fully-deployed status, and the KSA Logistics Fund III close.
-- Added a separate Tanami manager-equity relationship for Mumtalakat. It is not treated as an LP commitment to a Tanami fund.
+- Added a separate Tanami manager-capital relationship for Mumtalakat. It is not treated as an LP commitment to a Tanami fund.
 - Kept target size, announced fund size, first-close commitments, investor commitments, planned investment capacity, called/deployed capital and individual LP amounts distinct.
 - Preserved undisclosed amounts as null. No aggregate programme or platform amount is allocated to an underlying fund without source evidence.
 
