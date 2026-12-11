@@ -11,8 +11,8 @@
     "Bahrain",
     "Oman"
   ],
-  "candidate_count": 136,
-  "unique_manager_names": 136,
+  "candidate_count": 141,
+  "unique_manager_names": 141,
   "methodology": "Bounded discovery from official SVC-sponsored FY2025 Saudi PE report, official regulator registers, official manager pages and selected secondary directories. Candidate rows are not verified legal entities, active funds or current investment mandates. WP-22A completion adds explicit layer classification, 2025 SVC fund-panel vs active-investor distinction, regulatory-lead separation, alias corrections and country coverage-gap disclosure. It does not claim that every candidate is a verified active GP.",
   "important_controls": [
     "Do not count public sovereign or government LP programmes as independent PE/VC GPs.",
@@ -432,8 +432,7 @@
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
       "aliases": [
-        "Khwarizmi Partners",
-        "Khwarizmi Capital"
+        "Khwarizmi Partners"
       ],
       "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER",
       "evidence": "SVC FY2025 PE fund panel"
@@ -1089,7 +1088,10 @@
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
-      "available_capital": null
+      "available_capital": null,
+      "aliases": [
+        "Enkan Capital"
+      ]
     },
     {
       "candidate_id": "WP22-MGR-030",
@@ -4649,6 +4651,161 @@
         "Bahrain"
       ],
       "intelligence_layer": "REGULATED_FUND_MANAGER_DISCOVERY"
+    },
+    {
+      "candidate_id": "WP22-MGR-137",
+      "manager": "Gulf Capital",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Private equity / private debt / real estate manager",
+      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
+      "regional_evidence": "Official manager website identifies Gulf Capital as an alternative investment firm across PE, private debt and real estate; official contact page identifies ADGM and DFSA-regulated entities. Current fund-level appetite and capital are unknown.",
+      "source_url": "https://www.gulfcapital.com/",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
+      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "funds_and_vehicles": "NOT_FULLY_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.gulfcapital.com/",
+          "regional_evidence": "Official manager website identifies Gulf Capital as an alternative investment firm across PE, private debt and real estate; official contact page identifies ADGM and DFSA-regulated entities. Current fund-level appetite and capital are unknown.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "OFFICIAL_MANAGER_PROFILE"
+        }
+      ],
+      "source_urls": [
+        "https://www.gulfcapital.com/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
+    },
+    {
+      "candidate_id": "WP22-MGR-138",
+      "manager": "Waha Capital",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Listed investment management company / direct private investments",
+      "ownership_layer": "MUBADALA_ANCHOR_SHAREHOLDER_NOT_SOVEREIGN_FUND",
+      "regional_evidence": "Official ADX profile identifies Waha as an Abu Dhabi-listed investment management company and Mubadala as an anchor shareholder; direct and third-party capital strategies must remain distinct from a sovereign fund.",
+      "source_url": "https://www.adx.ae/en/main-market/company-profile/waha/overview",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
+      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "funds_and_vehicles": "NOT_FULLY_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.adx.ae/en/main-market/company-profile/waha/overview",
+          "regional_evidence": "Official ADX profile identifies Waha as an Abu Dhabi-listed investment management company and Mubadala as an anchor shareholder; direct and third-party capital strategies must remain distinct from a sovereign fund.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ADX_ISSUER_PROFILE"
+        }
+      ],
+      "source_urls": [
+        "https://www.adx.ae/en/main-market/company-profile/waha/overview"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "DIRECT_PRIVATE_INVESTMENT_PLATFORM"
+    },
+    {
+      "candidate_id": "WP22-MGR-139",
+      "manager": "NBK Capital Partners",
+      "anchor_country": "Kuwait / UAE",
+      "capital_type": "Historical predecessor — PE / private credit manager",
+      "ownership_layer": "HISTORICAL_PREDECESSOR_ACQUIRED",
+      "regional_evidence": "Janus Henderson announced and completed acquisition in September 2024; business renamed Janus Henderson Emerging Markets Private Investments Limited. Do not treat NBKCP as a current independent manager.",
+      "source_url": "https://www.janushenderson.com/corporate/press-releases/janus-henderson-completes-nbk-capital-partners-acquisition/",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "HISTORICAL_PREDECESSOR_SUCCESSOR_CONFIRMED",
+      "current_activity": "PREDECESSOR_ACQUIRED",
+      "funds_and_vehicles": "NOT_FULLY_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.janushenderson.com/corporate/press-releases/janus-henderson-completes-nbk-capital-partners-acquisition/",
+          "regional_evidence": "Janus Henderson announced and completed acquisition in September 2024; business renamed Janus Henderson Emerging Markets Private Investments Limited. Do not treat NBKCP as a current independent manager.",
+          "anchor_country": "Kuwait / UAE",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "ACQUISITION_COMPLETED"
+        }
+      ],
+      "source_urls": [
+        "https://www.janushenderson.com/corporate/press-releases/janus-henderson-completes-nbk-capital-partners-acquisition/"
+      ],
+      "evidence_countries": [
+        "Kuwait / UAE"
+      ],
+      "intelligence_layer": "HISTORICAL_PREDECESSOR"
+    },
+    {
+      "candidate_id": "WP22-MGR-140",
+      "manager": "Janus Henderson Emerging Markets Private Investments Limited",
+      "anchor_country": "United Arab Emirates",
+      "capital_type": "Private equity / private credit / real estate manager",
+      "ownership_layer": "INTERNATIONAL_MANAGER_WITH_GULF_ECOSYSTEM_EVIDENCE",
+      "regional_evidence": "Successor entity formed after Janus Henderson completed acquisition of NBK Capital Partners; official current page describes four PE/private-credit strategies and team based in Abu Dhabi.",
+      "source_url": "https://www.janushenderson.com/middle-east/institutional/capabilities/alternatives/private-capital/emerging-markets-private-capital/",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
+      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "funds_and_vehicles": "NOT_FULLY_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://www.janushenderson.com/middle-east/institutional/capabilities/alternatives/private-capital/emerging-markets-private-capital/",
+          "regional_evidence": "Successor entity formed after Janus Henderson completed acquisition of NBK Capital Partners; official current page describes four PE/private-credit strategies and team based in Abu Dhabi.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "OFFICIAL_CURRENT_MANAGER_PROFILE"
+        }
+      ],
+      "source_urls": [
+        "https://www.janushenderson.com/middle-east/institutional/capabilities/alternatives/private-capital/emerging-markets-private-capital/"
+      ],
+      "evidence_countries": [
+        "United Arab Emirates"
+      ],
+      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
+    },
+    {
+      "candidate_id": "WP22-MGR-141",
+      "manager": "BAMO Capital",
+      "anchor_country": "Saudi Arabia",
+      "capital_type": "Private equity / technology investment firm",
+      "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
+      "regional_evidence": "Official site describes BAMO as Saudi-headquartered private equity investment firm focused on technology, strategic investments and acquisitions; current fund structure and third-party capital remain unknown.",
+      "source_url": "https://bamocapital.com/",
+      "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+      "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
+      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "funds_and_vehicles": "NOT_FULLY_MAPPED",
+      "people_intelligence": "RECONCILE_AND_ENRICH",
+      "decision_grade": false,
+      "discovery_evidence": [
+        {
+          "source_url": "https://bamocapital.com/",
+          "regional_evidence": "Official site describes BAMO as Saudi-headquartered private equity investment firm focused on technology, strategic investments and acquisitions; current fund structure and third-party capital remain unknown.",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
+          "source_type": "OFFICIAL_MANAGER_PROFILE"
+        }
+      ],
+      "source_urls": [
+        "https://bamocapital.com/"
+      ],
+      "evidence_countries": [
+        "Saudi Arabia"
+      ],
+      "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
     }
   ],
   "duplicate_resolution": "Exact-name duplicates merged into one candidate with multiple source evidence entries; brand/legal entity aliases remain unresolved and must be manually reconciled.",
