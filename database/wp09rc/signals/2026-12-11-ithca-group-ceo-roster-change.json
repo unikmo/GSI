@@ -1,0 +1,23 @@
+{
+  "signal_date": "2026-12-11",
+  "observed_date": "2026-12-11",
+  "entity": "ITHCA Group",
+  "canonical_institution_id": null,
+  "relationship": "OIA government investment platform; exact current parent stake not established in reviewed source",
+  "signal_type": "SENIOR_EXECUTIVE_ROLE_ROSTER_CHANGE_REQUIRES_DATE_RECONCILIATION",
+  "person_name": "Eng. Talib Humood Al Rashdi",
+  "person_id": null,
+  "new_role": "Acting Group CEO",
+  "prior_person_name": "Eng. Said Al Mandhari",
+  "prior_role": "Group CEO",
+  "prior_source": "https://ithca.om/wp-content/uploads/2026/01/ITCHA-Annual-Report-150525-5_compressed.pdf#page=6",
+  "current_source": "https://ithca.om/about-ithca/",
+  "prior_publication_context": "ITHCA Annual Report 2024; published 2025",
+  "current_publication_date": null,
+  "effective_date": null,
+  "comparison": "Official 2024 annual report names Said Al Mandhari as Group CEO; current official ITHCA About page identifies Talib Humood Al Rashdi as Acting Group CEO. No appointment announcement or effective date located.",
+  "materiality": "Group CEO succession/status change; date and whether acting appointment is temporary remain unverified.",
+  "ownership_gate": "Government investment arm; exact current parent ownership percentage not established by reviewed page.",
+  "disposition": "STAGE_FOR_RECONCILIATION_NOT_CANONICAL_ROLE_PROMOTION",
+  "qa": "PENDING_DATE_AND_IDENTITY_LINKAGE"
+}
