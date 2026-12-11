@@ -243,3 +243,29 @@ A further 16 records (WP22-FUND-031 to WP22-FUND-046) were added after checking 
 - TVM Afiyah's $400m–$500m anticipated mobilisation includes expected co-investments; only the approximately $250m fund close is recorded as fund capital.
 - The $244m Derayah/HOF commitment is a Derayah LP commitment, not a Derayah-managed fund or HOF's fund deployment.
 - No current dry powder is inferred for any vehicle from announced size, first close or ticket range.
+
+
+### Additional manager-to-fund mapping — Batch 3 (11 December 2026)
+
+Eight further fund/vehicle records were added, plus one separately typed manager-capital relationship.
+
+| Manager | Fund / platform | Verified capital evidence | Important qualification |
+|---|---|---|---|
+| Nuwa Capital | Nuwa Venture Fund I | $100m; 2021 vintage; 45% deployed as at DFDF's 2023 annual report | Historical deployment only; no current dry powder inferred |
+| Raed Ventures | Raed III L.P. | SVC fund investment confirmed | Fund size and SVC ticket undisclosed |
+| Khwarizmi | Fund I | $70m; 2021 vintage | 80% deployment reported in 2025; dated manager statement |
+| Khwarizmi | Fund II | First close >SAR 270m / $70m; $100m–$120m reported target; SVC investor confirmed | SVC amount undisclosed; at least 50% allocation to Saudi companies |
+| Vision Ventures | Saqr Fund II | $90m target; SVC $15m commitment | Final close and current deployment unknown |
+| SEEDRA Ventures | Fund II | Jada commitment and SVC investment confirmed; first close Q2 2024; oversubscribed reported | Fund size and LP amounts undisclosed |
+| ewpartners | Technology Innovation Fund II | $1bn fund; OIA committed $150m | OIA amount is LP commitment, not total deployed capital |
+| Gulf Capital | GC Equity Partners III | $550m target; $750m historical close | 2014 fund; no current capacity inferred |
+
+**Fajr Capital** is separately recorded with more than $700m of founding platform capital committed at its 2009 financial close, backed by named sovereign and institutional shareholders/investors. This is not assigned to a specific fund.
+
+**Oasis Capital** remains in the manager universe as a Bahrain CBB Category-1 principal direct PE platform. Its public materials disclose direct portfolio investments and >$2bn combined enterprise value of transactions, but no named commingled fund or LP schedule in this bounded review. It is not assigned an invented fund.
+
+**SEEDRA legal-entity correction:** SAR 7m is the company's share capital, not Fund II's size. Its CMA licence and commercial registration are captured in the manager discovery register.
+
+**Oman fund linkage correction:** WP22-FUND-003/004/005 now explicitly identify IDG Capital / eWTP Arabia Capital / Templewater as the managers and link them to WP-22 manager candidate IDs 104/105/106 respectively.
+
+The register now contains 54 relationship records: seven original records plus 47 additions. It is not a count of 54 active funds; the records include historical funds, LP commitments, aggregate programmes and platform-level capital. Current fund capacity remains unknown unless explicitly disclosed.
