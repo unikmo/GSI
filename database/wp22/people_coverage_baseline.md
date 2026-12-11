@@ -1,6 +1,6 @@
 # WP-22B — People Intelligence coverage baseline
 
-This file records the exact-label readback of `database/wp09rc/people_role_evidence.csv` against the 12-manager WP-22 discovery seed. It is a gap register, not a new people database.
+This file records exact-label readback of `database/wp09rc/people_role_evidence.csv`. The original 12-manager seed remains shown below; WP-22A now contains 122 candidate organisations, and the two new manager teams shown after the table have been appended to the shared PI master. This is a gap register, not a new people database.
 
 | Manager | Role evidence rows | Unique names | Initial interpretation |
 |---|---:|---:|---|
@@ -16,6 +16,11 @@ This file records the exact-label readback of `database/wp09rc/people_role_evide
 | NBK Capital Partners | 0 | 0 | No exact-label role rows found; investigate |
 | Aliph Capital | 1 | 1 | Very thin coverage; investigate |
 | Raed Ventures | 0 | 0 | No exact-label role rows found; investigate |
+
+| Phaze Ventures | 7 | 7 | Newly appended from official team page; currentness date unconfirmed; not approach-eligible |
+| Rasmal Ventures | 5 | 5 | Newly appended from official team page; currentness date unconfirmed; not approach-eligible |
+
+**Current canonical totals after append:** 2,148 people-master records and 2,566 role-evidence rows. The 12 new rows use PI-002137 through PI-002148. They carry `CURRENT_ROSTER_DATE_UNCONFIRMED` (Rasmal advisor: `CURRENT_ADVISORY_ROSTER_DATE_UNCONFIRMED`), identity review status, no LinkedIn verification and no contact permission.
 
 ## Rules for completion
 
