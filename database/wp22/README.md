@@ -22,21 +22,21 @@ No separate people master is to be created. Preserve existing PI identifiers, in
 
 The canonical discovery register contains **141 candidate rows** across Saudi Arabia, UAE, Qatar, Kuwait, Bahrain and Oman. A further **56 regulatory leads** are separately staged (with overlap) for source-driven follow-up. This is a bounded, source-attributed discovery universe, **not** a claim that 141 active independent PE/VC GPs have been verified.
 
-A separate regulatory register contains **48 manager/fund leads** (Saudi Arabia 14, Kuwait 15, Bahrain 9, UAE 10). These overlap with the 141 discovery rows and must not be added as if they were 48 new firms. They include investment companies and fund managers whose PE/VC mandate is not established by registration alone.
+A separate regulatory register contains **56 regulatory leads** (Saudi Arabia 16, Kuwait 15, Bahrain 15, UAE 10). These overlap with the discovery register and must not be added as if they were 56 new firms. These overlap with the 141 discovery rows and must not be added as if they were 48 new firms. They include investment companies and fund managers whose PE/VC mandate is not established by registration alone.
 
-### Candidate layers
+### Candidate and regulatory layers
 
-- 50 Saudi ecosystem fund/investor rows from the SVC/MAGNiTT FY2025 reports: PE fund panel, VC fund/accelerator panel and private-credit panel, plus separately classified direct-investor evidence.
-- 16 direct PE investor rows supported by SVC/MAGNiTT FY2025 Saudi PE active-investor evidence. Direct investors are not automatically third-party GPs.
-- 4 public/sovereign-backed capital providers retained in a separate layer.
-- 16 UAE manager/platform discovery leads; legal status, ownership and current mandate vary.
-- 9 Kuwait regulated investment-company candidates; fund-list presence does not establish PE/VC strategy.
-- 6 Qatar VC/Fund-of-Funds ecosystem leads; selection and LP commitments are not assumed.
-- 3 public LP/programme records, separate from private managers.
-- 7 Oman private manager/fund-vehicle records and 1 sovereign-backed public fund.
-- 12 Bahrain manager discovery leads.
-- 12 ADGM regulated fund-manager leads, including the additional legal entities and permissions verified during this pass.
-- Priority reconciliations add Gulf Capital, Waha Capital, the NBK Capital Partners predecessor/successor chain and BAMO Capital.
+- **141 discovery candidates** across six GCC countries, with stable IDs and row-level evidence/status.
+- **20 official manager identity/strategy profiles**; these confirm manager identity and stated strategy, not current appetite or dry powder.
+- **39 names** identified in the FY2025 SVC fund/manager panels; exact legal entity, current fund status and current mandate still require verification.
+- **16 direct PE investors** reported active in the FY2025 SVC/MAGNiTT Saudi PE report; these are not automatically third-party GPs.
+- **4 public/sovereign-backed capital providers** in a separate layer.
+- **9 ADGM fund-management permission leads**, **6 Kuwait CMA fund-manager entries**, and **4 Bahrain CBB fund-register entries**; regulatory permission does not establish a PE/VC strategy.
+- **3 Kuwait regulated investment-company leads** and **5 Qatar VC ecosystem leads** remain strategy/selection-unverified.
+- Public programmes, sovereign-backed venture platforms, corporate venture arms, angel platforms, venture builders, fund vehicles and historical predecessors are separately classified and excluded from independent PE/VC GP counts.
+- **56 additional regulatory leads** (Saudi 16, Kuwait 15, Bahrain 15, UAE 10) are stored separately. They overlap with discovery candidates and are not additive.
+- Five candidate rows remain at the lowest discovery-only verification state: MENA Venture Investments, The VC Fund, Chimera Capital, Almoayed Ventures and Tharawat Investment House.
+
 
 ### Material entity and ownership reconciliations
 
@@ -49,7 +49,7 @@ A separate regulatory register contains **48 manager/fund leads** (Saudi Arabia 
 
 ### Country coverage and confidence
 
-See `country_coverage_matrix_v1.json` for the six-country gap register and source index. See `manager_universe_reconciliation_v1.json` for row-level classification, source provenance, next action and PE/VC suitability eligibility. See `regulatory_manager_leads_v1.json` for the 48 regulatory leads.
+See `country_coverage_matrix_v1.json` for the six-country gap register and source index. See `manager_universe_reconciliation_v1.json` for row-level classification, source provenance, next action and PE/VC suitability eligibility. See `regulatory_manager_leads_v1.json` for the 56 regulatory leads.
 
 | Country | Discovery position | Main unresolved gap |
 |---|---|---|
@@ -62,7 +62,7 @@ See `country_coverage_matrix_v1.json` for the six-country gap register and sourc
 
 ### Verification limits
 
-- **5 of 141 candidate rows remain at discovery-candidate / legal-entity-not-verified status. A further 39 are identified in the FY2025 SVC fund/manager panels but still need legal-entity and current-fund verification; 16 are direct PE investors reported active in 2025, not verified GPs. Six Kuwait fund-manager entries, nine ADGM fund-management permissions and four Bahrain CBB fund-register entries are verified at the regulatory level, but their PE/VC strategy or current activity is not automatically certified. A further 39 are identified in the FY2025 SVC fund/manager panels but still need legal-entity and current-fund verification; 16 are direct PE investors reported active in 2025, not verified GPs. Six Kuwait fund-manager entries, nine ADGM fund-management permissions and four Bahrain CBB fund-register entries are verified at the regulatory level, but their PE/VC strategy or current activity is not automatically certified.**
+- **5 of 141 candidate rows remain at discovery-candidate / legal-entity-not-verified status.** Another 39 are identified in FY2025 SVC fund/manager panels but still need legal-entity and current-fund verification; 16 are direct PE investors reported active in 2025, not verified GPs. Six Kuwait CMA fund-manager entries, nine ADGM fund-management permissions and four Bahrain CBB fund-register entries are verified at the regulatory level, but their PE/VC strategy or current activity is not automatically certified.
 - A regulator entry verifies the named permission or fund-register entry only; it does not establish a PE/VC mandate, investment period, available capital or appetite.
 - Fund size, programme size, AUM and historic commitments are not current dry powder.
 - Current appetite remains `NOT_ESTABLISHED` unless evidenced independently.
