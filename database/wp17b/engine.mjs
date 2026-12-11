@@ -19,7 +19,8 @@ export function assess(client,snapshot){
  const byId=new Map(db.records.map(r=>[r.master_record_id,r]));
  const profiles=layers.slice(0,2).flatMap(x=>x.profiles);
  const historical=corrected({...client,limit:10000},db);
- const geography_unverified=historical.shortlist.flatMap(g=>g.records.filter(x=>x.geography==="UNKNOWN").map(x=>({investor:g.investor,record_id:x.record_id,target:x.target,geography:"UNKNOWN",classification:"UNVERIFIED_GEOGRAPHY_NOT_A_MATCH",decision_grade:false})));\n const shortlist=historical.shortlist.flatMap(g=>{
+ const geography_unverified=historical.shortlist.flatMap(g=>g.records.filter(x=>x.geography==="UNKNOWN").map(x=>({investor:g.investor,record_id:x.record_id,target:x.target,geography:"UNKNOWN",classification:"UNVERIFIED_GEOGRAPHY_NOT_A_MATCH",decision_grade:false})));
+ const shortlist=historical.shortlist.flatMap(g=>{
  const records=g.records.filter(x=>{const r=byId.get(x.record_id);return sourceURL(r.primary_source)&&(!(client.countries??[]).length||x.geography==="MATCH")&&eligibility(client,r,x,profiles).status!=="EXCLUDED";}).map(x=>{
  const r=byId.get(x.record_id);
  const roles=db.roles.filter(p=>norm(p["Institution label"])===norm(r.investing_entity)&&people.has(p["Person ID"])&&currentRole(p)).map(p=>({person_id:p["Person ID"],name:p.Name,role:p.Role,institution:p["Institution label"],source:p["Source URL as recorded"],temporal_status:p["Temporal status"],authority:"NOT_ESTABLISHED"}));
