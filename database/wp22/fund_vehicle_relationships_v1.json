@@ -19,8 +19,8 @@
       "announcement_date": "2026-10-28",
       "status": "ANNOUNCED_CLAIMED_COMMITMENTS",
       "target_fund_size_usd_millions": null,
-      "aggregate_two_fund_platform_target_usd_millions": 75,
-      "aggregate_two_fund_platform_commitments_usd_millions": 40,
+      "aggregate_two_fund_platform_target_usd_millions": null,
+      "aggregate_two_fund_platform_commitments_usd_millions": null,
       "capital_deployed_usd_millions": null,
       "anchors": [
         "ITHCA Group (OIA subsidiary)",
@@ -29,7 +29,9 @@
       ],
       "individual_anchor_commitments": null,
       "source_url": "https://phazeventures.com/phaze-ventures-launches-75m-fund-platform",
-      "notes": "Phaze says the two-fund platform has secured over $40m commitments and is targeting over $75m. Amounts attributable to Fund II or individual anchors are undisclosed. Commitments are manager-announced, not independently reconciled."
+      "notes": "Phaze says the two-fund platform has secured over $40m in investor commitments and is targeting over $75m. Values are floors, not exact amounts. Amounts attributable to Fund II or individual anchors are undisclosed. Commitments are manager-announced, not independently reconciled.",
+      "aggregate_two_fund_platform_target_floor_usd_millions": 75,
+      "aggregate_two_fund_platform_commitments_floor_usd_millions": 40
     },
     {
       "id": "WP22-FUND-002",
