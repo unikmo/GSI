@@ -666,7 +666,7 @@
     },
     {
       "candidate_id": "WP22-MGR-021",
-      "manager": "Shorooq Partners",
+      "manager": "Shorooq",
       "anchor_country": "Saudi Arabia ecosystem",
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
@@ -699,6 +699,9 @@
       "evidence_countries": [
         "Saudi Arabia ecosystem",
         "United Arab Emirates"
+      ],
+      "aliases": [
+        "Shorooq Partners"
       ]
     },
     {
