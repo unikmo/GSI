@@ -4189,7 +4189,7 @@
       "source_url": "https://fajrcapital.com/careers",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
-      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
+      "current_activity": "OFFICIAL_PRIVATE_EQUITY_FIRM_PROFILE; CURRENT_FUND_STATUS_UNVERIFIED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4217,11 +4217,11 @@
         "United Arab Emirates",
         "Bahrain/GCC"
       ],
-      "intelligence_layer": "BAHRAIN_MANAGER_DISCOVERY",
+      "intelligence_layer": "REGIONAL_PRIVATE_MANAGER",
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD",
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER",
       "source_checked": "2026-12-11"
     },
     {
@@ -4234,7 +4234,7 @@
       "source_url": "https://oasiscapital.com.bh/oasis-capital/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
       "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
-      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
+      "current_activity": "OFFICIAL_CBB_CATEGORY_1_PE_PRINCIPAL_INVESTOR_PROFILE",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4264,7 +4264,7 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD",
+      "entity_layer": "BAHRAIN_PRIVATE_CAPITAL_MANAGER",
       "source_checked": "2026-12-11",
       "manager_evidence_note": "Official page identifies Bahrain independent PE principal investor, licensed CBB Category-1, focused on mid-market control and significant minority deals."
     },
