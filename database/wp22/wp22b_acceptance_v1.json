@@ -8,11 +8,12 @@
   "handoff_ledger": "database/wp22/WP-22B_HANDOFF_2026-12-11.md",
   "counts": {
     "pre_existing_relationships": 7,
-    "additional_relationships_staged": 23,
-    "total_relationship_records": 30,
-    "manager_candidate_links": 29,
-    "decision_grade_promotions": 0,
-    "manager_capital_relationship_records": 1
+    "additional_relationships_staged": 39,
+    "total_relationship_records": 46,
+    "manager_candidate_links": 44,
+    "investor_candidate_links": 1,
+    "manager_capital_relationship_records": 1,
+    "decision_grade_promotions": 0
   },
   "checks": [
     {
@@ -79,13 +80,16 @@
     "Current legal fund entities, LP identities/amounts, capital calls, deployed capital, remaining dry powder and current investment periods remain unknown unless explicitly stated.",
     "Some portfolio company relationships are manager/platform-level rather than attributable to a named fund.",
     "The sequential QA pass was performed by the same model and is not independent.",
-    "Mumtalakat's strategic investment in Tanami is recorded as a manager/platform capital relationship; the instrument is not publicly specified and is not classified as equity."
+    "Mumtalakat's strategic investment in Tanami is recorded as a manager/platform capital relationship; the instrument is not publicly specified and is not classified as equity.",
+    "MEVP MEVF IV has conflicting published current size figures ($105m on manager page; $96m on EIB project page) alongside the $150m original launch target; confirmation from GP is outstanding.",
+    "The Derayah/HOF Capital record is an LP commitment by Derayah, not a Derayah-managed fund; the HOF manager is not currently part of the 141 GCC manager candidate universe.",
+    "Derayah's planned Local VC Fund is a pipeline item from its 3Q2026 presentation and is not treated as launched."
   ],
   "ci_evidence": {
-    "status": "LATEST_BRANCH_COMMIT_RUN_PENDING",
-    "run_number": 182,
-    "run_id": 48754852390,
-    "url": "https://github.com/unikmo/GSI/actions/runs/48754852390",
-    "latest_register_commit": "fb21ba5d37547549890773f217d3052608621a33"
+    "status": "LATEST_COMMIT_RUN_PENDING",
+    "latest_register_commit": "43d744e27f5ddbd53693dfa932a2f187ceeeb9a5",
+    "run_number": null,
+    "run_id": null,
+    "url": null
   }
 }
