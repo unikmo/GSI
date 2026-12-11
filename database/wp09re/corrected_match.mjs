@@ -16,7 +16,7 @@ function corrected(client,db){
  const destination=String(r.destination_country??"").trim();const geography=(client.countries??[]).length?(!destination?"UNKNOWN":((client.countries??[]).some(c=>norm(c)===norm(destination))?"MATCH":"OUTSIDE")):"NOT_REQUESTED";
  const instrument=x.fit.instrument_fit;
  const consortium=/\s(?:and|with|alongside)\s|[;/]/.test(entity);
- const score=x.score+(geography==="MATCH"?30:geography==="OUTSIDE_OR_UNKNOWN"?-25:0)+(instrument==="HISTORICAL_MATCH"?20:instrument==="HISTORICAL_DIFFERENCE"?-30:0)+(ticket?10:0)-(/mou|memorandum|preliminary|policy/.test(type)?20:0);
+ const score=x.score+(geography==="MATCH"?30:geography==="OUTSIDE"||geography==="UNKNOWN"?-25:0)+(instrument==="HISTORICAL_MATCH"?20:instrument==="HISTORICAL_DIFFERENCE"?-30:0)+(ticket?10:0)-(/mou|memorandum|preliminary|policy/.test(type)?20:0);
  return [{...x,score,geography,entity_label_id:labels.get(entity)??null,parent_label_id:parentKnown?labels.get(parent)??null:null,parent_context:context,investor_structure:consortium?"COMPOSITE_LABEL_NOT_INDIVIDUAL_INVESTOR":"RECORDED_ENTITY_LABEL",ticket,decision_grade:false}];
  }).sort((a,b)=>b.score-a.score||a.record_id.localeCompare(b.record_id));
  const groups=new Map();for(const x of items){const k=norm(x.investor);if(!groups.has(k))groups.set(k,{investor:x.investor,records:[]});groups.get(k).records.push(x)}
