@@ -72,19 +72,36 @@
     {
       "id": "A8",
       "requirement": "WP-17B matching engine and regression suite classify public, direct, legacy and PE/VC entities distinctly.",
-      "status": "CI_PENDING",
+      "status": "PASS",
       "evidence": [
         "database/wp17d/access.mjs",
         "database/wp17b/engine.test.mjs"
-      ]
+      ],
+      "detail": "GitHub Actions run 146 succeeded, including WP-17B engine tests, production build and security/browser smoke tests."
     }
   ],
   "counts": {
     "discovery_candidates": 141,
     "regulatory_leads": 48,
-    "confirmed_current_private_pe_vc_gps": "NOT_CERTIFIED",
-    "discovery_rows_with_unverified_legal_entity_status": 121,
-    "decision_grade_promotions": 0
+    "confirmed_current_private_pe_vc_gps": "NOT YET CERTIFIED",
+    "decision_grade_promotions": 0,
+    "unverified_candidate_rows": 22,
+    "source_status_counts": {
+      "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE": 20,
+      "SVC_FY2025_FUND_OR_MANAGER_PANEL_IDENTIFIED_LEGAL_ENTITY_CURRENTNESS_UNVERIFIED": 39,
+      "ACTIVE_PE_INVESTOR_REPORTED_IN_SVC_FY2025_NOT_GP_VERIFIED": 16,
+      "PUBLIC_CAPITAL_PROVIDER_IDENTIFIED": 4,
+      "KUWAIT_CMA_FUND_MANAGER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED": 6,
+      "KUWAIT_REGULATED_COMPANY_DISCOVERY_LEAD": 3,
+      "QATAR_VC_ECOSYSTEM_DISCOVERY_LEAD_NOT_SELECTED_GP": 5,
+      "PUBLIC_LP_PROGRAMME_OFFICIAL_PAGE_CONFIRMED": 3,
+      "OFFICIAL_MANAGER_PROFILE_AND_ITHCA_OWNERSHIP_EVIDENCE": 1,
+      "ITHCA_OR_OIA_FUND_VEHICLE_EVIDENCE_AS_OF_2024": 6,
+      "OIA_PUBLIC_FUND_OFFICIAL_PAGE_CONFIRMED": 1,
+      "CBB_FUND_REGISTER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED": 4,
+      "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED": 9,
+      "HISTORICAL_PREDECESSOR_SUCCESSOR_CONFIRMED": 1
+    }
   },
   "limitations": [
     "141 candidate rows plus 48 regulatory leads are not 189 distinct PE/VC GPs; there is overlap.",
@@ -98,5 +115,11 @@
     "WP-22C current people and portfolio-company executive coverage",
     "WP-22D capital suitability and commercial partnership suitability",
     "WP-22E verified portfolio-company commercial opportunities"
-  ]
+  ],
+  "ci_evidence": {
+    "run_number": 146,
+    "run_id": 48748429559,
+    "conclusion": "success",
+    "url": "https://github.com/unikmo/GSI/actions/runs/48748429559"
+  }
 }
