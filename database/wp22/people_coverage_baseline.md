@@ -22,6 +22,11 @@ This file records exact-label readback of `database/wp09rc/people_role_evidence.
 
 **Current canonical totals after append:** 2,148 people-master records and 2,566 role-evidence rows. The 12 new rows use PI-002137 through PI-002148. They carry `CURRENT_ROSTER_DATE_UNCONFIRMED` (Rasmal advisor: `CURRENT_ADVISORY_ROSTER_DATE_UNCONFIRMED`), identity review status, no LinkedIn verification and no contact permission.
 
+| Phaze Ventures | 7 | 7 | Newly appended from official team page; currentness date unconfirmed; not approach-eligible |
+| Rasmal Ventures | 5 | 5 | Newly appended from official team page; currentness date unconfirmed; not approach-eligible |
+
+**Current canonical totals after append:** 2,148 people-master records and 2,566 role-evidence rows. The 12 new rows use PI-002137 through PI-002148. They carry `CURRENT_ROSTER_DATE_UNCONFIRMED` (Rasmal advisor: `CURRENT_ADVISORY_ROSTER_DATE_UNCONFIRMED`), identity review status, no LinkedIn verification and no contact permission.
+
 ## Rules for completion
 
 - Do not interpret zero exact-label rows as proof that no relevant people exist.
