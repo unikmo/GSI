@@ -77,7 +77,7 @@
         "database/wp17d/access.mjs",
         "database/wp17b/engine.test.mjs"
       ],
-      "detail": "GitHub Actions run 167 succeeded against the expanded 141-candidate register, including WP-17B engine tests, production build and security/browser smoke tests."
+      "detail": "GitHub Actions run 170 succeeded, including WP-17B engine tests, production build and security/browser smoke tests."
     }
   ],
   "counts": {
@@ -135,9 +135,9 @@
     "WP-22E verified portfolio-company commercial opportunities"
   ],
   "ci_evidence": {
-    "run_number": 167,
-    "run_id": 48749516118,
+    "run_number": 170,
+    "run_id": 48749598553,
     "conclusion": "success",
-    "url": "https://github.com/unikmo/GSI/actions/runs/48749516118"
+    "url": "https://github.com/unikmo/GSI/actions/runs/48749598553"
   }
 }
