@@ -1,0 +1,23 @@
+{
+  "observed_date": "2026-12-11",
+  "signal_type": "HISTORICAL_GOVERNANCE_ROLE_RECONCILIATION",
+  "institution": "ITHCA Group",
+  "institution_id": "SUB-0133",
+  "ownership_relationship": "2024 annual report states ITHCA Group is wholly owned by Oman Investment Authority; current board page identifies Said Al Aufi as Chairman.",
+  "person_id": "PI-000630",
+  "name": "Said Al Aufi",
+  "prior_role": "Deputy Chairman as at 31 December 2024; appointed July 2023 and approved as Deputy Chairman on 31 March 2024 per ITHCA 2024 corporate governance report.",
+  "role_change": "Current official ITHCA Board Members page identifies Said Al Aufi as Chairman. The current page does not publish an effective date; do not infer the date or exact predecessor departure date.",
+  "publication_date": "Not stated on current board page; historical role evidenced in 2024 annual report.",
+  "effective_date": "Unknown; current chair status observed 2026-12-11.",
+  "prior_state": "2024 annual report records Eng. Atif Said Al Siyabi as Chairman and Said Mohammed Said Al Aufi as Deputy Chairman at 31 December 2024.",
+  "state": "Current official ITHCA board page identifies Said Al Aufi as Chairman; role transition timing remains unconfirmed.",
+  "source_urls": [
+    "https://ithca.om/board-members/",
+    "https://ithca.om/wp-content/uploads/2025/05/ITCHA-Annual-Report_2024.pdf#page=16"
+  ],
+  "evidence_grade": "OFFICIAL_CURRENT_BOARD_PAGE_AND_OFFICIAL_ANNUAL_GOVERNANCE_REPORT",
+  "materiality": "Material board leadership change / historical role reconciliation; no effective date inferred.",
+  "qa": "PENDING_NOT_DECISION_GRADE",
+  "canonical_action": "Stage for later reconciliation only; preserve PI-000630; do not overwrite master or promote automatically."
+}
