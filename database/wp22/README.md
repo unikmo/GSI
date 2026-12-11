@@ -31,10 +31,14 @@ A separate regulatory register contains **56 regulatory leads** (Saudi Arabia 16
 - **39 names** identified in the FY2025 SVC fund/manager panels; exact legal entity, current fund status and current mandate still require verification.
 - **16 direct PE investors** reported active in the FY2025 SVC/MAGNiTT Saudi PE report; these are not automatically third-party GPs.
 - **4 public/sovereign-backed capital providers** in a separate layer.
-- **9 ADGM fund-management permission leads**, **6 Kuwait CMA fund-manager entries**, and **4 Bahrain CBB fund-register entries**; regulatory permission does not establish a PE/VC strategy.
-- **3 Kuwait regulated investment-company leads** and **5 Qatar VC ecosystem leads** remain strategy/selection-unverified.
+- **Saudi Arabia: 71 candidate rows**, including the SVC fund/investor evidence, CMA-licensed manager leads and separate public/direct-investor layers.
+- **UAE: 29 candidate rows**, including 9 additional ADGM regulated fund-management entities; the universe separately labels independent GPs, public platforms, direct investors, venture builders, angel platforms and corporate venture arms.
+- **Kuwait: 10 candidate rows** and 15 regulatory leads; six CMA fund-manager entries are verified at the register level, while PE/VC strategy remains unknown.
+- **Qatar: 9 candidate rows**, including Rasmal, five manager/ecosystem leads not verified as selected QIA/QDB managers, and three public programmes.
+- **Oman: 8 candidate rows**, including seven private manager/fund vehicles and the sovereign-backed Future Fund Oman.
+- **Bahrain: 13 candidate rows** and 15 regulatory leads; the CBB July 2025 register and current official manager pages are separately recorded.
+- **56 regulatory leads** (Saudi Arabia 16, Kuwait 15, Bahrain 15, UAE 10) are stored separately. They overlap with discovery candidates and are not additive.
 - Public programmes, sovereign-backed venture platforms, corporate venture arms, angel platforms, venture builders, fund vehicles and historical predecessors are separately classified and excluded from independent PE/VC GP counts.
-- **56 additional regulatory leads** (Saudi 16, Kuwait 15, Bahrain 15, UAE 10) are stored separately. They overlap with discovery candidates and are not additive.
 - Five candidate rows remain at the lowest discovery-only verification state: MENA Venture Investments, The VC Fund, Chimera Capital, Almoayed Ventures and Tharawat Investment House.
 
 
