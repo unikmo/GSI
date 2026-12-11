@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-22A",
+  "status": "BOUNDED_DISCOVERY_COMPLETE_WITH_EXPLICIT_GAPS",
+  "as_of": "2026-12-11",
+  "country_coverage": [
+    {
+      "country": "Saudi Arabia",
+      "candidate_count": 69,
+      "regulatory_lead_count": 14,
+      "primary_evidence": [
+        "SVC/MAGNiTT FY2025 Saudi PE report",
+        "SVC/MAGNiTT FY2025 Saudi VC report",
+        "Saudi CMA authorised-person register, last updated 2026-12-09"
+      ],
+      "coverage": "STRONG_DISCOVERY",
+      "gaps": [
+        "2025 fund panels identify 49 supported funds/managers, not every active GP or current vehicle.",
+        "2025 active PE investors include direct investors and institutions, not only managers.",
+        "2026 CMA licensed firms require PE/VC strategy and commencement verification.",
+        "Fund-level legal entity, vintage, investment period and dry powder are not fully mapped."
+      ]
+    },
+    {
+      "country": "United Arab Emirates",
+      "candidate_count": 29,
+      "regulatory_lead_count": 10,
+      "primary_evidence": [
+        "ADGM FSRA active firm register and fund-management permissions",
+        "DFSA public firm and fund registers",
+        "ADX issuer profile for Waha Capital",
+        "UAE venture ecosystem directory (discovery only)"
+      ],
+      "coverage": "MODERATE_DISCOVERY",
+      "gaps": [
+        "Directory-derived candidate ownership and strategy need official-manager verification.",
+        "ADGM permissions prove legal authority, not PE/VC mandate or current fundraising.",
+        "Need full pass through ADGM and DFSA manager/fund registers and fund-to-manager mapping.",
+        "Need distinguish sovereign-owned, Mubadala-anchored, corporate venture and independent firms."
+      ]
+    },
+    {
+      "country": "Kuwait",
+      "candidate_count": 10,
+      "regulatory_lead_count": 15,
+      "primary_evidence": [
+        "Kuwait CMA official list of investment funds and managers",
+        "Kuwait CMA licensed-company register"
+      ],
+      "coverage": "MODERATE_REGULATORY_DISCOVERY",
+      "gaps": [
+        "The CMA fund list contains many conventional, real-estate, money-market and public-market funds; PE/VC strategies are not inferred.",
+        "Need identify private-equity, private-credit and venture vehicles from fund prospectuses and manager pages.",
+        "Need reconcile NBK Capital Partners succession to Janus Henderson."
+      ]
+    },
+    {
+      "country": "Bahrain",
+      "candidate_count": 15,
+      "regulatory_lead_count": 9,
+      "primary_evidence": [
+        "Central Bank of Bahrain Register of CIUs and PIUs, July 2025",
+        "CBB investment-business authorisation framework",
+        "Official manager pages where available"
+      ],
+      "coverage": "MODERATE_BUT_REGISTER_STALE",
+      "gaps": [
+        "CBB register is July 2025 and requires a fresh 2026 refresh.",
+        "Several discovery names are not evidenced in the CBB fund register.",
+        "Registered fund vehicles include overseas strategies; domicile of manager and fund must not be conflated.",
+        "Need separate local manager, overseas fund, fund company and public/SME fund roles."
+      ]
+    },
+    {
+      "country": "Qatar",
+      "candidate_count": 9,
+      "regulatory_lead_count": 0,
+      "primary_evidence": [
+        "QIA official Fund of Funds programme",
+        "QDB official Q Fund and Q Capital programmes",
+        "Rasmal Ventures official manager profile"
+      ],
+      "coverage": "LIMITED_MANAGER_IDENTIFICATION",
+      "gaps": [
+        "QIA's USD 3bn programme page does not disclose participating manager names or manager-level allocations.",
+        "QDB Q Fund/Q Capital describe programmes and eligibility, not a complete list of selected GPs.",
+        "Do not treat all QIA/QDB programme applicants or candidates as selected fund managers.",
+        "Verify each named manager, legal domicile, Qatar team, selected status and fund commitment."
+      ]
+    },
+    {
+      "country": "Oman",
+      "candidate_count": 8,
+      "regulatory_lead_count": 0,
+      "primary_evidence": [
+        "OIA Future Fund Oman official fund/partnership pages",
+        "ITHCA Group Annual Report 2024, ownership as at 2024-12-31",
+        "Phaze Ventures official manager pages"
+      ],
+      "coverage": "STRONG_PUBLIC_PRIVATE_PARTNERSHIP_EVIDENCE",
+      "gaps": [
+        "ITHCA ownership figures are as of 2024-12-31, not guaranteed current.",
+        "Fund sizes and programme allocations do not equal called or deployed capital.",
+        "Need legal entity, current status and exact vehicle for each manager/fund relationship.",
+        "Future Fund Oman and ITHCA remain public-capital layer, not independent GPs."
+      ]
+    }
+  ],
+  "overall": {
+    "discovery_candidates": 141,
+    "regulatory_leads": 48,
+    "confirmed_current_private_PE_VC_GP_count": "NOT YET CERTIFIED",
+    "decision_grade_recommendations": 0,
+    "unverified_candidate_rows": 121,
+    "rule": "Do not add candidate and regulatory-lead counts as if they were distinct firms. Do not equate regulator listing, fund panel presence, historical deal activity or sovereign backing with current investment appetite."
+  },
+  "source_index": {
+    "svc_pe": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+    "svc_vc": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+    "saudi_cma": "https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx",
+    "adgm": "https://www.adgm.com/public-registers/fsra/firms",
+    "dfsa": "https://www.dfsa.ae/public-register/firms",
+    "kuwait_cma_funds": "https://www.cma.gov.kw/en/web/cma/licensed-by-authority-funds",
+    "kuwait_cma_companies": "https://www.cma.gov.kw/en/web/cma/licensed-companies",
+    "bahrain_cbb": "https://www.cbb.gov.bh/wp-content/uploads/2025/08/Mutual-Funds-CBB-website-list-July-2025.pdf",
+    "qia_fof": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
+    "qdb_qfund": "https://www.qdb.qa/financing-and-funding/equity-and-investment/q-fund",
+    "qdb_qcapital": "https://www.qdb.qa/financing-and-funding/equity-and-investment/q-capital",
+    "oia": "https://oia.gov.om/en/our-investments/future-fund-oman",
+    "ithca": "https://ithca.om/wp-content/uploads/2026/01/ITCHA-Annual-Report-150525-5_compressed.pdf"
+  }
+}
