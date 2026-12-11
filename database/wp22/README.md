@@ -157,32 +157,34 @@ Every recommendation must state why a sovereign is or is not suitable, why a PE/
 
 ## WP-22B — Fund and vehicle reconciliation (bounded first pass)
 
-**Status:** PARTIAL / PROVISIONAL — 20 fund, vehicle and LP-programme relationship records staged; not deployment-certified and not accepted as complete.  
+**Status:** PARTIAL / PROVISIONAL — 30 fund, vehicle, LP-programme and LP-commitment aggregate records staged, plus one separately typed manager-equity relationship. Not deployment-certified and not accepted as complete.  
 **As of:** 2026-12-11  
 **Register:** `fund_vehicle_relationships_v1.json` (schema 1.1)
 
 ### Work completed
 
-- Preserved the seven pre-existing records and appended 13 additional sourced relationships.
-- Linked fund records to existing WP-22 manager candidate IDs where the manager is in the discovery register.
-- Added first-close/commitment and investment-vehicle records for Jadwa, Investcorp, Aliph Capital, Rasmal Ventures, Shorooq, Merak Capital and Impact46.
-- Retained the Oman Future Fund / Phaze / IDG / eWTP / Templewater relationships and the QIA Fund of Funds programme.
-- Separated fund, platform and sovereign LP programme record types.
-- Kept target size, announced fund size, first-close commitments, investor commitments, investment capacity, called/deployed capital and individual LP amounts distinct.
+- Preserved the seven pre-existing records and appended 23 additional relationship records.
+- Linked 29 of 30 relationship records to existing WP-22 manager candidate IDs; the unlinked record is QIA's sovereign LP programme, which is an institution-level programme rather than a candidate GP.
+- Added fund/vehicle evidence for Jadwa, Investcorp, Aliph Capital, Rasmal Ventures, Shorooq, Merak Capital, Impact46, Kamco Invest and Arcapita.
+- Added Markaz's aggregate PE/VC LP programme and Kamco's audited aggregate uncalled PE-fund commitments without inventing underlying fund names.
+- Added the KAMCO KPEOF liquidation status from audited 2025 financial statements, the $45m JEDI Fund's almost-fully-deployed status, and the KSA Logistics Fund III close.
+- Added a separate Tanami manager-equity relationship for Mumtalakat. It is not treated as an LP commitment to a Tanami fund.
+- Kept target size, announced fund size, first-close commitments, investor commitments, planned investment capacity, called/deployed capital and individual LP amounts distinct.
 - Preserved undisclosed amounts as null. No aggregate programme or platform amount is allocated to an underlying fund without source evidence.
 
-### Coverage represented in the register
+### Coverage represented
 
-The 20 records are not 20 independently verified active funds: they include fund vehicles, one cross-border platform and one sovereign LP programme. Geography labels overlap.
+The 30 records include 25 fund/vehicle records, one fund with platform-level disclosure, one sovereign LP programme, one fund platform, one LP-programme aggregate and one LP-commitment aggregate. Geographic labels overlap and are not additive.
 
-| Geography label | Records |
-|---|---:|
-| Oman | 5 |
-| Qatar | 3 |
-| Saudi Arabia | 8 |
-| UAE | 2 |
-| ADGM | 1 |
-| GCC-wide | 1 |
+| Coverage layer | Evidence now represented |
+|---|---|
+| Oman | Phaze, IDG, eWTP and Templewater fund/platform relationships |
+| Qatar | QIA Fund of Funds programme and Rasmal Innovation Fund I |
+| Saudi Arabia / GCC | Jadwa, Investcorp, Aliph, Merak, Impact46 and Arcapita fund vehicles |
+| UAE / ADGM | Aliph, Shorooq and cross-border fund platforms |
+| Kuwait | Kamco's named PE/VC funds, JEDI Fund and audited aggregate uncalled LP commitments; Markaz's 54-fund aggregate programme |
+| Bahrain | KAMCO Global Fund (Bahrain vehicle), Arcapita manager relationship and Tanami's Mumtalakat strategic investment |
+| Cross-border | Investcorp Golden Horizon, GMFA, Presight–Shorooq and manager LP-programme aggregates |
 
 ### Material fund-level relationships now evidenced
 
@@ -191,11 +193,15 @@ The 20 records are not 20 independently verified active funds: they include fund
 - **Investcorp Saudi Pre-IPO Growth Fund:** $500m fund; Jada Fund of Funds (PIF subsidiary) commitment confirmed, amount undisclosed; TruKKer and NourNet identified in Investcorp releases.
 - **Investcorp Golden Horizon Cooperation Fund:** $750m final-close platform; LPs named include CIC, Jada, SVC, Silk Road Fund and Bank of China; no individual commitments disclosed. Do not double-count its linked SPIPO platform.
 - **Aliph Fund I:** $250m target; ADQ commitment of $125m; Jada and SVC investments confirmed with amounts undisclosed; The Petshop, Sanipex and Al Rayan Medical Colleges listed as Fund I portfolio companies.
-- **Rasmal Innovation Fund I:** QIA strategic funding confirmed; Rasmal's $100m figure is a commitment goal, not confirmed closed capital or QIA's contribution.
+- **Rasmal Innovation Fund I:** QIA strategic funding confirmed; Rasmal's $100m figure is a commitment goal, not confirmed closed capital or QIA's contribution. Rasmal's source describes QIA's programme at $1bn; the current QIA page in the earlier record reports $3bn. These are source/time-specific programme references, not Rasmal's fund commitment.
 - **Presight–Shorooq Fund I:** $100m planned investment capacity announced; not recorded as closed commitments. Presight and Shorooq are disclosed as principal investors, without amounts.
 - **Shorooq Nahda Fund II:** Badir Fund (Arab Fund for Economic and Social Development) investment confirmed; amount and fund size undisclosed.
 - **Merak Capital:** official timeline identifies Technology Ventures Fund (SAR 131.25m), Gaming Fund (SAR 306m) and Fashion Fund (SAR 300m, with Cultural Development Fund support). Current called/deployed amounts and LP schedules are not established.
 - **Impact46:** Fund III and Gaming Fund are reported as actively investing; ticket sizes are not fund sizes. The SAR 150m gaming-fund site highlight is not attributed to the named Gaming Fund record pending confirmation.
+- **Kamco Invest:** seven fund/vehicle or LP records added. KPEOF was established in 2004 and is marked under liquidation in the 2025 audited group statements; Kamco held 72.82%. JEDI Fund is reported at $45m and almost fully deployed as at 20 October 2025, with Mercury, MaintainX, Kepler and Deel identified as investments. The audited statements disclose KD 242,887 of aggregate uncalled commitments to PE funds at 31 December 2025 (2024: KD 1,310,657); this is an LP obligation, not dry powder.
+- **Markaz:** reports investment in 54 funds across buyout, VC, fund-of-funds and mezzanine strategies, with aggregate PE commitments of $150m. Underlying fund names and individual LP tickets are not disclosed.
+- **Arcapita KSA Logistics Fund III:** SAR 1.8bn ($500m) close; an unidentified GCC sovereign wealth fund and other institutions participated. Substantial deployment reported, amount and LP identity undisclosed.
+- **Tanami:** Mumtalakat strategic investment in the manager/platform confirmed on 2 November 2026; amount, stake and investing vehicle undisclosed. It is not recorded as a fund LP commitment.
 
 ### Open reconciliation gaps
 
@@ -203,9 +209,9 @@ The 20 records are not 20 independently verified active funds: they include fund
 2. Identify exact LP entities and commitment amounts where not disclosed; do not infer them from sovereign programme sizes.
 3. Refresh current fund status, investment period, calls, deployed capital, exits and remaining capacity.
 4. Attribute portfolio companies to the exact fund rather than the manager or umbrella platform; resolve SPIPO / Golden Horizon overlap before any capital aggregation.
-5. Map the remaining 141-candidate manager universe in bounded batches; this first pass is weighted to Saudi Arabia, UAE, Qatar and Oman, with Kuwait and Bahrain fund-level mapping still thin.
+5. Map the remaining 141-candidate manager universe in bounded batches; this pass materially improves Kuwait and Bahrain coverage but does not close all fund-level gaps.
 6. Obtain a distinct human or separate-model QA challenge before marking WP-22B accepted. The current review was a sequential pass by the same model and is not independent.
 
 ### Acceptance state
 
-**PROVISIONAL.** The current register is a useful sourced first pass, not a complete regional fund universe. Current appetite, dry powder, fund investment periods and unreported LP commitments remain unknown. No decision-grade promotion, Supabase write, main-branch merge, publication or investor outreach has been performed.
+**PROVISIONAL.** The current register is a materially expanded sourced first pass, not a complete regional fund universe. Current appetite, dry powder, fund investment periods and unreported LP commitments remain unknown. No decision-grade promotion, Supabase write, main-branch merge, publication or investor outreach has been performed.
