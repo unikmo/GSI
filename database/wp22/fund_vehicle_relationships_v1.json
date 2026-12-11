@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-22B",
+  "status": "ANNOUNCED_FUND_AND_MANAGER_RELATIONSHIPS_NOT_DEPLOYMENT_CERTIFIED",
+  "as_of": "2026-12-11",
+  "rules": [
+    "Fund size is not capital deployed or available dry powder.",
+    "A sovereign LP/anchor is not the GP or manager unless explicitly evidenced.",
+    "Aggregate commitments across multiple funds must not be allocated to one fund without disclosure.",
+    "Undisclosed means null; no pro-rata allocation inferred."
+  ],
+  "relationships": [
+    {
+      "id": "WP22-FUND-001",
+      "fund_or_platform": "Phaze Ventures Fund II",
+      "manager": "Phaze Ventures",
+      "jurisdiction": "Oman",
+      "instrument": "Venture capital fund",
+      "announcement_date": "2026-10-28",
+      "status": "ANNOUNCED_CLAIMED_COMMITMENTS",
+      "target_fund_size_usd_millions": null,
+      "aggregate_two_fund_platform_target_usd_millions": 75,
+      "aggregate_two_fund_platform_commitments_usd_millions": 40,
+      "capital_deployed_usd_millions": null,
+      "anchors": [
+        "ITHCA Group (OIA subsidiary)",
+        "Ominvest",
+        "Oman LNG Development Foundation"
+      ],
+      "individual_anchor_commitments": null,
+      "source_url": "https://phazeventures.com/phaze-ventures-launches-75m-fund-platform",
+      "notes": "Phaze says the two-fund platform has secured over $40m commitments and is targeting over $75m. Amounts attributable to Fund II or individual anchors are undisclosed. Commitments are manager-announced, not independently reconciled."
+    },
+    {
+      "id": "WP22-FUND-002",
+      "fund_or_platform": "Phaze Ventures Oman Fund",
+      "manager": "Phaze Ventures",
+      "jurisdiction": "Oman",
+      "instrument": "Venture capital fund",
+      "announcement_date": "2026-10-28",
+      "status": "ANNOUNCED_CLAIMED_COMMITMENTS",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "anchor": "Future Fund Oman",
+      "source_url": "https://phazeventures.com/phaze-ventures-launches-75m-fund-platform",
+      "notes": "Part of the two-fund platform; fund-specific size and Future Fund Oman commitment are undisclosed."
+    },
+    {
+      "id": "WP22-FUND-003",
+      "fund_or_platform": "IDG Oman Sustainable Fund",
+      "manager_or_partner": "IDG Capital",
+      "jurisdiction": "Oman",
+      "instrument": "Private equity fund / 50:50 partnership",
+      "status": "OFFICIAL_FUND_DESCRIPTION_ANNOUNCED",
+      "fund_size_usd_millions": 200,
+      "ownership_or_participation": "50:50 partnership between Future Fund Oman and IDG Capital",
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "investment_geography": "100% Oman",
+      "stated_deal_range_usd_millions": [
+        30,
+        60
+      ],
+      "sectors": [
+        "Advanced manufacturing",
+        "Cleantech",
+        "Solar",
+        "Hydrogen",
+        "EV supply chain",
+        "Infrastructure",
+        "Technology infrastructure"
+      ],
+      "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+      "notes": "Official OIA page describes a $200m fund and 50:50 partnership; do not infer funding/deployment status from fund size."
+    },
+    {
+      "id": "WP22-FUND-004",
+      "fund_or_platform": "eWTP Oman Sustainable Fund",
+      "manager_or_partner": "eWTP Arabia Capital",
+      "jurisdiction": "Oman",
+      "instrument": "Private equity fund / joint establishment",
+      "status": "OFFICIAL_FUND_DESCRIPTION_ANNOUNCED",
+      "fund_size_usd_millions": 250,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "investment_geography": "100% Oman",
+      "stated_investment_count": [
+        10,
+        15
+      ],
+      "stated_ticket_usd_millions": [
+        10,
+        30
+      ],
+      "sectors": [
+        "ICT",
+        "Digital infrastructure",
+        "Advanced manufacturing",
+        "Renewable energy",
+        "Tourism",
+        "Agriculture"
+      ],
+      "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+      "notes": "Official OIA page describes $250m fund; fund size is not evidence that $250m has been called or deployed."
+    },
+    {
+      "id": "WP22-FUND-005",
+      "fund_or_platform": "Templewater Oman Localization Fund",
+      "manager_or_partner": "Templewater",
+      "jurisdiction": "Oman",
+      "instrument": "Private equity / localization fund",
+      "status": "OFFICIAL_FUND_DESCRIPTION_ANNOUNCED",
+      "fund_size_usd_millions": 200,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "anchor": "Future Fund Oman",
+      "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
+      "notes": "Official OIA page describes a $200m fund launched jointly with Templewater; exact ownership, capital calls and deployment not established."
+    },
+    {
+      "id": "WP22-FUND-006",
+      "fund_or_platform": "QIA Venture Capital Fund of Funds",
+      "manager": "Qatar Investment Authority",
+      "jurisdiction": "Qatar / international",
+      "instrument": "Sovereign LP programme",
+      "status": "PROGRAMME_ANNOUNCED",
+      "programme_size_usd_millions": 3000,
+      "individual_manager_commitments": null,
+      "capital_deployed": null,
+      "priority_sectors": [
+        "Technology",
+        "Healthcare"
+      ],
+      "source_url": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
+      "notes": "QIA programme size is not a commitment to any one GP. Individual fund manager allocations are unknown in this record."
+    },
+    {
+      "id": "WP22-FUND-007",
+      "fund_or_platform": "Rasmal Innovation Fund I",
+      "manager": "Rasmal Ventures",
+      "jurisdiction": "Qatar",
+      "instrument": "Venture capital fund",
+      "status": "FUND_TARGET_REQUIRES_INDEPENDENT_VERIFICATION",
+      "target_fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "sovereign_relationship": "Rasmal's official site says it is trusted by sovereign wealth funds including QIA; exact vehicle-level LP commitment is undisclosed.",
+      "source_url": "https://www.rasmalventures.com/en/about",
+      "notes": "No fund size or QIA commitment amount populated from the official page; do not use secondary target figures as confirmed capital."
+    }
+  ]
+}
