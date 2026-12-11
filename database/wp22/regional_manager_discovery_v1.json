@@ -4838,7 +4838,8 @@
         "United Arab Emirates"
       ],
       "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
-      "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
+      "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
+      "legal_entity_note": "Official contact page identifies Gulf Capital PJSC and its subsidiaries Gulf Capital Investments Limited (ADGM FSRA) and Gulf Capital Limited (DFSA); map each legal entity separately before fund attribution."
     },
     {
       "candidate_id": "WP22-MGR-138",
@@ -4850,7 +4851,7 @@
       "source_url": "https://www.adx.ae/en/main-market/company-profile/waha/overview",
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
       "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
-      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "current_activity": "CURRENT_LISTED_ISSUER_PROFILE",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4870,7 +4871,8 @@
         "United Arab Emirates"
       ],
       "intelligence_layer": "DIRECT_PRIVATE_INVESTMENT_PLATFORM",
-      "entity_layer": "MUBADALA_ANCHOR_SHAREHOLDER_NOT_SOVEREIGN_FUND"
+      "entity_layer": "MUBADALA_ANCHOR_SHAREHOLDER_NOT_SOVEREIGN_FUND",
+      "ownership_relationship": "Mubadala Investment Company is identified by ADX as an anchor shareholder; ownership percentage is not disclosed in the cited issuer profile."
     },
     {
       "candidate_id": "WP22-MGR-139",
@@ -4882,7 +4884,7 @@
       "source_url": "https://www.janushenderson.com/corporate/press-releases/janus-henderson-completes-nbk-capital-partners-acquisition/",
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
       "verification_status": "HISTORICAL_PREDECESSOR_SUCCESSOR_CONFIRMED",
-      "current_activity": "PREDECESSOR_ACQUIRED",
+      "current_activity": "ACQUIRED_AND_RENAMED",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4902,7 +4904,9 @@
         "Kuwait / UAE"
       ],
       "intelligence_layer": "HISTORICAL_PREDECESSOR",
-      "entity_layer": "HISTORICAL_PREDECESSOR"
+      "entity_layer": "HISTORICAL_PREDECESSOR",
+      "acquisition_completed_date": "2024-09-19",
+      "successor_entity": "Janus Henderson Emerging Markets Private Investments Limited"
     },
     {
       "candidate_id": "WP22-MGR-140",
@@ -4914,7 +4918,7 @@
       "source_url": "https://www.janushenderson.com/middle-east/institutional/capabilities/alternatives/private-capital/emerging-markets-private-capital/",
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
       "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
-      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "current_activity": "CURRENT_MANAGER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4934,7 +4938,10 @@
         "United Arab Emirates"
       ],
       "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
-      "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER"
+      "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
+      "predecessor_entity": "NBK Capital Partners",
+      "successor_of": "Acquisition of specialist investment team completed by Janus Henderson on 2024-09-19.",
+      "current_strategy_evidence": "Official Janus Henderson page describes private equity, private credit and real estate strategies, with team based in Abu Dhabi; four strategies are stated, exact fund vehicles are not disclosed on the page."
     },
     {
       "candidate_id": "WP22-MGR-141",
