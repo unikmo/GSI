@@ -1,0 +1,41 @@
+{
+  "observed_date": "2026-12-11",
+  "signal_type": "HISTORICAL_PERSONNEL_ROLE_TRANSITION_RECONCILIATION",
+  "institution": "Sanad",
+  "institution_id": "SUB-0162",
+  "ownership_relationship": "Wholly owned subsidiary of Mubadala Investment Company; confirmed on current official Sanad website",
+  "people": [
+    {
+      "person_id": "PI-001759",
+      "name": "Troy Lambeth",
+      "prior_role": "Sanad Group CEO; appointed Group CEO in 2020",
+      "role_change": "Ceased to be Sanad Group CEO when Mansoor Janahi succeeded him effective 2022-02-01; subsequently documented by Sanad as Board Member and Senior Advisor supporting Sanad and Mubadala UAE Investments",
+      "publication_date": "2022-02-01",
+      "effective_date": "2022-02-01",
+      "current_role_status": "Historical Group CEO; current official profile identifies Board Member and Senior Advisor, not Group CEO",
+      "source_urls": [
+        "https://www.sanad.ae/press-releases/sanad-launches-new-strategy-and-appoints-new-group-ceo-to-lead-next-phase-of-growth/",
+        "https://www.sanad.ae/team/troy-lambeth/"
+      ]
+    },
+    {
+      "person_id": "PI-000634",
+      "name": "Mansoor Janahi",
+      "prior_role": "Deputy Group CEO of Sanad; CEO of Sanad Aerotech and Sanad Powertech",
+      "role_change": "Appointed Sanad Managing Director and Group CEO, succeeding Troy Lambeth",
+      "publication_date": "2022-02-01",
+      "effective_date": "2022-02-01",
+      "current_role_status": "Current Sanad website lists Managing Director and Group CEO",
+      "source_urls": [
+        "https://www.sanad.ae/press-releases/sanad-launches-new-strategy-and-appoints-new-group-ceo-to-lead-next-phase-of-growth/",
+        "https://www.sanad.ae/team/mansoor-janahi-group/"
+      ]
+    }
+  ],
+  "prior_state": "People master contained PI-001759 Troy Lambeth with a Group CEO appointment reference lacking a fully reconciled end date; PI-000634 Mansoor Janahi had Group CEO role evidence flagged for recheck.",
+  "state": "Official issuer announcement establishes Troy Lambeth's Group CEO tenure through 2022-01-31 and Mansoor Janahi's succession effective 2022-02-01; current issuer roster corroborates Mansoor as Group CEO and Troy as Board Member/Senior Advisor.",
+  "evidence_grade": "OFFICIAL_ISSUER_ANNOUNCEMENT_AND_CURRENT_ISSUER_PROFILES",
+  "materiality": "Material historical executive succession and correction of current-versus-historical role status; no claim of a new 2026 appointment.",
+  "qa": "PENDING_NOT_DECISION_GRADE",
+  "canonical_action": "Stage for later reconciliation only; preserve both existing Person IDs; do not overwrite master or promote automatically."
+}
