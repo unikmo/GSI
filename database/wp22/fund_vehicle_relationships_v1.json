@@ -856,10 +856,22 @@
       ],
       "other_lps": [
         {
+          "investor": "Abu Dhabi Catalyst Partners",
+          "parent": "Joint venture of Mubadala Investment Company and Falcon Edge Capital",
+          "relationship": "Anchor investor in debut fund",
+          "commitment_amount_usd_millions": null
+        },
+        {
           "investor": "Saudi Venture Capital (SVC)",
           "parent": "SME Bank / National Development Fund",
           "relationship": "Fund investor",
           "commitment_amount_usd_millions": 30
+        },
+        {
+          "investor": "Jada Fund of Funds Company",
+          "parent": "Public Investment Fund (PIF)",
+          "relationship": "Backing announced by manager; exact legal LP role and amount to verify",
+          "commitment_amount_usd_millions": null
         }
       ],
       "portfolio_companies": [
@@ -875,7 +887,8 @@
       ],
       "source_publication_date": "2024-03-13 (SVC investment announcement); manager page current",
       "source_checked": "2026-12-11",
-      "notes": "Olive Rock says Fund I launched in November 2021 and lists four regional platform investments. SVC's $30m investment is confirmed by SPA. Jada backing is listed by Olive Rock but the exact commitment and legal LP role are not disclosed. No fund size or current investment period published."
+      "notes": "Olive Rock said in March 2021 that it was targeting a $350m debut fund; the fund subsequently launched in November 2021. The target is not treated as final close or actual commitments. Abu Dhabi Catalyst Partners (JV of Mubadala and Falcon Edge Capital) was announced as anchor investor in the debut fund; amount undisclosed. SVC's $30m fund investment is confirmed by SPA. Jada backing is listed by Olive Rock but the exact commitment and legal LP role are not disclosed. No final fund size, calls or current investment period published.",
+      "target_fund_size_usd_millions": 350
     },
     {
       "id": "WP22-FUND-033",
@@ -1033,7 +1046,8 @@
       ],
       "source_url": "https://stv.vc/blog/en/2026/5/18/stv-secures-strategic-commitment-from-sab-invest-for-its-emerging-tech-amp-ai-fund",
       "additional_source_urls": [
-        "https://stv.vc/blog/en/arcapita-stv-ai-fund"
+        "https://stv.vc/blog/en/arcapita-stv-ai-fund",
+        "https://www.wamda.com/2026/09/stv-emerging-tech-ai-fund-secures-backing-arcapita"
       ],
       "source_publication_date": "2026-05-21; 2026-09-08",
       "source_checked": "2026-12-11",
