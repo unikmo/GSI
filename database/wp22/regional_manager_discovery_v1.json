@@ -44,10 +44,10 @@
       "capital_type": "PE / growth / buyout",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://tvmcapitalhealthcare.com/about/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -57,10 +57,19 @@
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
           "anchor_country": "Saudi Arabia ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://tvmcapitalhealthcare.com/about/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official healthcare growth-capital manager profile and investment team in Dubai/Singapore; MENA and Southeast Asia target regions.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://tvmcapitalhealthcare.com/about/",
+        "https://tvmcapitalhealthcare.com/team/"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -73,7 +82,9 @@
         "TVM Capital"
       ],
       "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER",
-      "evidence": "SVC FY2025 PE fund panel"
+      "evidence": "SVC FY2025 PE fund panel",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official healthcare growth-capital manager profile and investment team in Dubai/Singapore; MENA and Southeast Asia target regions."
     },
     {
       "candidate_id": "WP22-MGR-002",
@@ -82,10 +93,10 @@
       "capital_type": "PE / growth / buyout",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://www.oliverockpartners.com/about-us",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -95,10 +106,19 @@
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
           "anchor_country": "Saudi Arabia ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://www.oliverockpartners.com/about-us",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official page identifies independent PE firm established in ADGM; Fund I launched Nov 2021 and four named regional platform investments.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://www.oliverockpartners.com/about-us",
+        "https://www.oliverockpartners.com/news"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -111,7 +131,9 @@
         "OliveRock Partners"
       ],
       "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER",
-      "evidence": "SVC FY2025 PE fund panel"
+      "evidence": "SVC FY2025 PE fund panel",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official page identifies independent PE firm established in ADGM; Fund I launched Nov 2021 and four named regional platform investments."
     },
     {
       "candidate_id": "WP22-MGR-003",
@@ -188,10 +210,10 @@
       "capital_type": "PE / growth / buyout",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://www.aliph.capital/about-us/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -201,10 +223,19 @@
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
           "anchor_country": "Saudi Arabia ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://www.aliph.capital/about-us/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official PE strategy and active ADGM FSRA fund-management permission.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://www.aliph.capital/about-us/",
+        "https://www.adgm.com/public-registers/fsra/firms/financial-firms/aliph-capital-limited-210053"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -213,7 +244,9 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER"
+      "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official PE strategy and active ADGM FSRA fund-management permission."
     },
     {
       "candidate_id": "WP22-MGR-006",
@@ -374,10 +407,10 @@
       "capital_type": "PE / growth / buyout",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+      "source_url": "https://www.jadwa.com/en/overview",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -387,10 +420,19 @@
           "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report private-equity fund panel; local legal presence and current fund status not yet verified.",
           "anchor_country": "Saudi Arabia ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://www.jadwa.com/en/overview",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official investment-manager profile and management roster; PE, private credit, real estate and public-market strategies.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf"
+        "https://svc.com.sa/wp-content/uploads/2025_SaudiArabia_PrivateEquity_Report_EN.pdf",
+        "https://www.jadwa.com/en/overview",
+        "https://www.jadwa.com/en/management-team"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -402,7 +444,9 @@
       "entity_layer": "PRIVATE_EQUITY_FUND_MANAGER",
       "aliases": [
         "Jadwa"
-      ]
+      ],
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official investment-manager profile and management roster; PE, private credit, real estate and public-market strategies."
     },
     {
       "candidate_id": "WP22-MGR-011",
@@ -449,10 +493,10 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+      "source_url": "https://ir.derayah.com/assets/files/Derayah%20Annual%20Report%202025%20Eng_Final.pdf",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -463,10 +507,19 @@
           "anchor_country": "Saudi Arabia ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
           "source_type": "SVC_FY2025_VC_FUND_PANEL"
+        },
+        {
+          "source_url": "https://ir.derayah.com/assets/files/Derayah%20Annual%20Report%202025%20Eng_Final.pdf",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official 2025 annual report references Derayah Global Venture Capital Fund and private funds; parent manager is Derayah Financial.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+        "https://ir.derayah.com/assets/files/Derayah%20Annual%20Report%202025%20Eng_Final.pdf",
+        "https://ir.derayah.com/invest-derayah.php"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -475,7 +528,9 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official 2025 annual report references Derayah Global Venture Capital Fund and private funds; parent manager is Derayah Financial."
     },
     {
       "candidate_id": "WP22-MGR-013",
@@ -542,10 +597,10 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+      "source_url": "https://impact46.sa/about-us/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -556,10 +611,19 @@
           "anchor_country": "Saudi Arabia ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
           "source_type": "SVC_FY2025_VC_FUND_PANEL"
+        },
+        {
+          "source_url": "https://impact46.sa/about-us/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official company page confirms Saudi CMA-licensed investment management, fund operations and arranging activities; commenced investment management 9 Apr 2019.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+        "https://impact46.sa/about-us/",
+        "https://impact46.sa/corporate-information/"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -568,7 +632,9 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official company page confirms Saudi CMA-licensed investment management, fund operations and arranging activities; commenced investment management 9 Apr 2019."
     },
     {
       "candidate_id": "WP22-MGR-015",
@@ -577,10 +643,10 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+      "source_url": "https://stv.vc/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -591,10 +657,18 @@
           "anchor_country": "Saudi Arabia ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
           "source_type": "SVC_FY2025_VC_FUND_PANEL"
+        },
+        {
+          "source_url": "https://stv.vc/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+        "https://stv.vc/",
+        "Official manager page identifies venture capital and growth equity, 40+ MENA startups, and new AI fund announcement."
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -603,7 +677,8 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-016",
@@ -647,10 +722,10 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+      "source_url": "https://www.merak.capital/about",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -661,10 +736,19 @@
           "anchor_country": "Saudi Arabia ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
           "source_type": "SVC_FY2025_VC_FUND_PANEL"
+        },
+        {
+          "source_url": "https://www.merak.capital/about",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official disclosures confirm Saudi CMA license, legal identity, managing investments, fund operations and multiple strategies across VC, PE, credit and real assets.",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+        "https://www.merak.capital/about",
+        "https://merak.capital/disclosures"
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem"
@@ -673,7 +757,9 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official disclosures confirm Saudi CMA license, legal identity, managing investments, fund operations and multiple strategies across VC, PE, credit and real assets."
     },
     {
       "candidate_id": "WP22-MGR-018",
@@ -760,10 +846,10 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+      "source_url": "https://www.global.vc/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -781,10 +867,18 @@
           "anchor_country": "United Arab Emirates",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
           "source_type": "SVC_FY2025_VC_FUND_PANEL"
+        },
+        {
+          "source_url": "https://www.global.vc/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+        "https://www.global.vc/",
+        "Official Dubai-based VC firm profile and portfolio/sector strategy."
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -794,7 +888,8 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-021",
@@ -803,10 +898,10 @@
       "capital_type": "VC / venture platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Named in SVC-sponsored FY2025 Saudi Arabia Private Equity Report venture-capital fund panel; do not assume Saudi domicile or current activity.",
-      "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+      "source_url": "https://www.shorooq.com/team",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -824,10 +919,18 @@
           "anchor_country": "United Arab Emirates",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
           "source_type": "SVC_FY2025_VC_FUND_PANEL"
+        },
+        {
+          "source_url": "https://www.shorooq.com/team",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "anchor_country": "Saudi Arabia ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf"
+        "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_AR.pdf",
+        "https://www.shorooq.com/team",
+        "Official manager team page; strategy spans venture, growth, private credit and buyouts."
       ],
       "evidence_countries": [
         "Saudi Arabia ecosystem",
@@ -840,7 +943,8 @@
       "classification_note": "SVC-sponsored FY2025 Saudi PE/VC/private-debt fund panel; fund-manager identification is supported, but local legal entity, current status and live fund mandate require separate verification.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER_OR_ACCELERATOR",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-022",
@@ -2518,10 +2622,10 @@
       "capital_type": "VC / growth / private investment platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
+      "source_url": "https://wamdacapital.com/team/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2531,10 +2635,19 @@
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://wamdacapital.com/team/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official team and current news pages identify active venture investment team and portfolio activity.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://uaeventurecapital.com/",
+        "https://wamdacapital.com/team/",
+        "https://wamdacapital.com/news/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -2543,7 +2656,9 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official team and current news pages identify active venture investment team and portfolio activity."
     },
     {
       "candidate_id": "WP22-MGR-070",
@@ -2552,10 +2667,10 @@
       "capital_type": "VC / growth / private investment platform",
       "ownership_layer": "INDEPENDENT_OR_NOT_YET_VERIFIED",
       "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
-      "source_url": "https://uaeventurecapital.com/",
+      "source_url": "https://www.venturesouq.com/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -2565,10 +2680,19 @@
           "regional_evidence": "Listed in UAE venture-capital directory as UAE-based or UAE-active; secondary discovery source, official legal entity, ownership and current fund status not yet verified.",
           "anchor_country": "United Arab Emirates",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://www.venturesouq.com/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official page identifies MENA VC fund manager with thematic funds; VentureSouq Management Limited regulated by ADGM FSRA.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://uaeventurecapital.com/"
+        "https://uaeventurecapital.com/",
+        "https://www.venturesouq.com/",
+        "https://www.venturesouq.com/contact"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -2577,7 +2701,9 @@
       "classification_note": "UAE venture ecosystem directory lead; official manager, ownership and current fund verification still required.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "REGIONAL_MANAGER_DISCOVERY_LEAD",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official page identifies MENA VC fund manager with thematic funds; VentureSouq Management Limited regulated by ADGM FSRA."
     },
     {
       "candidate_id": "WP22-MGR-071",
@@ -3370,8 +3496,8 @@
       "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
       "source_url": "https://www.rasmalventures.com/en/about",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "OFFICIAL_MANAGER_PROFILE_CONFIRMED_ECOSYSTEM_LP_SELECTION_NOT_ESTABLISHED",
-      "current_activity": "MANAGER_PROFILE_CURRENT; FUNDRAISING_AND_CURRENT_APPETITE_UNVERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -3381,10 +3507,18 @@
           "regional_evidence": "Qatar VC ecosystem / QIA Fund of Funds programme evidence; distinguish local manager (Rasmal) from international managers selected for Qatar ecosystem presence.",
           "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://www.rasmalventures.com/en/about",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official Qatar-based VC manager profile and team; QIA/sovereign LP allocation remains undisclosed.",
+          "anchor_country": "Qatar / Qatar Fund of Funds ecosystem",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://www.rasmalventures.com/en/about"
+        "https://www.rasmalventures.com/en/about",
+        "https://www.rasmalventures.com/en/team"
       ],
       "evidence_countries": [
         "Qatar / Qatar Fund of Funds ecosystem"
@@ -3396,7 +3530,9 @@
       "entity_layer": "QATAR_VC_MANAGER",
       "aliases": [
         "Rasmal"
-      ]
+      ],
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official Qatar-based VC manager profile and team; QIA/sovereign LP allocation remains undisclosed."
     },
     {
       "candidate_id": "WP22-MGR-095",
@@ -3677,10 +3813,10 @@
       "capital_type": "VC manager",
       "ownership_layer": "INDEPENDENT_OR_SOVEREIGN_BACKED_RELATIONSHIP_TO_VERIFY",
       "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
-      "source_url": "https://phazeventures.com/",
+      "source_url": "https://phazeventures.com/team",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -3690,10 +3826,19 @@
           "regional_evidence": "Oman private-capital ecosystem / ITHCA or Future Fund Oman portfolio or fund-partnership evidence; distinguish manager from fund vehicle and sovereign LP.",
           "anchor_country": "Oman",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://phazeventures.com/team",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official manager profile and ITHCA description; ITHCA 2024 annual report records 21.7% stake in Phaze Ventures Fund I as at 31 Dec 2024.",
+          "anchor_country": "Oman",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://phazeventures.com/"
+        "https://phazeventures.com/",
+        "https://phazeventures.com/team",
+        "https://ithca.om/subsidiary/"
       ],
       "evidence_countries": [
         "Oman"
@@ -3705,7 +3850,9 @@
       "entity_layer": "OMAN_VC_MANAGER",
       "aliases": [
         "Phaze"
-      ]
+      ],
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official manager profile and ITHCA description; ITHCA 2024 annual report records 21.7% stake in Phaze Ventures Fund I as at 31 Dec 2024."
     },
     {
       "candidate_id": "WP22-MGR-104",
@@ -3956,10 +4103,10 @@
       "capital_type": "PE / investment / venture platform",
       "ownership_layer": "INDEPENDENT_OR_REGULATED_MANAGER_STRATEGY_TO_VERIFY",
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
-      "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+      "source_url": "https://arcapita.com/what-we-do/private-equity/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -3969,10 +4116,19 @@
           "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
           "anchor_country": "Bahrain",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://arcapita.com/what-we-do/private-equity/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official private equity strategy and leadership pages; CBB register separately lists Arcapita Investment Management and fund vehicles.",
+          "anchor_country": "Bahrain",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://regulatoratlas.com/en/country/bh/investment-firm"
+        "https://regulatoratlas.com/en/country/bh/investment-firm",
+        "https://arcapita.com/what-we-do/private-equity/",
+        "https://arcapita.com/who-we-are/people-leadership/"
       ],
       "evidence_countries": [
         "Bahrain"
@@ -3984,7 +4140,9 @@
       "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD",
       "aliases": [
         "Arcapita Investment Management"
-      ]
+      ],
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official private equity strategy and leadership pages; CBB register separately lists Arcapita Investment Management and fund vehicles."
     },
     {
       "candidate_id": "WP22-MGR-112",
@@ -3993,10 +4151,10 @@
       "capital_type": "PE / investment / venture platform",
       "ownership_layer": "INDEPENDENT_OR_REGULATED_MANAGER_STRATEGY_TO_VERIFY",
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
-      "source_url": "https://regulatoratlas.com/en/country/bh/investment-firm",
+      "source_url": "https://fajrcapital.com/careers",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4006,10 +4164,18 @@
           "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
           "anchor_country": "Bahrain",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://fajrcapital.com/careers",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "anchor_country": "Bahrain",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://regulatoratlas.com/en/country/bh/investment-firm"
+        "https://regulatoratlas.com/en/country/bh/investment-firm",
+        "https://fajrcapital.com/careers",
+        "Official page describes Fajr as a private equity firm investing in financial services and the real economy; current fund/vintage details still require verification."
       ],
       "evidence_countries": [
         "Bahrain"
@@ -4018,7 +4184,8 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-113",
@@ -4029,8 +4196,8 @@
       "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
       "source_url": "https://oasiscapital.com.bh/oasis-capital/",
       "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD",
-      "verification_status": "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED",
-      "current_activity": "NOT_VERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4040,10 +4207,18 @@
           "regional_evidence": "Bahrain-based manager or licensed investment-firm discovery candidate; only Oasis/Alef pages currently evidence PE activity directly; others require strategy verification.",
           "anchor_country": "Bahrain",
           "source_date": "NOT_CAPTURED_IN_DISCOVERY_RECORD"
+        },
+        {
+          "source_url": "https://oasiscapital.com.bh/oasis-capital/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official page identifies Bahrain independent PE principal investor, licensed CBB Category-1, focused on mid-market control and significant minority deals.",
+          "anchor_country": "Bahrain",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://oasiscapital.com.bh/oasis-capital/"
+        "https://oasiscapital.com.bh/oasis-capital/",
+        "https://oasiscapital.com.bh/our-approach/"
       ],
       "evidence_countries": [
         "Bahrain"
@@ -4052,7 +4227,9 @@
       "classification_note": "Bahrain investment manager or fund-platform lead; CBB register evidence exists for selected firms, not all candidates.",
       "current_appetite": "NOT_ESTABLISHED",
       "available_capital": null,
-      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD"
+      "entity_layer": "BAHRAIN_MANAGER_DISCOVERY_LEAD",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official page identifies Bahrain independent PE principal investor, licensed CBB Category-1, focused on mid-market control and significant minority deals."
     },
     {
       "candidate_id": "WP22-MGR-114",
@@ -4817,8 +4994,8 @@
       "regional_evidence": "Official manager website identifies Gulf Capital as an alternative investment firm across PE, private debt and real estate; official contact page identifies ADGM and DFSA-regulated entities. Current fund-level appetite and capital are unknown.",
       "source_url": "https://www.gulfcapital.com/",
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
-      "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
-      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4829,17 +5006,27 @@
           "anchor_country": "United Arab Emirates",
           "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
           "source_type": "OFFICIAL_MANAGER_PROFILE"
+        },
+        {
+          "source_url": "https://www.gulfcapital.com/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official alternative investment firm profile; legal entities separately identified as ADGM and DFSA regulated.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://www.gulfcapital.com/"
+        "https://www.gulfcapital.com/",
+        "https://www.gulfcapital.com/contact-us"
       ],
       "evidence_countries": [
         "United Arab Emirates"
       ],
       "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
       "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
-      "legal_entity_note": "Official contact page identifies Gulf Capital PJSC and its subsidiaries Gulf Capital Investments Limited (ADGM FSRA) and Gulf Capital Limited (DFSA); map each legal entity separately before fund attribution."
+      "legal_entity_note": "Official contact page identifies Gulf Capital PJSC and its subsidiaries Gulf Capital Investments Limited (ADGM FSRA) and Gulf Capital Limited (DFSA); map each legal entity separately before fund attribution.",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official alternative investment firm profile; legal entities separately identified as ADGM and DFSA regulated."
     },
     {
       "candidate_id": "WP22-MGR-138",
@@ -4850,8 +5037,8 @@
       "regional_evidence": "Official ADX profile identifies Waha as an Abu Dhabi-listed investment management company and Mubadala as an anchor shareholder; direct and third-party capital strategies must remain distinct from a sovereign fund.",
       "source_url": "https://www.adx.ae/en/main-market/company-profile/waha/overview",
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
-      "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
-      "current_activity": "CURRENT_LISTED_ISSUER_PROFILE",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4862,17 +5049,25 @@
           "anchor_country": "United Arab Emirates",
           "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
           "source_type": "ADX_ISSUER_PROFILE"
+        },
+        {
+          "source_url": "https://www.adx.ae/en/main-market/company-profile/waha/overview",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://www.adx.ae/en/main-market/company-profile/waha/overview"
+        "https://www.adx.ae/en/main-market/company-profile/waha/overview",
+        "Official ADX issuer profile; listed investment management company, Mubadala is an anchor shareholder, stake percentage undisclosed."
       ],
       "evidence_countries": [
         "United Arab Emirates"
       ],
       "intelligence_layer": "DIRECT_PRIVATE_INVESTMENT_PLATFORM",
       "entity_layer": "MUBADALA_ANCHOR_SHAREHOLDER_NOT_SOVEREIGN_FUND",
-      "ownership_relationship": "Mubadala Investment Company is identified by ADX as an anchor shareholder; ownership percentage is not disclosed in the cited issuer profile."
+      "ownership_relationship": "Mubadala Investment Company is identified by ADX as an anchor shareholder; ownership percentage is not disclosed in the cited issuer profile.",
+      "source_checked": "2026-12-11"
     },
     {
       "candidate_id": "WP22-MGR-139",
@@ -4917,8 +5112,8 @@
       "regional_evidence": "Successor entity formed after Janus Henderson completed acquisition of NBK Capital Partners; official current page describes four PE/private-credit strategies and team based in Abu Dhabi.",
       "source_url": "https://www.janushenderson.com/middle-east/institutional/capabilities/alternatives/private-capital/emerging-markets-private-capital/",
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
-      "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
-      "current_activity": "CURRENT_MANAGER_PROFILE_CONFIRMED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4929,10 +5124,18 @@
           "anchor_country": "United Arab Emirates",
           "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
           "source_type": "OFFICIAL_CURRENT_MANAGER_PROFILE"
+        },
+        {
+          "source_url": "https://www.janushenderson.com/middle-east/institutional/capabilities/alternatives/private-capital/emerging-markets-private-capital/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "regional_evidence": "Official successor profile after completed NBK Capital Partners acquisition; PE, private credit and real estate strategies, team based in Abu Dhabi.",
+          "anchor_country": "United Arab Emirates",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://www.janushenderson.com/middle-east/institutional/capabilities/alternatives/private-capital/emerging-markets-private-capital/"
+        "https://www.janushenderson.com/middle-east/institutional/capabilities/alternatives/private-capital/emerging-markets-private-capital/",
+        "https://www.janushenderson.com/corporate/press-releases/janus-henderson-completes-nbk-capital-partners-acquisition/"
       ],
       "evidence_countries": [
         "United Arab Emirates"
@@ -4941,7 +5144,9 @@
       "entity_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
       "predecessor_entity": "NBK Capital Partners",
       "successor_of": "Acquisition of specialist investment team completed by Janus Henderson on 2024-09-19.",
-      "current_strategy_evidence": "Official Janus Henderson page describes private equity, private credit and real estate strategies, with team based in Abu Dhabi; four strategies are stated, exact fund vehicles are not disclosed on the page."
+      "current_strategy_evidence": "Official Janus Henderson page describes private equity, private credit and real estate strategies, with team based in Abu Dhabi; four strategies are stated, exact fund vehicles are not disclosed on the page.",
+      "source_checked": "2026-12-11",
+      "manager_evidence_note": "Official successor profile after completed NBK Capital Partners acquisition; PE, private credit and real estate strategies, team based in Abu Dhabi."
     },
     {
       "candidate_id": "WP22-MGR-141",
@@ -4952,8 +5157,8 @@
       "regional_evidence": "Official site describes BAMO as Saudi-headquartered private equity investment firm focused on technology, strategic investments and acquisitions; current fund structure and third-party capital remain unknown.",
       "source_url": "https://bamocapital.com/",
       "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
-      "verification_status": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_VERIFIED",
-      "current_activity": "CURRENT_PROFILE_CONFIRMED_FUND_ACTIVITY_UNVERIFIED",
+      "verification_status": "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE",
+      "current_activity": "OFFICIAL_MANAGER_OR_ISSUER_PROFILE_CONFIRMED",
       "funds_and_vehicles": "NOT_FULLY_MAPPED",
       "people_intelligence": "RECONCILE_AND_ENRICH",
       "decision_grade": false,
@@ -4964,16 +5169,24 @@
           "anchor_country": "Saudi Arabia",
           "source_date": "NOT_CAPTURED_OR_NOT_APPLICABLE",
           "source_type": "OFFICIAL_MANAGER_PROFILE"
+        },
+        {
+          "source_url": "https://bamocapital.com/",
+          "source_type": "OFFICIAL_MANAGER_OR_REGULATOR_PAGE",
+          "anchor_country": "Saudi Arabia",
+          "source_date": "Publication date not stated; checked 2026-12-11"
         }
       ],
       "source_urls": [
-        "https://bamocapital.com/"
+        "https://bamocapital.com/",
+        "Official Saudi-headquartered private equity investment firm focused on technology and IT company acquisitions."
       ],
       "evidence_countries": [
         "Saudi Arabia"
       ],
       "intelligence_layer": "PRIVATE_EQUITY_AND_PRIVATE_CREDIT_MANAGER",
-      "entity_layer": "DIRECT_PE_INVESTOR"
+      "entity_layer": "DIRECT_PE_INVESTOR",
+      "source_checked": "2026-12-11"
     }
   ],
   "duplicate_resolution": "Exact-name duplicates merged into one candidate with multiple source evidence entries; brand/legal entity aliases remain unresolved and must be manually reconciled.",
