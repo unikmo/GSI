@@ -157,14 +157,14 @@ Every recommendation must state why a sovereign is or is not suitable, why a PE/
 
 ## WP-22B — Fund and vehicle reconciliation (bounded first pass)
 
-**Status:** PARTIAL / PROVISIONAL — 30 fund, vehicle, LP-programme and LP-commitment aggregate records staged, plus one separately typed manager-capital relationship. Not deployment-certified and not accepted as complete.  
+**Status:** PARTIAL / PROVISIONAL — 46 fund, vehicle, LP-programme and LP-commitment records staged, plus one separately typed manager-capital relationship. Not deployment-certified and not accepted as complete.  
 **As of:** 2026-12-11  
 **Register:** `fund_vehicle_relationships_v1.json` (schema 1.1)
 
 ### Work completed
 
-- Preserved the seven pre-existing records and appended 23 additional relationship records.
-- Linked 29 of 30 relationship records to existing WP-22 manager candidate IDs; the unlinked record is QIA's sovereign LP programme, which is an institution-level programme rather than a candidate GP.
+- Preserved the seven pre-existing records and appended 39 additional relationship records.
+- Linked 44 of 46 relationship records to existing WP-22 manager candidate IDs. The two records without a manager candidate ID are QIA's sovereign LP programme and the HOF Capital fund in which Derayah is an LP; Derayah is separately linked as investor on the HOF record.
 - Added fund/vehicle evidence for Jadwa, Investcorp, Aliph Capital, Rasmal Ventures, Shorooq, Merak Capital, Impact46, Kamco Invest and Arcapita.
 - Added Markaz's aggregate PE/VC LP programme and Kamco's audited aggregate uncalled PE-fund commitments without inventing underlying fund names.
 - Added the KAMCO KPEOF liquidation status from audited 2025 financial statements, the $45m JEDI Fund's almost-fully-deployed status, and the KSA Logistics Fund III close.
@@ -174,7 +174,7 @@ Every recommendation must state why a sovereign is or is not suitable, why a PE/
 
 ### Coverage represented
 
-The 30 records include 25 fund/vehicle records, one fund with platform-level disclosure, one sovereign LP programme, one fund platform, one LP-programme aggregate and one LP-commitment aggregate. Geographic labels overlap and are not additive.
+The 46 records include fund/vehicle records, one sovereign LP programme, one fund platform, LP-programme/commitment aggregates and one separately typed LP commitment. Geographic labels overlap and are not additive.
 
 | Coverage layer | Evidence now represented |
 |---|---|
@@ -215,3 +215,31 @@ The 30 records include 25 fund/vehicle records, one fund with platform-level dis
 ### Acceptance state
 
 **PROVISIONAL.** The current register is a materially expanded sourced first pass, not a complete regional fund universe. Current appetite, dry powder, fund investment periods and unreported LP commitments remain unknown. No decision-grade promotion, Supabase write, main-branch merge, publication or investor outreach has been performed.
+
+
+### Additional manager-to-fund mapping — Batch 2 (11 December 2026)
+
+A further 16 records (WP22-FUND-031 to WP22-FUND-046) were added after checking official manager, investor and regulatory disclosures.
+
+- **TVM Capital Healthcare — Afiyah Fund LP:** approximately $250m closed; Jada (PIF subsidiary) led the LP group. The separately stated $400m–$500m mobilisation includes expected co-investments and is not the fund's committed capital. First investments named: Baraya Extended Care, DEBx Medical and neurocare Group.
+- **Olive Rock Partners — Fund I:** launched November 2021; four portfolio platforms identified. SVC's $30m investment confirmed. Jada backing is disclosed by the manager, but amount and exact LP role remain unverified.
+- **MEVP — MEVF IV:** $150m launch target, $67m first close and $27m EIB commitment. MEVP's current fund page reports $105m; EIB's project page reports $96m. Conflicting current fund-size values are retained separately, not silently reconciled.
+- **Arzan VC — AVC Funds I–III:** vintages 2015, 2019 and 2023. Fund sizes and current remaining capital are undisclosed.
+- **STV — Emerging Tech & AI Fund:** Google, SAB and Arcapita identified as investors; STV reports tens of millions in new commitments, without a precise total or individual LP amounts. Four investees named: Sawt, Clarity, Signit and Stream. STV's manager-wide $800m fund/AUM references are not assigned to this vehicle.
+- **500 Global — 500 Falcons:** $15m first close against a $30m target; Qatar Science and Technology Park and Oman Investment Fund named as LPs. Historical vehicle; current residual capital unknown. A separate Sanabil 500 MENA Seed Accelerator Fund partnership is recorded without assuming an LP commitment amount.
+- **BECO Capital — Fund IV and Growth Fund I:** both identified as current live vehicles. Manager-wide $820m across five funds is not allocated to either. Published ticket ranges are kept separate from fund sizes.
+- **Derayah:** CMA prospectus identifies Derayah Global Ventures Fund (2021) and Derayah Ventures Asian Fund (2019). Derayah's 2026 issuer notice confirms a binding commitment up to SAR 244m to HOF Capital Strategic Opportunities Fund II; SAR 97.5m was called at close and the remaining 60% is expected over 24 months. Derayah's 3Q2026 presentation identifies AI Fund 2 (SAR 180m target raise) as launched YTD and a Local VC Fund (SAR 300m target raise) as planned for 4Q26, not confirmed launched in this check.
+
+### Updated reconciliation counts
+
+- 46 relationship records: seven preserved originals plus 39 additions.
+- 44 records link to manager candidate IDs. The QIA sovereign LP programme and the HOF fund (where Derayah is the investor) do not have a GCC manager-candidate ID.
+- One manager-capital relationship remains separate from fund LP relationships.
+- The 46 records are not 46 active deployable funds. Historical, planned, LP and aggregate records are explicitly typed.
+
+### New evidence and remaining limits
+
+- MEVF IV published fund-size values differ by source ($150m target at launch; $105m current manager page; $96m EIB project page). GP confirmation is required.
+- TVM Afiyah's $400m–$500m anticipated mobilisation includes expected co-investments; only the approximately $250m fund close is recorded as fund capital.
+- The $244m Derayah/HOF commitment is a Derayah LP commitment, not a Derayah-managed fund or HOF's fund deployment.
+- No current dry powder is inferred for any vehicle from announced size, first close or ticket range.
