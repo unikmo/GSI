@@ -6,8 +6,8 @@
   "country_coverage": [
     {
       "country": "Saudi Arabia",
-      "candidate_count": 69,
-      "regulatory_lead_count": 14,
+      "candidate_count": 71,
+      "regulatory_lead_count": 16,
       "primary_evidence": [
         "SVC/MAGNiTT FY2025 Saudi PE report",
         "SVC/MAGNiTT FY2025 Saudi VC report",
@@ -29,11 +29,11 @@
         "ADGM FSRA active firm register and fund-management permissions",
         "DFSA public firm and fund registers",
         "ADX issuer profile for Waha Capital",
-        "Official manager pages and UAE venture ecosystem directory (discovery only)"
+        "Official manager pages and Dubai Future District Fund official profile"
       ],
       "coverage": "MODERATE_DISCOVERY",
       "gaps": [
-        "Directory-derived candidate ownership and strategy need official-manager verification.",
+        "Several candidates are public platforms, corporate venture arms, direct investors or venture builders rather than independent GPs.",
         "ADGM permissions prove legal authority, not PE/VC mandate or current fundraising.",
         "Need full pass through ADGM and DFSA manager/fund registers and fund-to-manager mapping.",
         "Need distinguish sovereign-owned, Mubadala-anchored, corporate venture and independent firms."
@@ -56,19 +56,19 @@
     },
     {
       "country": "Bahrain",
-      "candidate_count": 15,
-      "regulatory_lead_count": 9,
+      "candidate_count": 13,
+      "regulatory_lead_count": 15,
       "primary_evidence": [
         "Central Bank of Bahrain Register of CIUs and PIUs, July 2025",
         "CBB investment-business authorisation framework",
-        "Official manager pages where available"
+        "Official manager pages for Oasis, Alef, Tanami, Arabian Gulf Capital, Osool and J Equity"
       ],
       "coverage": "MODERATE_BUT_REGISTER_STALE",
       "gaps": [
-        "CBB register is July 2025 and requires a fresh 2026 refresh.",
-        "Several discovery names are not evidenced in the CBB fund register.",
+        "CBB public fund register is July 2025 and requires a fresh 2026 refresh.",
+        "Almoayed Ventures and Tharawat Investment House remain discovery leads without sufficient official source verification.",
         "Registered fund vehicles include overseas strategies; domicile of manager and fund must not be conflated.",
-        "Need separate local manager, overseas fund, fund company and public/SME fund roles."
+        "Tanami's Mumtalakat strategic investment is announced; amount and stake remain undisclosed."
       ]
     },
     {
@@ -84,7 +84,7 @@
       "gaps": [
         "QIA's USD 3bn programme page does not disclose participating manager names or manager-level allocations.",
         "QDB Q Fund/Q Capital describe programmes and eligibility, not a complete list of selected GPs.",
-        "Do not treat all QIA/QDB programme applicants or candidates as selected fund managers.",
+        "Five named Qatar ecosystem leads remain unverified as selected or active managers.",
         "Verify each named manager, legal domicile, Qatar team, selected status and fund commitment."
       ]
     },
@@ -108,16 +108,27 @@
   ],
   "overall": {
     "discovery_candidates": 141,
-    "regulatory_leads": 48,
-    "confirmed_current_private_PE_VC_GP_count": "NOT YET CERTIFIED",
+    "regulatory_leads": 56,
+    "confirmed_current_private_PE_VC_GPs_count": "NOT YET CERTIFIED",
     "decision_grade_recommendations": 0,
-    "unverified_candidate_rows": 22,
+    "unverified_candidate_rows": 5,
     "verification_status_counts": {
       "OFFICIAL_MANAGER_IDENTITY_AND_STRATEGY_EVIDENCE": 20,
       "SVC_FY2025_FUND_OR_MANAGER_PANEL_IDENTIFIED_LEGAL_ENTITY_CURRENTNESS_UNVERIFIED": 39,
       "ACTIVE_PE_INVESTOR_REPORTED_IN_SVC_FY2025_NOT_GP_VERIFIED": 16,
       "PUBLIC_CAPITAL_PROVIDER_IDENTIFIED": 4,
-      "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED": 22,
+      "PUBLIC_VC_FUND_OF_FUNDS_OFFICIAL_PAGE_CONFIRMED": 1,
+      "GOVERNMENT_BACKED_VC_FUND_OFFICIAL_PAGE_CONFIRMED": 1,
+      "OFFICIAL_VENTURE_BUILDER_IDENTITY_NOT_PE_VC_GP": 1,
+      "OFFICIAL_VC_MANAGER_AND_ADGM_AUTHORITY_CONFIRMED": 1,
+      "SAUDI_CMA_LICENSED_VC_MANAGER_CONFIRMED": 1,
+      "OFFICIAL_DIRECT_PRIVATE_INVESTOR_PROFILE_CONFIRMED": 1,
+      "OFFICIAL_VC_MANAGER_AND_FUND_FIRST_CLOSE_CONFIRMED": 1,
+      "DISCOVERY_CANDIDATE_NOT_LEGAL_ENTITY_VERIFIED": 5,
+      "FUND_VEHICLE_PARENT_MANAGER_IDENTIFIED": 1,
+      "OFFICIAL_ANGEL_PLATFORM_IDENTITY_CONFIRMED_NOT_FUND_GP": 1,
+      "SOVEREIGN_OWNED_VC_PLATFORM_OFFICIAL_ADQ_PAGE_CONFIRMED": 1,
+      "CORPORATE_VC_ARM_OFFICIAL_PARENT_REPORT_CONFIRMED": 1,
       "KUWAIT_CMA_FUND_MANAGER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED": 6,
       "KUWAIT_REGULATED_COMPANY_DISCOVERY_LEAD": 3,
       "QATAR_VC_ECOSYSTEM_DISCOVERY_LEAD_NOT_SELECTED_GP": 5,
@@ -125,7 +136,12 @@
       "OFFICIAL_MANAGER_PROFILE_AND_ITHCA_OWNERSHIP_EVIDENCE": 1,
       "ITHCA_OR_OIA_FUND_VEHICLE_EVIDENCE_AS_OF_2024": 6,
       "OIA_PUBLIC_FUND_OFFICIAL_PAGE_CONFIRMED": 1,
+      "OFFICIAL_BAHRAIN_INVESTMENT_FIRM_AND_PE_STRATEGY_CONFIRMED": 1,
+      "OFFICIAL_BAHRAIN_AND_SAUDI_REGULATORY_STATUS_CONFIRMED": 1,
       "CBB_FUND_REGISTER_ENTRY_VERIFIED_STRATEGY_UNVERIFIED": 4,
+      "OFFICIAL_CBB_CATEGORY_1_INVESTMENT_FIRM_CONFIRMED_STRATEGY_UNCLEAR": 2,
+      "SAUDI_CMA_LICENSED_INVESTMENT_MANAGER_SUBSIDIARY_CONFIRMED": 1,
+      "OFFICIAL_CBB_CATEGORY_1_ASSET_MANAGER_CONFIRMED_STRATEGY_UNCLEAR": 1,
       "OFFICIAL_ECOSYSTEM_REPORT_IDENTIFICATION": 1,
       "REGULATORY_FUND_MANAGEMENT_PERMISSION_VERIFIED_STRATEGY_UNVERIFIED": 9,
       "HISTORICAL_PREDECESSOR_SUCCESSOR_CONFIRMED": 1
