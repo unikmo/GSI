@@ -29,9 +29,11 @@
       ],
       "individual_anchor_commitments": null,
       "source_url": "https://phazeventures.com/phaze-ventures-launches-75m-fund-platform",
-      "notes": "Phaze says the two-fund platform has secured over $40m in investor commitments and is targeting over $75m. Values are floors, not exact amounts. Amounts attributable to Fund II or individual anchors are undisclosed. Commitments are manager-announced, not independently reconciled.",
+      "notes": "Phaze says the two-fund platform has secured over $40m in investor commitments and is targeting over $75m. Values are floors, not exact amounts. Amounts attributable to Fund II or individual anchors are undisclosed. Commitments are manager-announced, not independently reconciled. The $75m target and $40m+ commitments refer to the combined two-fund platform and are not allocated to Fund II.",
       "aggregate_two_fund_platform_target_floor_usd_millions": 75,
-      "aggregate_two_fund_platform_commitments_floor_usd_millions": 40
+      "aggregate_two_fund_platform_commitments_floor_usd_millions": 40,
+      "manager_candidate_id": "WP22-MGR-103",
+      "record_type": "FUND_WITH_PLATFORM_LEVEL_DISCLOSURE"
     },
     {
       "id": "WP22-FUND-002",
@@ -46,7 +48,9 @@
       "capital_deployed_usd_millions": null,
       "anchor": "Future Fund Oman",
       "source_url": "https://phazeventures.com/phaze-ventures-launches-75m-fund-platform",
-      "notes": "Part of the two-fund platform; fund-specific size and Future Fund Oman commitment are undisclosed."
+      "notes": "Part of the two-fund platform; fund-specific size and Future Fund Oman commitment are undisclosed.",
+      "manager_candidate_id": "WP22-MGR-103",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-003",
@@ -74,7 +78,8 @@
         "Technology infrastructure"
       ],
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
-      "notes": "Official OIA page describes a $200m fund and 50:50 partnership; do not infer funding/deployment status from fund size."
+      "notes": "Official OIA page describes a $200m fund and 50:50 partnership; do not infer funding/deployment status from fund size.",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-004",
@@ -104,7 +109,8 @@
         "Agriculture"
       ],
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
-      "notes": "Official OIA page describes $250m fund; fund size is not evidence that $250m has been called or deployed."
+      "notes": "Official OIA page describes $250m fund; fund size is not evidence that $250m has been called or deployed.",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-005",
@@ -118,7 +124,8 @@
       "capital_deployed_usd_millions": null,
       "anchor": "Future Fund Oman",
       "source_url": "https://oia.gov.om/en/our-investments/future-fund-oman",
-      "notes": "Official OIA page describes a $200m fund launched jointly with Templewater; exact ownership, capital calls and deployment not established."
+      "notes": "Official OIA page describes a $200m fund launched jointly with Templewater; exact ownership, capital calls and deployment not established.",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-006",
@@ -135,7 +142,8 @@
         "Healthcare"
       ],
       "source_url": "https://www.qia.qa/en/Funds-of-Funds/Pages/Default.aspx",
-      "notes": "QIA programme size is not a commitment to any one GP. Individual fund manager allocations are unknown in this record."
+      "notes": "QIA programme size is not a commitment to any one GP. Individual fund manager allocations are unknown in this record.",
+      "record_type": "SOVEREIGN_LP_PROGRAMME"
     },
     {
       "id": "WP22-FUND-007",
@@ -149,7 +157,9 @@
       "capital_deployed_usd_millions": null,
       "sovereign_relationship": "Rasmal's official site says it is trusted by sovereign wealth funds including QIA; exact vehicle-level LP commitment is undisclosed.",
       "source_url": "https://www.rasmalventures.com/en/about",
-      "notes": "No fund size or QIA commitment amount populated from the official page; do not use secondary target figures as confirmed capital."
+      "notes": "No fund size or QIA commitment amount populated from the official page; do not use secondary target figures as confirmed capital.",
+      "manager_candidate_id": "WP22-MGR-094",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-008",
@@ -173,7 +183,8 @@
       "source_publication_date": "2024-11-19",
       "source_checked": "2026-12-11",
       "notes": "SAR 1.0bn is reported total capital commitments at first close, not fund target, calls or remaining dry powder. Jadwa says first three investments completed and expected full investment over a three-year deployment period; current investment period and remaining capacity require verification.",
-      "manager_candidate_id": "WP22-MGR-010"
+      "manager_candidate_id": "WP22-MGR-010",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-009",
@@ -199,7 +210,8 @@
       "source_publication_date": "2026-01-14",
       "source_checked": "2026-12-11",
       "notes": "Target up to SAR 750m; first close reported at over SAR 300m. Two investments already deployed with regional fintech platforms Lendo and JeelPay. No exact called/deployed amount or remaining dry powder disclosed.",
-      "manager_candidate_id": "WP22-MGR-010"
+      "manager_candidate_id": "WP22-MGR-010",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-010",
@@ -238,7 +250,8 @@
       ],
       "source_checked": "2026-12-11",
       "notes": "$500m is the announced fund size in Investcorp's 2023 title and announcement; Jada commitment is confirmed but amount undisclosed. Investcorp's 2025 MENA review names Jada and SVC as anchors for the SPIPO platform. Do not equate transaction headline values with fund capital deployed.",
-      "manager_candidate_id": "WP22-MGR-008"
+      "manager_candidate_id": "WP22-MGR-008",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-011",
@@ -295,7 +308,8 @@
       ],
       "source_checked": "2026-12-11",
       "notes": "$750m is final-close capital commitments for the platform. Individual LP commitments are undisclosed. Investcorp's 2024 launch release described a $1bn target; final close at $750m supersedes the earlier target. The platform is linked to the Saudi Pre-IPO Growth Fund; avoid double counting SPIPO's capital or investments within platform totals.",
-      "manager_candidate_id": "WP22-MGR-008"
+      "manager_candidate_id": "WP22-MGR-008",
+      "record_type": "FUND_PLATFORM"
     },
     {
       "id": "WP22-FUND-012",
@@ -348,7 +362,8 @@
       "source_checked": "2026-12-11",
       "notes": "ADQ's $125m commitment is half the $250m target. Jada and SVC investments are confirmed but their amounts are undisclosed. Aliph's current portfolio page lists The Petshop, Sanipex and Al Rayan Medical Colleges; portfolio category page attributes these to Aliph Fund I. Do not sum LP commitments where amounts are unknown.",
       "manager_candidate_id": "WP22-MGR-005",
-      "manager_legal_entity": "Aliph Capital Limited (ADGM FSRA register entry; fund LP vehicle is Aliph Fund I, L.P.)"
+      "manager_legal_entity": "Aliph Capital Limited (ADGM FSRA register entry; fund LP vehicle is Aliph Fund I, L.P.)",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-013",
@@ -374,7 +389,8 @@
       "source_publication_date": "2025-02-05",
       "source_checked": "2026-12-11",
       "notes": "Rasmal states the fund launched in June 2024 and secured strategic funding from QIA. The $100m figure is the fund's goal for total investment commitments, not verified closed commitments, QIA's amount or deployed capital.",
-      "manager_candidate_id": "WP22-MGR-094"
+      "manager_candidate_id": "WP22-MGR-094",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-014",
@@ -405,7 +421,8 @@
       "source_publication_date": "2025-09-23",
       "source_checked": "2026-12-11",
       "notes": "The announcement says the fund aims to invest $100m; this is planned investment capacity, not confirmed fund commitments or deployed capital. Presight and Shorooq are identified as collaborating principal investors, not a disclosed LP schedule. ADGM is stated as the fund's establishment location; fund vehicle legal name not disclosed in announcement.",
-      "manager_candidate_id": "WP22-MGR-021"
+      "manager_candidate_id": "WP22-MGR-021",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-015",
@@ -431,7 +448,8 @@
       "source_publication_date": "2025-06-02",
       "source_checked": "2026-12-11",
       "notes": "Shorooq confirms Badir Fund is investing in Nahda Fund II, a Qualified Investor Fund registered with ADGM FSRA. Amount, fund size, calls and deployed capital are not disclosed. Abhi and The Box are cited as Shorooq portfolio examples, not attributed to Nahda Fund II.",
-      "manager_candidate_id": "WP22-MGR-021"
+      "manager_candidate_id": "WP22-MGR-021",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-016",
@@ -449,7 +467,8 @@
       "source_publication_date": "Timeline entry: 2021",
       "source_checked": "2026-12-11",
       "notes": "Merak's official timeline states launch in 2021 at SAR 131.25m. The fund's legal vehicle, LP schedule, called/deployed amounts and remaining investment period are not disclosed on this source.",
-      "manager_candidate_id": "WP22-MGR-017"
+      "manager_candidate_id": "WP22-MGR-017",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-017",
@@ -467,7 +486,8 @@
       "source_publication_date": "Timeline entry: 2024",
       "source_checked": "2026-12-11",
       "notes": "Merak's official timeline states the fund launched in 2024 at SAR 306m. Do not confuse this fund size with ticket sizes or current available capital.",
-      "manager_candidate_id": "WP22-MGR-017"
+      "manager_candidate_id": "WP22-MGR-017",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-018",
@@ -491,7 +511,8 @@
       "source_publication_date": "Timeline entry: 2025",
       "source_checked": "2026-12-11",
       "notes": "Merak reports a SAR 300m Fashion Fund launched with support from the Cultural Development Fund. 'Support' is not treated as a confirmed LP commitment; legal vehicle and current deployment remain unverified.",
-      "manager_candidate_id": "WP22-MGR-017"
+      "manager_candidate_id": "WP22-MGR-017",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-019",
@@ -514,7 +535,8 @@
       "source_publication_date": "Current official services page; fund established 2023",
       "source_checked": "2026-12-11",
       "notes": "Official page lists Fund III, established 2023, stage Seed–Pre-IPO, ticket range $1m–$10m and status Actively Investing. Ticket range is not fund size. Legal manager name and CMA licence are stated on the same page.",
-      "manager_candidate_id": "WP22-MGR-014"
+      "manager_candidate_id": "WP22-MGR-014",
+      "record_type": "FUND_OR_VEHICLE"
     },
     {
       "id": "WP22-FUND-020",
@@ -538,7 +560,8 @@
       "source_checked": "2026-12-11",
       "notes": "Impact46 reports a 2024 Gaming Fund, ticket range $500k–$3m and actively investing status. A separate site highlight refers to Saudi's first gaming fund at SAR 150m, but does not explicitly identify it as this exact vehicle; therefore fund size remains null pending confirmation.",
       "manager_candidate_id": "WP22-MGR-014",
-      "source_date_note": "Year only; exact launch date not stated."
+      "source_date_note": "Year only; exact launch date not stated.",
+      "record_type": "FUND_OR_VEHICLE"
     }
   ],
   "reconciliation_summary": {
