@@ -32,6 +32,41 @@
     "uae_dfsa": {
       "url": "https://www.dfsa.ae/public-register/firms",
       "last_update": "2026-12-11"
+    },
+    "tanami_official_disclosures": {
+      "url": "https://www.tanamicapital.com/about/overview",
+      "last_update": "2026-12-11",
+      "scope": "Tanami Capital BSC CBB Category 2 and wholly owned Saudi CMA-licensed subsidiary; Mumtalakat strategic investment announcement dated 2026-11-02, amount/stake undisclosed."
+    },
+    "gfh_capital_official_disclosures": {
+      "url": "https://gfh-capital.com/investor-relations/",
+      "last_update": "2026-12-11",
+      "scope": "GFH Capital Saudi subsidiary, wholly owned by GFH Bank BSC Bahrain; CMA licence and investment management/fund operations."
+    },
+    "oasiscapital_official": {
+      "url": "https://oasiscapital.com.bh/our-approach/",
+      "last_update": "2026-12-11",
+      "scope": "Bahrain Category 1 investment business firm; direct private equity control/significant minority investing."
+    },
+    "arabian_gulf_capital_official": {
+      "url": "https://arab.capital/about/",
+      "last_update": "2026-12-11",
+      "scope": "Bahrain CBB Category 1 investment firm; fund management and portfolio management, PE/VC strategy unclear."
+    },
+    "osool_official": {
+      "url": "https://osool.com.bh/",
+      "last_update": "2026-12-11",
+      "scope": "Bahrain CBB Category 1 asset manager, formerly SIO Asset Management Company; PE/VC strategy not established."
+    },
+    "jequity_official": {
+      "url": "https://www.jequitypartners.com/about/",
+      "last_update": "2026-12-11",
+      "scope": "Bahrain CBB Category 1 investment firm; alternative investment/advisory, PE/VC fund manager role not established."
+    },
+    "alef_capital_official": {
+      "url": "https://www.alefcapital-bh.com/",
+      "last_update": "2026-12-11",
+      "scope": "Bahrain CBB Category 1 investment firm; direct PE/corporate investments and real estate."
     }
   },
   "lead_count": 56,
@@ -601,7 +636,7 @@
       "id": "WP22-REG-BHR-010",
       "name": "Alef Capital B.S.C. (c)",
       "country": "Bahrain",
-      "source": "bahrain_cbb",
+      "source": "alef_capital_official",
       "regulatory_status": "CBB_CATEGORY_1_INVESTMENT_FIRM_CONFIRMED_BY_OFFICIAL_MANAGER_DISCLOSURE",
       "pe_vc_strategy": "DIRECT_PRIVATE_EQUITY_AND_CORPORATE_INVESTMENTS_STATED; NOT THIRD_PARTY_FUND_GP_CONFIRMED",
       "candidate_type": "DIRECT_PRIVATE_INVESTMENT_PLATFORM",
