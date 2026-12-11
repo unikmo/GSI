@@ -413,11 +413,11 @@
       "co_sponsors": [
         {
           "name": "Presight",
-          "relationship": "Strategic technology partner and principal investor; amount undisclosed"
+          "relationship": "Co-launching strategic technology partner; exact LP or investment role and amount undisclosed"
         },
         {
           "name": "Shorooq",
-          "relationship": "Fund manager and principal investor; amount undisclosed"
+          "relationship": "Co-launching fund manager; exact capital contribution and LP schedule undisclosed"
         }
       ],
       "lp_investors": null,
@@ -674,9 +674,9 @@
     {
       "id": "WP22-FUND-026",
       "record_type": "FUND_OR_VEHICLE",
-      "manager": "Kamco Invest",
+      "manager": "Kamco Invest group (ownership relationship evidenced; fund manager mandate not established)",
       "manager_candidate_id": "WP22-MGR-053",
-      "manager_legal_entity": "Kamco Investment Company K.S.C.P.",
+      "manager_legal_entity": null,
       "fund_or_platform": "KAMCO Global Fund (KGF), formerly KAMCO GCC Opportunistic Fund",
       "jurisdiction": "Bahrain",
       "instrument": "Investment fund; underlying strategy to verify",
@@ -690,7 +690,7 @@
       "source_url": "https://www.kamcoinvest.com/sites/default/files/reports/pdf/12M%20Financial%20Results_0.pdf",
       "source_publication_date": "2025-12-31 financial year",
       "source_checked": "2026-12-11",
-      "notes": "Kamco's audited 2025 statements identify KGF as a Bahrain-incorporated fund and report a 98% group equity interest at 31 December 2025. It was formerly KAMCO GCC Opportunistic Fund. This accounting/ownership evidence does not establish a PE/VC mandate or whether the fund is currently deploying."
+      "notes": "Kamco's audited 2025 statements identify KGF as a Bahrain-incorporated fund and report a 98% group equity interest at 31 December 2025. It was formerly KAMCO GCC Opportunistic Fund. This accounting/ownership evidence does not establish that Kamco is the fund's GP/manager, nor a PE/VC mandate or whether the fund is currently deploying."
     },
     {
       "id": "WP22-FUND-027",
@@ -801,18 +801,18 @@
     "prior_relationship_records": 7,
     "added_relationship_records": 13,
     "total_relationship_records": 30,
-    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments. Audited uncalled LP commitments are recorded as obligations, not as deployable capital or GP dry powder.",
+    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments. Audited uncalled LP commitments are recorded as obligations, not as deployable capital or GP dry powder. Strategic investments into a manager/platform are kept in manager_capital_relationships; where the instrument is undisclosed, do not classify as equity.",
     "additional_relationship_records": 22,
-    "manager_equity_relationship_records": 1
+    "manager_capital_relationship_records": 1
   },
-  "manager_equity_relationships": [
+  "manager_capital_relationships": [
     {
-      "id": "WP22-MGR-EQ-001",
+      "id": "WP22-MGR-CAP-001",
       "manager": "Tanami Capital",
       "manager_candidate_id": "WP22-MGR-116",
       "investor": "Bahrain Mumtalakat Holding Company",
       "investor_type": "Bahrain sovereign wealth fund",
-      "relationship": "Strategic equity investment into the Tanami digital private-markets platform (not a fund LP commitment)",
+      "relationship": "Strategic investment in the Tanami digital private-markets platform; instrument, stake, amount and investing vehicle undisclosed.",
       "announcement_date": "2026-11-02",
       "investment_amount": null,
       "stake_percent": null,
@@ -820,7 +820,7 @@
       "source_url": "https://www.tanamicapital.com/news/mumtalakat-announces-strategic-investment-in-tanami",
       "source_publication_date": "2026-11-02",
       "source_checked": "2026-12-11",
-      "notes": "Mumtalakat announced a strategic investment in Tanami. Amount, stake, legal investing vehicle and completion/funding evidence are undisclosed. Do not record as a commitment to a Tanami-managed fund."
+      "notes": "Mumtalakat announced a strategic investment in Tanami. The public announcement does not disclose whether the instrument is equity or another form of strategic capital, nor the amount, stake, investing vehicle or completion/funding evidence. Do not record as a commitment to a Tanami-managed fund."
     }
   ]
 }
