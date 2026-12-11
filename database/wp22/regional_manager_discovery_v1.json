@@ -2962,7 +2962,24 @@
       "available_capital": null,
       "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER",
       "manager_evidence_note": "Official manager page confirms UAE-based early-stage B2B VC. Fund I first close announced at $50m on 10 Dec 2024; named backers include Jada Fund of Funds (PIF company), Olayan Family and Masarrah Investment Company; individual LP commitments undisclosed.",
-      "source_checked": "2026-12-11"
+      "source_checked": "2026-12-11",
+      "fund_relationships": [
+        {
+          "fund": "Iliad Partners Tech Ventures Fund I",
+          "fund_size_usd_millions": 50,
+          "status": "ANNOUNCED_FIRST_CLOSE",
+          "announcement_date": "2024-12-10",
+          "lp_backers_named": [
+            "Jada Fund of Funds (PIF company)",
+            "Olayan Family",
+            "Masarrah Investment Company"
+          ],
+          "individual_lp_commitments": null,
+          "capital_deployed": null,
+          "source_url": "https://www.iliad-partners.com/news/iliad-fund-announcement",
+          "note": "The $50m is fund size at first close, not the amount invested by Jada/PIF or any single LP."
+        }
+      ]
     },
     {
       "candidate_id": "WP22-MGR-078",
@@ -4266,7 +4283,19 @@
       "available_capital": null,
       "entity_layer": "BAHRAIN_PRIVATE_CAPITAL_MANAGER",
       "source_checked": "2026-12-11",
-      "manager_evidence_note": "Official page identifies Bahrain independent PE principal investor, licensed CBB Category-1, focused on mid-market control and significant minority deals."
+      "manager_evidence_note": "Official page identifies Bahrain independent PE principal investor, licensed CBB Category-1, focused on mid-market control and significant minority deals.",
+      "institutional_relationships": [
+        {
+          "investor": "Gulf sovereign wealth funds (unnamed)",
+          "relationship": "Manager-claimed institutional backing",
+          "status": "MANAGER_CLAIM_UNCORROBORATED_BY_NAMED_LP_DISCLOSURE",
+          "amount": null,
+          "stake": null,
+          "exact_vehicle": null,
+          "source_url": "https://oasiscapital.com.bh/oasis-capital/",
+          "note": "Oasis says it is backed by prominent GCC sovereign wealth funds, financial institutions and families; no named sovereign LP or commitment amount is disclosed on the cited page."
+        }
+      ]
     },
     {
       "candidate_id": "WP22-MGR-114",
@@ -4374,7 +4403,23 @@
       "available_capital": null,
       "entity_layer": "PRIVATE_MARKETS_INVESTMENT_PLATFORM",
       "manager_evidence_note": "Official disclosures identify Tanami Capital BSC as CBB Category 2, launched 25 Sep 2025, and wholly owned by Tanami Capital Holdings Limited; Saudi subsidiary is 100% owned by the Bahrain entity and CMA-licensed. Mumtalakat announced a strategic investment on 2 Nov 2026; stake and amount undisclosed.",
-      "source_checked": "2026-12-11"
+      "source_checked": "2026-12-11",
+      "institutional_relationships": [
+        {
+          "investor": "Bahrain Mumtalakat Holding Company",
+          "relationship": "Strategic investment in Tanami digital private-markets platform",
+          "status": "ANNOUNCED_CLAIMED",
+          "announcement_date": "2026-11-02",
+          "signed": false,
+          "completed": false,
+          "funded": false,
+          "amount": null,
+          "stake": null,
+          "exact_vehicle": null,
+          "source_url": "https://www.mumtalakat.bh/news-media/press-releases/on-the-sidelines-of-gateway-gulf-2026-mumtalakat-announces-strategic-investment-in-tanami",
+          "note": "Mumtalakat's official announcement states a strategic investment; amount, stake, legal investing vehicle and completion/funding evidence are undisclosed."
+        }
+      ]
     },
     {
       "candidate_id": "WP22-MGR-117",
@@ -5120,7 +5165,18 @@
       "intelligence_layer": "DIRECT_PRIVATE_INVESTMENT_PLATFORM",
       "entity_layer": "MUBADALA_ANCHOR_SHAREHOLDER_NOT_SOVEREIGN_FUND",
       "ownership_relationship": "Mubadala Investment Company is identified by ADX as an anchor shareholder; ownership percentage is not disclosed in the cited issuer profile.",
-      "source_checked": "2026-12-11"
+      "source_checked": "2026-12-11",
+      "institutional_relationships": [
+        {
+          "investor": "Mubadala Investment Company",
+          "relationship": "Anchor shareholder",
+          "status": "OFFICIAL_ISSUER_PROFILE_DISCLOSURE",
+          "stake": null,
+          "exact_vehicle": null,
+          "source_url": "https://www.adx.ae/en/main-market/company-profile/waha/overview",
+          "note": "ADX issuer profile identifies Mubadala as an anchor shareholder; percentage and exact shareholding vehicle are undisclosed."
+        }
+      ]
     },
     {
       "candidate_id": "WP22-MGR-139",
