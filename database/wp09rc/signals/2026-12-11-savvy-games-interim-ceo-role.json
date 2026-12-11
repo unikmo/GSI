@@ -1,0 +1,22 @@
+{
+  "signal_date": "2026-12-11",
+  "observed_date": "2026-12-11",
+  "entity": "Savvy Games Group",
+  "canonical_institution_id": null,
+  "relationship": "PIF-controlled group; Savvy governance page identifies PIF Chairman and PIF Governor as board members; no ownership percentage recorded here.",
+  "signal_type": "CURRENT_INTERIM_CEO_ROLE_ROSTER_RECONFIRMED",
+  "person_name": "Turqi AlNowaiser",
+  "person_id": "PI-000044",
+  "new_role": "Interim Acting CEO, Savvy Games Group",
+  "prior_role": "Deputy Governor and Head of International Investments Division, PIF",
+  "prior_source": "https://www.pif.gov.sa/en/who-we-are/our-leadership/",
+  "current_source": "https://www.savvygames.com/about",
+  "governance_source": "https://www.savvygames.com/governance",
+  "publication_date": null,
+  "effective_date": null,
+  "comparison": "Savvy's current official executive leadership page identifies Turqi AlNowaiser as Interim Acting CEO. Existing People Master record PI-000044 is linked to his PIF role; no dated Savvy appointment announcement was located. Treat as current subsidiary-role evidence, not a newly dated appointment.",
+  "materiality": "Senior leadership role across a PIF portfolio operating group; role status should be added to historical/current role timeline.",
+  "ownership_gate": "PIF group affiliation supported by Savvy governance page; exact equity percentage not stated in reviewed sources.",
+  "disposition": "STAGE_FOR_ROLE_LINKAGE_NOT_NEW_PERSON",
+  "qa": "PENDING_CANONICAL_INSTITUTION_ID_AND_EFFECTIVE_DATE"
+}
