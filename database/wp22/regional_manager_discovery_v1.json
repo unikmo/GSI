@@ -4295,7 +4295,10 @@
           "source_url": "https://oasiscapital.com.bh/oasis-capital/",
           "note": "Oasis says it is backed by prominent GCC sovereign wealth funds, financial institutions and families; no named sovereign LP or commitment amount is disclosed on the cited page."
         }
-      ]
+      ],
+      "fund_mapping_status": "NO_NAMED_COMMINGLED_FUND_IDENTIFIED_IN_BOUNDED_PUBLIC_REVIEW",
+      "vehicle_evidence_note": "Official profile describes Oasis Capital B.S.C. (c) as a Bahrain CBB Category-1 Investment Business Firm making principal direct PE investments in controlling/significant minority stakes, focused on North America/Europe. Portfolio page lists current and realised direct investments. It reports transactions exceeding $2bn combined enterprise value, not fund size or capital deployed. No named commingled fund or LP schedule identified in this pass.",
+      "official_profile_url": "https://oasiscapital.com.bh/oasis-capital/"
     },
     {
       "candidate_id": "WP22-MGR-114",
@@ -4697,7 +4700,12 @@
         "Saudi Arabia ecosystem"
       ],
       "intelligence_layer": "FUND_MANAGER_DISCOVERY_SVC_2025",
-      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER"
+      "entity_layer": "VENTURE_CAPITAL_FUND_MANAGER",
+      "company_share_capital_sar": 7000000,
+      "cma_license": "02-21221",
+      "company_registration_number": "1010635229",
+      "official_profile_url": "https://seedra.com/",
+      "fund_mapping_note": "Fund II is separately recorded in WP22-FUND-052. The company's SAR 7m share capital is legal-entity capital, not fund size."
     },
     {
       "candidate_id": "WP22-MGR-125",
