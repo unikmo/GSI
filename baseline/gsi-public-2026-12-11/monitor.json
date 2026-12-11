@@ -1,0 +1,92 @@
+{
+  "ran_at": "2026-12-11T17:18:40.546Z",
+  "runs": 4,
+  "baseline_id": "gsi-public-2026-12-11",
+  "window": "Standing watch. nothing_new means the page answered and its hash did not change. failed means the source did not return usable data. A failure is never stored as nothing_new.",
+  "counts": {
+    "answered": 0,
+    "nothing_new": 4,
+    "changed": 5,
+    "empty": 0,
+    "failed": 2
+  },
+  "sources": [
+    {
+      "name": "PIF",
+      "url": "https://www.pif.gov.sa/",
+      "http": 403,
+      "result": "failed",
+      "hash": null
+    },
+    {
+      "name": "Mubadala",
+      "url": "https://www.mubadala.com/",
+      "http": 200,
+      "result": "changed",
+      "hash": "9fc3b28b41541fbb51cf968d7de1b020c5f5cf13ac67140dfdc7b9b682935b0f"
+    },
+    {
+      "name": "ADIA",
+      "url": "https://www.adia.ae/",
+      "http": 200,
+      "result": "nothing_new",
+      "hash": "ed0a88db5c28d4865bcc4c6b8d435d5a6ab712c5743968d32bb97652481a2c6a"
+    },
+    {
+      "name": "QIA",
+      "url": "https://www.qia.qa/",
+      "http": 200,
+      "result": "nothing_new",
+      "hash": "4129528aa7ca6945fd18fe92054bcf2d5ed6c729eebbaf73b8a604a4ba310e67"
+    },
+    {
+      "name": "KIA",
+      "url": "https://www.kia.gov.kw/",
+      "http": 200,
+      "result": "nothing_new",
+      "hash": "d09cc5f07561e25b41230bcbc34bd024f723704774d58a0243a888c51192f13a"
+    },
+    {
+      "name": "OIA",
+      "url": "https://www.oia.gov.om/",
+      "http": 200,
+      "result": "changed",
+      "hash": "cc086c1833373af18cb87a1baca8c7609ffda00c6b282462d1aa5ef9c0b520a3"
+    },
+    {
+      "name": "Mumtalakat",
+      "url": "https://www.mumtalakat.bh/",
+      "http": 200,
+      "result": "changed",
+      "hash": "2423cb178c5e628341067410bca07bd4fd8deeba00e3a4067f19d2943e4eeaff"
+    },
+    {
+      "name": "GPLC",
+      "url": "https://www.gplc.com/",
+      "http": 200,
+      "result": "changed",
+      "hash": "623250e25aaf43093bca410886f7f3fd9e609117c7d0565ecf215bd657829163"
+    },
+    {
+      "name": "Mubadala Bio",
+      "url": "https://mubadalabio.ae/",
+      "http": 200,
+      "result": "changed",
+      "hash": "5ccca769d27532e8a4e5fd89874e80a09452e6c9763855bd00095aaf37899e0f"
+    },
+    {
+      "name": "ADQ",
+      "url": "https://www.adq.ae/",
+      "http": 200,
+      "result": "nothing_new",
+      "hash": "65bb329c5f23c1a9e7e23c4c36cc6ebf17f4e5a39ab6eae578ebe7fe65ec1ad4"
+    },
+    {
+      "name": "Unified source of truth workbook",
+      "url": "https://docs.google.com/spreadsheets/d/1Ezx8S270_ac2X2Ok4SzYLpP4DU3BBijBErVWbMMBf0I/export?format=csv",
+      "http": 401,
+      "result": "failed",
+      "hash": null
+    }
+  ]
+}

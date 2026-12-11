@@ -1,0 +1,132 @@
+[
+  {
+    "Signal_ID": "S1",
+    "Date": "2026-04-15",
+    "Institution": "PIF",
+    "What_is_evidenced": "Board approved 2026-2030 strategy. Three portfolios: Vision, Strategic, Financial. Six ecosystems include Advanced Manufacturing & Innovation (AI, advanced biologics) and Industrials & Logistics. Governor quoted: Yasir Al-Rumayyan.",
+    "What_it_is_not": "A ticket size or an open process for a specific foreign issuer.",
+    "Source": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/chaired-by-hrh-crown-prince-pif-board-of-directors-approves-pif-2026-2030-strategy/",
+    "Source_class": "Official release",
+    "Use_in_case": "1,4"
+  },
+  {
+    "Signal_ID": "S2",
+    "Date": "2026-12-07",
+    "Institution": "PIF",
+    "What_is_evidenced": "Launched Global Ports and Logistics Company. Private participation via partnerships, JVs, concessions and operating contracts. Partnerships expected to exceed $13.2bn over five years. AI and digital tools in the operating model.",
+    "What_it_is_not": "A named tender document or a mandated adviser.",
+    "Source": "https://www.reuters.com/world/middle-east/saudi-arabias-pif-launches-ports-logistics-company-2026-12-07/",
+    "Source_class": "Wire report of PIF statement",
+    "Use_in_case": "4"
+  },
+  {
+    "Signal_ID": "S3",
+    "Date": "2025-12-15",
+    "Institution": "Mubadala",
+    "What_is_evidenced": "Infrastructure head Saed Arar: six priority sectors include energy transition, digital infrastructure, transport, power and utilities. More selective in Europe. Cautious on data-centre exposure. Asia share targeted from ~13% toward 25% over 5-10 years. MGX is the AI-linked subsidiary.",
+    "What_it_is_not": "An open LP window or a venture cheque.",
+    "Source": "https://www.agbi.com/finance/2025/12/mubadala-maps-out-infrastructure-and-asia-plan/",
+    "Source_class": "Conference remarks, trade press",
+    "Use_in_case": "1,2"
+  },
+  {
+    "Signal_ID": "S4",
+    "Date": "2026-10-26",
+    "Institution": "Mubadala Capital",
+    "What_is_evidenced": "Apollo to take a minority stake; with other investors expected to commit $5bn to strategies at initial close. Close targeted Q4 2026, subject to approvals. Core alternatives AUM stated above $60bn. Skadden counsel to Mubadala Capital.",
+    "What_it_is_not": "Proof that a new external GP will be hired, or that Ajami remains the venture door.",
+    "Source": "https://markets.ft.com/data/announce/detail?dockey=600-202610260800BIZWIRE_USPRX____20261026_BW413929-1",
+    "Source_class": "Company announcement",
+    "Use_in_case": "1,2"
+  },
+  {
+    "Signal_ID": "S5",
+    "Date": "2026-10-28",
+    "Institution": "Mubadala Capital",
+    "What_is_evidenced": "FT-reported plan: Ibrahim Ajami to leave and raise Noha, about $500m, with possible Mubadala Capital seed capital. Not confirmed by a Mubadala statement in this pass.",
+    "What_it_is_not": "A confirmed departure or a replacement ventures head.",
+    "Source": "https://www.fwdstart.me/p/mubadala-capital-venture-chief-ibrahim-ajami-to-leave-and-launch-500m-fund",
+    "Source_class": "Secondary report of FT",
+    "Use_in_case": "1"
+  },
+  {
+    "Signal_ID": "S6",
+    "Date": "2026-11-18",
+    "Institution": "QIA",
+    "What_is_evidenced": "CEO Mohammed Al-Sowaidi: AI supercycle view unchanged; focus includes frontier labs and infrastructure; New York office about 40 people; $500bn US commitment over ten years described as unchanged.",
+    "What_it_is_not": "A commitment to this client's round.",
+    "Source": "https://www.semafor.com/article/11/18/2026/qia-ceo-isnt-worried-about-blip-in-ai-super-cycle",
+    "Source_class": "On-record interview",
+    "Use_in_case": "1"
+  },
+  {
+    "Signal_ID": "S7",
+    "Date": "2026-10-29",
+    "Institution": "QIA",
+    "What_is_evidenced": "Same CEO: selective on AI; prefers clear business models and revenue; warns startups can be squeezed by larger firms; cites Anthropic as a holding.",
+    "What_it_is_not": "A Series B process or a cheque range.",
+    "Source": "https://www.qatar-tribune.com/article/261702/business/qia-focuses-on-preserving-qatars-wealth-for-future-generations",
+    "Source_class": "On-record interview",
+    "Use_in_case": "1"
+  },
+  {
+    "Signal_ID": "S8",
+    "Date": "2026-02-17",
+    "Institution": "Mubadala Bio",
+    "What_is_evidenced": "Completed 100% of IDS and GMSC. Strategy is vertical integration of manufacturing and pharmaceutical logistics. Chairman quoted: Bakheet Al Katheeri.",
+    "What_it_is_not": "An equity cheque for an unrelated diagnostics chain.",
+    "Source": "https://mubadalabio.ae/media/mubadala-bio-acquires-full-ownership-of-ids-and-gmsc/",
+    "Source_class": "Company release",
+    "Use_in_case": "3"
+  },
+  {
+    "Signal_ID": "S9",
+    "Date": "2026-11-13",
+    "Institution": "Mubadala Bio",
+    "What_is_evidenced": "IDS signed a regional distribution deal for UAE-made molecular diagnostic kits. Signing witnessed by Bakheet Al Katheeri (Chairman) and Essam Mohamed (Group CEO).",
+    "What_it_is_not": "A decision that Essam Mohamed approves M&A.",
+    "Source": "https://www.zawya.com/en/business/mubadala-bio-baynouna-gene-solutions-partner-to-expand-access-to-locally-manufactured-advanced-molecular-diagnostics-in-uae-2275817",
+    "Source_class": "WAM via Zawya",
+    "Use_in_case": "3"
+  },
+  {
+    "Signal_ID": "S10",
+    "Date": "2026-10-23",
+    "Institution": "Mubadala Bio",
+    "What_is_evidenced": "Life Sciences Innovation Programme with Khalifa University. Early-stage therapeutics, devices. Signed by Al Katheeri as CEO of UAE Investments Platform and Chairman of Mubadala Bio.",
+    "What_it_is_not": "A buyout mandate.",
+    "Source": "https://menews247.com/mubadala-and-khalifa-university-launch-life-sciences-innovation-programme-to-advance-uae-healthcare-research/",
+    "Source_class": "Trade report of the signing",
+    "Use_in_case": "3"
+  },
+  {
+    "Signal_ID": "S11",
+    "Date": "2026-11-30",
+    "Institution": "L'Imad / ADQ",
+    "What_is_evidenced": "ADQ, wholly owned by L'Imad, at ~98.93% of AD Ports and in compulsory acquisition. Final trading day cited as 7 Dec 2026; transfer deadline 14 Dec 2026. Offer price Dh6.25.",
+    "What_it_is_not": "A live minority entry point into listed AD Ports.",
+    "Source": "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997",
+    "Source_class": "Exchange-disclosure report",
+    "Use_in_case": "4"
+  },
+  {
+    "Signal_ID": "S12",
+    "Date": "2026-12-08",
+    "Institution": "L'Imad",
+    "What_is_evidenced": "Jassem Mohamed Bu Ataba Al Zaabi is Managing Director and Group CEO. Holdings named include TAQA, Etihad Rail, AD Ports, PureHealth. ADQ H1 2026 assets Dh1.048tn; transport and logistics about Dh204bn of assets.",
+    "What_it_is_not": "Personal accessibility.",
+    "Source": "https://gulfnews.com/business/markets/who-is-limad-the-new-title-sponsor-of-abu-dhabis-f1-grand-prix-after-etihad-1.500775861",
+    "Source_class": "Institutional profile from official announcements",
+    "Use_in_case": "4"
+  },
+  {
+    "Signal_ID": "S13",
+    "Date": "—",
+    "Institution": "ADIA",
+    "What_is_evidenced": "No 2026 primary source in this pass names the current managing director, a private-markets ticket, or an open LP window. Older CIO and MD rows stay blocked.",
+    "What_it_is_not": "Any introduction or cheque.",
+    "Source": "Internal Layer 1 conflict plus absence of a 2026 primary",
+    "Source_class": "Negative evidence",
+    "Use_in_case": "2,5"
+  }
+]

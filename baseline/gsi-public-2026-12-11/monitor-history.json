@@ -1,0 +1,310 @@
+[
+  {
+    "ran_at": "2026-12-11T16:40:00Z",
+    "sources": [
+      {
+        "name": "PIF",
+        "url": "https://www.pif.gov.sa/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "Mubadala",
+        "url": "https://www.mubadala.com/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "ADIA",
+        "url": "https://www.adia.ae/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "ADQ",
+        "url": "https://www.adq.ae/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "QIA",
+        "url": "https://www.qia.qa/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "KIA",
+        "url": "https://www.kia.gov.kw/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "OIA",
+        "url": "https://www.oia.gov.om/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "Mumtalakat",
+        "url": "https://www.mumtalakat.bh/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "GPLC",
+        "url": "https://www.gplc.com/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "Mubadala Bio",
+        "url": "https://mubadalabio.ae/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "Unified source of truth workbook",
+        "url": "https://docs.google.com/spreadsheets/d/1Ezx8S270_ac2X2Ok4SzYLpP4DU3BBijBErVWbMMBf0I/edit",
+        "http": 400,
+        "result": "failed"
+      }
+    ]
+  },
+  {
+    "ran_at": "2026-12-11T17:00:10.034Z",
+    "sources": [
+      {
+        "name": "PIF",
+        "url": "https://www.pif.gov.sa/",
+        "http": 403,
+        "result": "failed"
+      },
+      {
+        "name": "Mubadala",
+        "url": "https://www.mubadala.com/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "ADIA",
+        "url": "https://www.adia.ae/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "ADQ",
+        "url": "https://www.adq.ae/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "QIA",
+        "url": "https://www.qia.qa/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "KIA",
+        "url": "https://www.kia.gov.kw/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "OIA",
+        "url": "https://www.oia.gov.om/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "Mumtalakat",
+        "url": "https://www.mumtalakat.bh/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "GPLC",
+        "url": "https://www.gplc.com/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "Mubadala Bio",
+        "url": "https://mubadalabio.ae/",
+        "http": 200,
+        "result": "answered"
+      },
+      {
+        "name": "Unified source of truth workbook",
+        "url": "https://docs.google.com/spreadsheets/d/1Ezx8S270_ac2X2Ok4SzYLpP4DU3BBijBErVWbMMBf0I/export?format=csv",
+        "http": 401,
+        "result": "failed"
+      }
+    ]
+  },
+  {
+    "ran_at": "2026-12-11T17:18:31.961Z",
+    "baseline_id": "gsi-public-2026-12-11",
+    "sources": [
+      {
+        "name": "PIF",
+        "url": "https://www.pif.gov.sa/",
+        "http": 403,
+        "result": "failed",
+        "hash": null
+      },
+      {
+        "name": "Mubadala",
+        "url": "https://www.mubadala.com/",
+        "http": 200,
+        "result": "answered",
+        "hash": "b7476ed9753c31d38c5e7ba6683e10dfae81a0891e669e0836bc05d8b4f218d8"
+      },
+      {
+        "name": "ADIA",
+        "url": "https://www.adia.ae/",
+        "http": 200,
+        "result": "answered",
+        "hash": "ed0a88db5c28d4865bcc4c6b8d435d5a6ab712c5743968d32bb97652481a2c6a"
+      },
+      {
+        "name": "QIA",
+        "url": "https://www.qia.qa/",
+        "http": 200,
+        "result": "answered",
+        "hash": "4129528aa7ca6945fd18fe92054bcf2d5ed6c729eebbaf73b8a604a4ba310e67"
+      },
+      {
+        "name": "KIA",
+        "url": "https://www.kia.gov.kw/",
+        "http": 200,
+        "result": "answered",
+        "hash": "d09cc5f07561e25b41230bcbc34bd024f723704774d58a0243a888c51192f13a"
+      },
+      {
+        "name": "OIA",
+        "url": "https://www.oia.gov.om/",
+        "http": 200,
+        "result": "answered",
+        "hash": "e6dffaa6e08e3b39e92b78bb09d55f083307c9f3314933606c7176f87210bc2e"
+      },
+      {
+        "name": "Mumtalakat",
+        "url": "https://www.mumtalakat.bh/",
+        "http": 200,
+        "result": "answered",
+        "hash": "abea9714dfe3a042981c99e4fd735b75151aa831c76448fd56373325722b571a"
+      },
+      {
+        "name": "GPLC",
+        "url": "https://www.gplc.com/",
+        "http": 200,
+        "result": "answered",
+        "hash": "2c23cea0202faee3168896e5d875d95a2674e0879eef332cd317c0058b811719"
+      },
+      {
+        "name": "Mubadala Bio",
+        "url": "https://mubadalabio.ae/",
+        "http": 200,
+        "result": "answered",
+        "hash": "ea4fea94fafc18ff7177e71e50ecde556cdc7306f8387f0a6a65817ac82e20d5"
+      },
+      {
+        "name": "ADQ",
+        "url": "https://www.adq.ae/",
+        "http": 200,
+        "result": "answered",
+        "hash": "65bb329c5f23c1a9e7e23c4c36cc6ebf17f4e5a39ab6eae578ebe7fe65ec1ad4"
+      },
+      {
+        "name": "Unified source of truth workbook",
+        "url": "https://docs.google.com/spreadsheets/d/1Ezx8S270_ac2X2Ok4SzYLpP4DU3BBijBErVWbMMBf0I/export?format=csv",
+        "http": 401,
+        "result": "failed",
+        "hash": null
+      }
+    ]
+  },
+  {
+    "ran_at": "2026-12-11T17:18:40.546Z",
+    "baseline_id": "gsi-public-2026-12-11",
+    "sources": [
+      {
+        "name": "PIF",
+        "url": "https://www.pif.gov.sa/",
+        "http": 403,
+        "result": "failed",
+        "hash": null
+      },
+      {
+        "name": "Mubadala",
+        "url": "https://www.mubadala.com/",
+        "http": 200,
+        "result": "changed",
+        "hash": "9fc3b28b41541fbb51cf968d7de1b020c5f5cf13ac67140dfdc7b9b682935b0f"
+      },
+      {
+        "name": "ADIA",
+        "url": "https://www.adia.ae/",
+        "http": 200,
+        "result": "nothing_new",
+        "hash": "ed0a88db5c28d4865bcc4c6b8d435d5a6ab712c5743968d32bb97652481a2c6a"
+      },
+      {
+        "name": "QIA",
+        "url": "https://www.qia.qa/",
+        "http": 200,
+        "result": "nothing_new",
+        "hash": "4129528aa7ca6945fd18fe92054bcf2d5ed6c729eebbaf73b8a604a4ba310e67"
+      },
+      {
+        "name": "KIA",
+        "url": "https://www.kia.gov.kw/",
+        "http": 200,
+        "result": "nothing_new",
+        "hash": "d09cc5f07561e25b41230bcbc34bd024f723704774d58a0243a888c51192f13a"
+      },
+      {
+        "name": "OIA",
+        "url": "https://www.oia.gov.om/",
+        "http": 200,
+        "result": "changed",
+        "hash": "cc086c1833373af18cb87a1baca8c7609ffda00c6b282462d1aa5ef9c0b520a3"
+      },
+      {
+        "name": "Mumtalakat",
+        "url": "https://www.mumtalakat.bh/",
+        "http": 200,
+        "result": "changed",
+        "hash": "2423cb178c5e628341067410bca07bd4fd8deeba00e3a4067f19d2943e4eeaff"
+      },
+      {
+        "name": "GPLC",
+        "url": "https://www.gplc.com/",
+        "http": 200,
+        "result": "changed",
+        "hash": "623250e25aaf43093bca410886f7f3fd9e609117c7d0565ecf215bd657829163"
+      },
+      {
+        "name": "Mubadala Bio",
+        "url": "https://mubadalabio.ae/",
+        "http": 200,
+        "result": "changed",
+        "hash": "5ccca769d27532e8a4e5fd89874e80a09452e6c9763855bd00095aaf37899e0f"
+      },
+      {
+        "name": "ADQ",
+        "url": "https://www.adq.ae/",
+        "http": 200,
+        "result": "nothing_new",
+        "hash": "65bb329c5f23c1a9e7e23c4c36cc6ebf17f4e5a39ab6eae578ebe7fe65ec1ad4"
+      },
+      {
+        "name": "Unified source of truth workbook",
+        "url": "https://docs.google.com/spreadsheets/d/1Ezx8S270_ac2X2Ok4SzYLpP4DU3BBijBErVWbMMBf0I/export?format=csv",
+        "http": 401,
+        "result": "failed",
+        "hash": null
+      }
+    ]
+  }
+]

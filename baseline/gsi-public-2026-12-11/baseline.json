@@ -1,0 +1,37 @@
+{
+  "id": "gsi-public-2026-12-11",
+  "dated": "2026-12-11",
+  "role": "This extract is the only baseline the brief reads. The Google workbook is a failed mirror. GitHub is not connected, so it is not a second baseline.",
+  "files": [
+    {
+      "path": "src/lib/graph.json",
+      "sha256": "7797ac6a585ef07412ec7b81d5ed095876049847dfff5eaa9be5664f5c4fe872",
+      "bytes": 141171
+    },
+    {
+      "path": "src/lib/register.json",
+      "sha256": "f3718bd6feb5edf2d1d14b9a6ecc8499ce44f9b6d1a663f96ac9c46188cff4d8",
+      "bytes": 53769
+    },
+    {
+      "path": "src/lib/openings.json",
+      "sha256": "9ffe82de3692deadba123f90ad6274030d5c36bbf270a058b1c80699777d4497",
+      "bytes": 2609
+    },
+    {
+      "path": "src/lib/mandates.json",
+      "sha256": "2bd904db35968ce7143d95fd252cc9c102d9b5d52cfc16077e601e365630264e",
+      "bytes": 7538
+    },
+    {
+      "path": "src/lib/pe-universe.json",
+      "sha256": "75be188ed0c409d9a5b6c26ac67c70e9ebae2793f081fc33c55e29a6da021744",
+      "bytes": 50562
+    },
+    {
+      "path": "src/lib/targets.json",
+      "sha256": "465c3555a7315ce69e26aa81598f87e33089868d26eabd4304ea0a7aa885ff88",
+      "bytes": 66554
+    }
+  ]
+}

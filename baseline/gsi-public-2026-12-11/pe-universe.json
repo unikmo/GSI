@@ -1,0 +1,1221 @@
+[
+  {
+    "id": "gpf-mgr-0001",
+    "name": "Gulf Capital",
+    "where": "Abu Dhabi, United Arab Emirates",
+    "strategies": "Private equity; private debt; real estate",
+    "sourceLabel": "Gulf Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.gulfcapital.com/terms-conditions",
+    "note": "The source supports manager identity and regulatory facts; it does not identify a specific fund for each portfolio company.",
+    "tags": [
+      "buyout",
+      "credit",
+      "real-estate",
+      "uae",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "GC Equity Partners III",
+        "type": "Gulf Capital third private-equity / buyout fund",
+        "date": "2014",
+        "amount": "750 million USD",
+        "status": "Final close reported; exact close date, legal vehicle and investor allocations not disclosed",
+        "state": "recorded",
+        "href": "https://www.gulfcapital.com/2015/04/gulf-capital-the-gateway-to-alternative-investments-in-the-middle-east",
+        "note": "Gulf Capital’s 2015 interview reports the fund’s final closing in its 2014 performance review at a US$750m hard cap. The former 2015-04-30 page-publication date is not used as a close date. Legal vehicle, domicile, close documents, limited "
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0002",
+    "name": "Shorooq",
+    "where": "Abu Dhabi Global Market, United Arab Emirates",
+    "strategies": "Venture capital; private equity; private credit; real estate and infrastructure",
+    "sourceLabel": "Shorooq manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.shorooq.com/terms",
+    "note": "Portfolio disclosures may cover funds or affiliates; do not assign a portfolio company to a fund without fund-specific evidence.",
+    "tags": [
+      "venture",
+      "buyout",
+      "infrastructure",
+      "credit",
+      "real-estate",
+      "uae"
+    ],
+    "funds": [
+      {
+        "name": "Bedaya Fund I",
+        "type": "Fund",
+        "date": "",
+        "amount": "",
+        "status": "Fund-manager relationship disclosed",
+        "state": "recorded",
+        "href": "https://www.shorooq.com/terms",
+        "note": "Terms identify Shorooq Partners Ltd as fund manager; amount, strategy, domicile and close date remain unrecorded."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0003",
+    "name": "BECO Capital",
+    "where": "Gulf and Middle East focus",
+    "strategies": "Pre-seed to pre-IPO venture and growth capital",
+    "sourceLabel": "BECO Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.becocapital.com/about/",
+    "note": "The firm states it has invested since 2012 and manages multiple funds; its exact legal-manager identity is not asserted here.",
+    "tags": [
+      "venture",
+      "growth",
+      "pre-ipo",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "BECO Fund IV",
+        "type": "Early-stage venture fund",
+        "date": "2025-09-29",
+        "amount": "120 million USD",
+        "status": "Fund close announced",
+        "state": "recorded",
+        "href": "https://www.becocapital.com/beco-capital-raises-370-million-to-back-founders-from-pre-seed-to-ipo-in-the-gulf/",
+        "note": "The announced amount is total fund capital, not a deployed or investor-specific amount."
+      },
+      {
+        "name": "BECO Growth Fund I",
+        "type": "Growth venture fund",
+        "date": "2025-09-29",
+        "amount": "250 million USD",
+        "status": "Fund close announced",
+        "state": "recorded",
+        "href": "https://www.becocapital.com/beco-capital-raises-370-million-to-back-founders-from-pre-seed-to-ipo-in-the-gulf/",
+        "note": "The announced amount is total fund capital, not a deployed or investor-specific amount."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0004",
+    "name": "STV",
+    "where": "Saudi Arabia and MENA focus",
+    "strategies": "Venture capital; growth equity; non-dilutive capital",
+    "sourceLabel": "STV manager record, retrieved 2026-11-17",
+    "sourceHref": "https://stv.vc/",
+    "note": "STV describes itself as investing in MENA technology companies; legal vehicle data is intentionally unresolved.",
+    "tags": [
+      "venture",
+      "growth",
+      "ai",
+      "saudi",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "STV Emerging Tech & AI Fund",
+        "type": "Venture fund",
+        "date": "",
+        "amount": "100 million USD",
+        "status": "Fund launched; investor commitments and four investments disclosed; final close not reported",
+        "state": "open_signal",
+        "href": "https://stv.vc/blog/en/stv-ai-fund",
+        "note": "STV identifies a US$100m AI fund and Google as first backer. Later primary disclosures identify SAB and Arcapita commitments and state that further institutional commitments have been deployed. Legal vehicle, close date, individual investor"
+      },
+      {
+        "name": "STV NICE Fund I",
+        "type": "Non-dilutive capital vehicle",
+        "date": "2025-04",
+        "amount": "100 million USD",
+        "status": "Final close announced",
+        "state": "open_signal",
+        "href": "https://stv.vc/blog/en",
+        "note": "The amount and final-close statement require retrieval of the individual STV release before publication-grade use."
+      }
+    ],
+    "open": true
+  },
+  {
+    "id": "gpf-mgr-0005",
+    "name": "Investcorp",
+    "where": "Bahrain-based private-equity MENA team",
+    "strategies": "Private equity; real estate; absolute return; infrastructure; strategic capital",
+    "sourceLabel": "Investcorp manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.investcorp.com/what-we-do/private-equity/private-equity-middle-east-north-africa/",
+    "note": "This record separates the manager group from its funds and portfolio companies.",
+    "tags": [
+      "growth",
+      "buyout",
+      "infrastructure",
+      "real-estate",
+      "pre-ipo",
+      "saudi",
+      "bahrain",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "Investcorp Saudi Pre-IPO Growth Fund",
+        "type": "Saudi pre-IPO private-equity/growth fund",
+        "date": "",
+        "amount": "",
+        "status": "",
+        "state": "recorded",
+        "href": "https://www.investcorp.com/investcorp-acquires-significant-minority-through-its-saudi-pre-ipo-growth-fund-alongside-altouq-group-consortium-to-acquire-reda-gulf-holding/",
+        "note": "Investcorp identifies the named fund and a 2026 consortium investment. Legal vehicle, fund manager, commitments and individual participant allocations require direct verification."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0006",
+    "name": "Arcapita",
+    "where": "Bahrain nexus reported",
+    "strategies": "Private equity; real estate; credit",
+    "sourceLabel": "Arcapita manager record, retrieved 2026-11-17",
+    "sourceHref": "https://arcapita.com/investments/",
+    "note": "No individual fund or portfolio allocation is inferred from the public investment page.",
+    "tags": [
+      "buyout",
+      "credit",
+      "real-estate",
+      "logistics",
+      "bahrain"
+    ],
+    "funds": [
+      {
+        "name": "Lintara Properties",
+        "type": "Industrial and logistics platform, not a blind-pool fund",
+        "date": "2025-10",
+        "amount": "",
+        "status": "Platform launched October 2025. On 2 Nov 2026 the company said it intends to invest $1.5bn over 24 months in GCC industrial and logistics assets. That figure is a plan, not committed fund capital.",
+        "state": "open_signal",
+        "href": "https://arcapita.com/who-we-are/firm-history/",
+        "note": "Lintara oversees more than $2bn of assets. Do not treat $1.5bn as a fund size or as capital available to a client."
+      }
+    ],
+    "open": true
+  },
+  {
+    "id": "gpf-mgr-0007",
+    "name": "Raed Ventures",
+    "where": "Saudi/GCC investment focus",
+    "strategies": "Early-stage technology investing",
+    "sourceLabel": "Raed Ventures manager record, retrieved 2026-11-17",
+    "sourceHref": "https://raed.vc/",
+    "note": "Official site states it invests in early-stage companies in MENA; portfolio listings are treated as membership disclosures.",
+    "tags": [
+      "venture",
+      "technology",
+      "saudi",
+      "mena"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0008",
+    "name": "Middle East Venture Partners (MEVP)",
+    "where": "MENA and Saudi/GCC investment focus",
+    "strategies": "Early and growth-stage technology investing",
+    "sourceLabel": "Middle East Venture Partners (MEVP) manager record, retrieved 2026-11-17",
+    "sourceHref": "https://mevp.com/",
+    "note": "Official site describes early and growth-stage funding and publishes a funds page.",
+    "tags": [
+      "venture",
+      "growth",
+      "technology",
+      "saudi",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "Middle East Venture Fund IV (MEVF IV)",
+        "type": "Venture fund",
+        "date": "",
+        "amount": "150 million USD",
+        "status": "Fund launch announced",
+        "state": "open_signal",
+        "href": "https://mevp.com/",
+        "note": "The official site announces a $150m Fund IV; legal vehicle, close date and LP allocations require review."
+      },
+      {
+        "name": "Middle East Venture Fund III (MEVF III)",
+        "type": "Growth-stage venture fund",
+        "date": "2018",
+        "amount": "90 million USD",
+        "status": "Launched 2018; manager reports fully deployed",
+        "state": "closed",
+        "href": "https://mevp.com/funds",
+        "note": "MEVP identifies MEVF III as a US$90m growth-stage technology fund launched in 2018 and displayed as fully deployed; the Hala portfolio page links the fund to Hala. Legal vehicle, final-close date, LP allocations and target-level ticket term"
+      }
+    ],
+    "open": true
+  },
+  {
+    "id": "gpf-mgr-0009",
+    "name": "Wamda Capital",
+    "where": "Gulf/MENA investment focus",
+    "strategies": "Sector-agnostic technology and tech-enabled startups",
+    "sourceLabel": "Wamda Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.wamda.com/research/pdf/gender-gap-startup-investment",
+    "note": "Source identifies Wamda Capital as Wamda's investment vehicle; manager identity needs direct current source corroboration.",
+    "tags": [
+      "venture",
+      "technology",
+      "mena"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0010",
+    "name": "Rasmal Ventures",
+    "where": "Doha, Qatar",
+    "strategies": "Series A and B technology; selective pre-Series A; MENA, Türkiye and Asia",
+    "sourceLabel": "Rasmal Ventures manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.rasmalventures.com/public/en/about",
+    "note": "Manager says it invests in technology companies across Qatar and wider MENA. Its portfolio names, legal investor and fund allocations require individual intake.",
+    "tags": [
+      "venture",
+      "technology",
+      "qatar",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "Rasmal Innovation Fund I LLC",
+        "type": "Venture capital fund",
+        "date": "2024-05-16",
+        "amount": "",
+        "status": "Registered fund; later manager announcement describes it as inaugural fund",
+        "state": "recorded",
+        "href": "https://www.qfcra.com/public_registers/search-registered-funds/",
+        "note": "Registered-fund status and fund-manager relationship need retained QFCRA record; fund size, close and LP commitments remain unrecorded."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0011",
+    "name": "Maha Capital Partners",
+    "where": "Qatar Financial Centre, Doha, Qatar",
+    "strategies": "Global infrastructure assets",
+    "sourceLabel": "Maha Capital Partners manager record, retrieved 2026-11-17",
+    "sourceHref": "https://mahacapital.com/terms-of-use/",
+    "note": "Do not infer individual portfolio assets or fund allocations from manager strategy statements.",
+    "tags": [
+      "infrastructure",
+      "logistics",
+      "qatar"
+    ],
+    "funds": [
+      {
+        "name": "Maha PortLog Fund I",
+        "type": "Infrastructure fund",
+        "date": "",
+        "amount": "",
+        "status": "Fund manager and fund reported by independent development-finance project documentation",
+        "state": "recorded",
+        "href": "https://www.afdb.org/en/documents/multinational-maha-portlog-fund-i-p-z1-d00-067",
+        "note": "Retain a primary fund document for legal vehicle, close, commitments, LP base and investments before publication-grade use."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0012",
+    "name": "Impact46",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Seed to mature venture capital and private equity; private credit",
+    "sourceLabel": "Impact46 manager record, retrieved 2026-11-17",
+    "sourceHref": "https://impact46.sa/our-services/",
+    "note": "Fund-page strategy and portfolio highlights do not by themselves establish legal investing entity, ticket, ownership or closing for a target.",
+    "tags": [
+      "venture",
+      "growth",
+      "buyout",
+      "credit",
+      "gaming",
+      "pre-ipo",
+      "saudi"
+    ],
+    "funds": [
+      {
+        "name": "Impact46 Fund III",
+        "type": "Seed to pre-IPO venture fund",
+        "date": "2023",
+        "amount": "",
+        "status": "Actively investing",
+        "state": "open_signal",
+        "href": "https://impact46.sa/our-services/",
+        "note": "Manager page identifies Fund III; legal vehicle, commitments and portfolio allocations require review."
+      },
+      {
+        "name": "Impact46 Gaming Fund",
+        "type": "Gaming venture fund",
+        "date": "2024",
+        "amount": "150 million SAR",
+        "status": "Actively investing",
+        "state": "open_signal",
+        "href": "https://impact46.sa/our-services/",
+        "note": "Manager page identifies a Saudi gaming fund of SAR150m; legal vehicle, close and LPs require review."
+      },
+      {
+        "name": "Impact46 Fund I",
+        "type": "Early-stage venture fund",
+        "date": "2019",
+        "amount": "",
+        "status": "Deployed and managing",
+        "state": "recorded",
+        "href": "https://impact46.sa/our-services/",
+        "note": "Manager page identifies Fund I, its 2019 establishment and early-stage mandate; legal vehicle, commitments and portfolio allocations require review."
+      }
+    ],
+    "open": true
+  },
+  {
+    "id": "gpf-mgr-0013",
+    "name": "Khwarizmi Ventures",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Seed to Series A; GCC focus; sector agnostic",
+    "sourceLabel": "Khwarizmi Ventures manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.khwarizmivc.com/",
+    "note": "Resolve the relationship between brand, legal manager and each fund before assigning portfolio events.",
+    "tags": [
+      "venture",
+      "saudi",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "Khwarizmi Venture Capital Fund II",
+        "type": "Venture capital fund",
+        "date": "",
+        "amount": "",
+        "status": "Institutional investment announced",
+        "state": "recorded",
+        "href": "https://sidf.gov.sa/en/news/sidf-investment-company-sic-announces-strategic-investment-khwarizmi-ventures-second-fund-support",
+        "note": "SIC identifies Khwarizmi Financial as CMA-licensed manager and Fund II as targeting Seed/Series A startups; obtain primary fund documents."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0014",
+    "name": "Global Ventures",
+    "where": "Abu Dhabi Global Market, United Arab Emirates",
+    "strategies": "Venture capital funds and related co-investments",
+    "sourceLabel": "Global Ventures manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/global-ventures-me-limited-220099",
+    "note": "Regulatory permission does not identify individual funds, portfolio allocations or investments.",
+    "tags": [
+      "venture",
+      "uae"
+    ],
+    "funds": [
+      {
+        "name": "Global Ventures Fund III",
+        "type": "Series A venture fund",
+        "date": "2024-07-11",
+        "amount": "",
+        "status": "Named in a third-party report of a $5m ISSF commitment. Total fund size is not stated there.",
+        "state": "recorded",
+        "href": "https://www.financemiddleeast.com/start-up-and-entrepreneurship/jordans-issf-invests-5-million-in-startups-and-smes-fund/",
+        "note": "Not the manager's own release. Firm AUM figures in the same article are not the fund size. Noor Sweid is quoted as managing partner."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0015",
+    "name": "COTU Ventures",
+    "where": "Dubai, United Arab Emirates",
+    "strategies": "Pre-seed, seed and Series A MENA technology investing",
+    "sourceLabel": "COTU Ventures manager record, retrieved 2026-11-17",
+    "sourceHref": "https://cdn.heyzine.com/files/uploaded/v2/e05caaff35d02ebbb9cd1fb5009a48a4b8325d75.pdf",
+    "note": "Obtain current primary manager legal and fund documents before publication-grade use.",
+    "tags": [
+      "venture",
+      "technology",
+      "uae",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "COTU Champions Fund I",
+        "type": "Seed-stage venture fund",
+        "date": "2021",
+        "amount": "",
+        "status": "Fund identified in institutional investor annual report",
+        "state": "recorded",
+        "href": "https://cdn.heyzine.com/files/uploaded/v2/e05caaff35d02ebbb9cd1fb5009a48a4b8325d75.pdf",
+        "note": "Obtain current primary fund document for legal vehicle, close, commitments, LPs and portfolio allocation."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0016",
+    "name": "Tanami",
+    "where": "Saudi Arabia",
+    "strategies": "Private equity; private credit; real assets through underlying managers",
+    "sourceLabel": "Tanami manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.tanamicapital.com/faq",
+    "note": "Tanami provides access to private-market funds managed by third parties; do not treat platform exposure as direct investment, fund management, or target ownership without product-level evidence.",
+    "tags": [
+      "buyout",
+      "infrastructure",
+      "credit",
+      "saudi",
+      "bahrain"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0017",
+    "name": "Alternative Capital",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Private equity; private credit; opportunistic investments",
+    "sourceLabel": "Alternative Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://altcapital.sa/",
+    "note": "The manager reports deal-by-deal CMA-regulated fund access; named legal fund vehicles, commitments and portfolio-event details require intake.",
+    "tags": [
+      "buyout",
+      "credit",
+      "logistics",
+      "saudi"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0018",
+    "name": "Kamco Invest",
+    "where": "Kuwait",
+    "strategies": "Private equity; co-investments; real estate; structured products",
+    "sourceLabel": "Kamco Invest manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.kamcoinvest.com/private-equity",
+    "note": "Named private-equity funds are separately recorded; portfolio-page disclosures require individual event verification.",
+    "tags": [
+      "growth",
+      "buyout",
+      "real-estate",
+      "logistics",
+      "pre-ipo",
+      "kuwait",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "Kamco Opportunistic Fund II",
+        "type": "Private equity and pre-IPO fund",
+        "date": "",
+        "amount": "",
+        "status": "Manager fund page identifies strategy",
+        "state": "recorded",
+        "href": "https://www.kamcoinvest.com/private-equity/funds",
+        "note": "Verify legal vehicle, launch/close, commitments and portfolio allocation before aggregation."
+      },
+      {
+        "name": "Global Buyout Fund",
+        "type": "Buyout fund",
+        "date": "",
+        "amount": "",
+        "status": "Manager fund page identifies MENA/Türkiye buyout strategy",
+        "state": "recorded",
+        "href": "https://www.kamcoinvest.com/private-equity/funds",
+        "note": "Verify legal vehicle, commitments, status and portfolio allocation before aggregation."
+      },
+      {
+        "name": "Global MENA Financial Asset Limited",
+        "type": "Growth-capital private equity fund",
+        "date": "2008",
+        "amount": "",
+        "status": "Manager fund page identifies Guernsey fund and strategy",
+        "state": "recorded",
+        "href": "https://www.kamcoinvest.com/private-equity/funds",
+        "note": "Verify legal vehicle, commitments, status and portfolio allocation before aggregation."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0019",
+    "name": "ASMA Capital Partners",
+    "where": "Bahrain",
+    "strategies": "Infrastructure private equity",
+    "sourceLabel": "ASMA Capital Partners manager record, retrieved 2026-11-17",
+    "sourceHref": "https://asmacapital.com/about/overview/",
+    "note": "Record the fund's commitments as fund-level capital only; verify each asset, legal investor and completion separately.",
+    "tags": [
+      "buyout",
+      "infrastructure",
+      "bahrain"
+    ],
+    "funds": [
+      {
+        "name": "IDB Infrastructure Fund II",
+        "type": "Infrastructure private-equity fund",
+        "date": "2014",
+        "amount": "750 million USD",
+        "status": "Manager reports US$750m committed capital",
+        "state": "recorded",
+        "href": "https://asmacapital.com/about/overview/",
+        "note": "The manager also states a US$2bn target in historical release material; $750m is the currently recorded committed-capital figure, not deployed capital."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0020",
+    "name": "Ubhar Capital (U Capital)",
+    "where": "Muscat, Oman",
+    "strategies": "Growth equity; buyouts and brownfield investments; structured capital; private credit",
+    "sourceLabel": "Ubhar Capital (U Capital) manager record, retrieved 2026-11-17",
+    "sourceHref": "https://u-capital.net/investment-banking/private-equity",
+    "note": "No named legal private-capital fund or target-level transaction is recorded from the reviewed source; treat target AUM and deal-size ranges as manager marketing parameters, not capital raised or deployed.",
+    "tags": [
+      "growth",
+      "buyout",
+      "credit",
+      "oman"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0021",
+    "name": "Kuwait Financial Centre (Markaz)",
+    "where": "Kuwait",
+    "strategies": "Private real assets; private equity; private credit",
+    "sourceLabel": "Kuwait Financial Centre (Markaz) manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.markaz.com/en/media-center/our-news/markaz-launches-private-real-assets-strategy/",
+    "note": "The disclosed strategy includes partnership with third-party managers. Do not call Markaz the direct investor or GP in an underlying asset absent product- and transaction-level evidence.",
+    "tags": [
+      "buyout",
+      "infrastructure",
+      "credit",
+      "kuwait"
+    ],
+    "funds": [
+      {
+        "name": "Markaz Private Real Assets Strategy",
+        "type": "Multi-manager private real-assets strategy",
+        "date": "2025-09-17",
+        "amount": "",
+        "status": "Launched for qualified and professional investors. Monthly subscriptions and quarterly redemptions. No commitment total disclosed.",
+        "state": "open_signal",
+        "href": "https://www.markaz.com/en/media-center/our-news/markaz-launches-private-real-assets-strategy/",
+        "note": "A strategy, not a closed-end fund. Private Credit Strategy was launched in 2024, also without a disclosed size."
+      }
+    ],
+    "open": true
+  },
+  {
+    "id": "gpf-mgr-0022",
+    "name": "KFH Capital",
+    "where": "Kuwait",
+    "strategies": "Private equity; direct investment; venture capital; real estate",
+    "sourceLabel": "KFH Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.kfhcapital.com.kw/en/funds/private-equity/",
+    "note": "Current private-equity fund legal names, commitments and individual portfolio-event facts require source-by-source intake; public funds and private-placement funds remain distinct from direct private equity.",
+    "tags": [
+      "venture",
+      "buyout",
+      "real-estate",
+      "kuwait"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0023",
+    "name": "Coast Investment and Development",
+    "where": "Kuwait",
+    "strategies": "Private equity; asset management; real estate; venture-capital funds",
+    "sourceLabel": "Coast Investment and Development manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.coast.com.kw/wp-content/uploads/2025/04/CoastAnnualReport2024.pdf",
+    "note": "The source establishes a manager-level private-equity activity, not a legal fund allocation or completed investment event. The CMA-listed Coast Investment Fund remains unclassified by strategy.",
+    "tags": [
+      "venture",
+      "buyout",
+      "real-estate",
+      "kuwait"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0024",
+    "name": "The Securities House",
+    "where": "Kuwait",
+    "strategies": "Private equity; international real estate; portfolio and fund management",
+    "sourceLabel": "The Securities House manager record, retrieved 2026-11-17",
+    "sourceHref": "https://sh.com.kw/en/",
+    "note": "The CMA-listed Burjain for Real Estate Development Fund is not treated as a private-equity fund without its legal documents. No target-level investment event is created from the manager's marketing statement.",
+    "tags": [
+      "buyout",
+      "real-estate",
+      "logistics",
+      "kuwait"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0025",
+    "name": "Warba Investment Management",
+    "where": "Kuwait",
+    "strategies": "Direct investment; private-company income financing; US multifamily real estate; portfolio and fund management",
+    "sourceLabel": "Warba Investment Management manager record, retrieved 2026-11-17",
+    "sourceHref": "https://warbabank.blob.core.windows.net/files/Library/Assets/Gallery/files/1.5%20Warba%20Bank%20Prospectus%20-%20English-%2023-03-2025.pdf",
+    "note": "The regulated legal entity is Warba Bank. Its CMA-listed KWD and USD money-market funds are excluded from private-capital fund treatment; private-market vehicle legal names and target-level facts require further intake.",
+    "tags": [
+      "credit",
+      "real-estate",
+      "logistics",
+      "kuwait"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0026",
+    "name": "Growth Catalyst",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Mid-market private equity; growth capital; strategic minority stakes",
+    "sourceLabel": "Growth Catalyst manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.growthcatalyst.com.sa/en/about",
+    "note": "Fund documentation and each portfolio investment's legal investor, ticket, ownership and completion require source-by-source verification.",
+    "tags": [
+      "growth",
+      "buyout",
+      "sme",
+      "saudi"
+    ],
+    "funds": [
+      {
+        "name": "Growth Catalyst Fund",
+        "type": "Saudi small- and mid-market private-equity fund",
+        "date": "",
+        "amount": "",
+        "status": "",
+        "state": "recorded",
+        "href": "https://www.growthcatalyst.com.sa/en/insights",
+        "note": "Manager material identifies the fund and its SME private-equity focus. Legal vehicle, vintage, commitments, investors and portfolio-event allocation require independent source verification."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0027",
+    "name": "Nama Ventures",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Early-stage technology venture capital",
+    "sourceLabel": "Nama Ventures manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.namaventures.com/press-kit/",
+    "note": "Portfolio marketing does not create transaction events. Retain legal fund, round, ownership and completion evidence before target-level intake.",
+    "tags": [
+      "venture",
+      "technology",
+      "saudi"
+    ],
+    "funds": [
+      {
+        "name": "Nama Ventures Fund I",
+        "type": "Early-stage venture fund",
+        "date": "",
+        "amount": "32 million USD",
+        "status": "Manager page describes a SAR 120 million fund that backed pre-seed and seed companies. It does not say the fund is still open.",
+        "state": "recorded",
+        "href": "https://www.namaventures.com/fund-i/",
+        "note": "Raised from high-net-worth individuals, family offices and institutions. Named holdings include Salla and Tamara. Close date is not stated."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0028",
+    "name": "Forsah Capital",
+    "where": "Saudi Arabia",
+    "strategies": "Private equity; asset and fund management; public-equity services",
+    "sourceLabel": "Forsah Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://forsacapital.com/english-2/homepage-eng/",
+    "note": "Separate public-equity tools and any undisclosed funds from the eligible private-capital universe; no event or ticket is inferred.",
+    "tags": [
+      "buyout",
+      "saudi"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0029",
+    "name": "GFH Capital Saudi Arabia",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Private equity; diversified opportunities; investment management; fund operations",
+    "sourceLabel": "GFH Capital Saudi Arabia manager record, retrieved 2026-11-17",
+    "sourceHref": "https://gfh-capital.com/",
+    "note": "Retain Saudi legal-entity attribution. Group private-equity activity cannot be assigned to a Saudi fund or target without fund-level evidence.",
+    "tags": [
+      "buyout",
+      "logistics",
+      "saudi"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0030",
+    "name": "Seedra Ventures",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Pre-seed; seed; Series A–B venture capital",
+    "sourceLabel": "Seedra Ventures manager record, retrieved 2026-11-17",
+    "sourceHref": "https://seedra.com/",
+    "note": "The firm discloses a seed-stage fund and its portfolio; legal fund vehicle terms, commitments, round-level legal investor, ticket, ownership and completion must be verified separately.",
+    "tags": [
+      "venture",
+      "saudi"
+    ],
+    "funds": [
+      {
+        "name": "Seedra second fund",
+        "type": "Venture fund, number only",
+        "date": "2025-01-19",
+        "amount": "",
+        "status": "Named by Raed Ventures as the vehicle that participated in the Rize Series A. Size and close are not disclosed.",
+        "state": "recorded",
+        "href": "https://raed.vc/news/rize-closes-series-a-investment-round-of-usd-35-million-sar-132-million-led-by-raed-ventures/",
+        "note": "This is a co-investor disclosure, not a Seedra fund document. Do not use third-party AUM figures."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0031",
+    "name": "StepStone Group Capital",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Private equity; infrastructure; private debt; real estate; fund investments; secondaries; co-investments",
+    "sourceLabel": "StepStone Group Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.stepstonegroup.com/saudi/en/",
+    "note": "The Saudi entity's disclosed services facilitate client access to international private markets. Do not attribute a group fund, client allocation or portfolio investment to the Saudi entity absent fund- or transaction-level evidence.",
+    "tags": [
+      "buyout",
+      "infrastructure",
+      "credit",
+      "real-estate",
+      "saudi"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0032",
+    "name": "Sidra Capital",
+    "where": "Saudi Arabia",
+    "strategies": "Private equity; private financing; real estate",
+    "sourceLabel": "Sidra Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://sidracapital.com/wp-content/uploads/2023/04/Sidra-Capital-2022-Annual-Report-English.pdf",
+    "note": "Named programme records remain fund-level only; legal vehicle, close, commitments and underlying investments require source-by-source verification.",
+    "tags": [
+      "buyout",
+      "credit",
+      "real-estate",
+      "saudi"
+    ],
+    "funds": [
+      {
+        "name": "Sidra Private Equity Program II",
+        "type": "Private-equity programme",
+        "date": "2020",
+        "amount": "",
+        "status": "Launched; manager reports three transactions funded in 2020",
+        "state": "recorded",
+        "href": "https://sidracapital.com/wp-content/uploads/2021/03/Sidra-Capital-AR-ENG-31.3.2021.pdf",
+        "note": "The manager identifies the programme, its target regions and 2020 funding activity. This is not a commitment amount, does not identify the legal fund vehicle, and cannot be used to attribute individual transactions without direct evidence."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0033",
+    "name": "Alkhabeer Capital",
+    "where": "Saudi Arabia",
+    "strategies": "Private equity; real estate; capital markets; brokerage",
+    "sourceLabel": "Alkhabeer Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.alkhabeer.com/about-us/overview/",
+    "note": "Separate private-equity activity from listed-market and brokerage products. No individual fund or transaction is created without a direct legal-fund or transaction source.",
+    "tags": [
+      "buyout",
+      "real-estate",
+      "saudi"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0034",
+    "name": "Jadwa Investment",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Private equity; private credit; real estate; public markets",
+    "sourceLabel": "Jadwa Investment manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.jadwa.com/en/corporate-information",
+    "note": "Primary disclosures identify named private-capital funds and selected fund-linked events. Fund-level capital is not deployed capital; individual legal investor, ticket, ownership and completion remain subject to field-level verification.",
+    "tags": [
+      "buyout",
+      "credit",
+      "real-estate",
+      "saudi",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "Jadwa GCC Diversified Private Equity Fund",
+        "type": "Regional blind-pool private-equity fund",
+        "date": "2024-11-19",
+        "amount": "1000 million SAR",
+        "status": "First close announced; formerly GCC Private Equity Fund I",
+        "state": "open_signal",
+        "href": "https://www.jadwa.com/en/node/25131",
+        "note": "Jadwa announced a SAR 1bn first close. The amount is fund commitments, not deployed capital; legal vehicle documents, investor base, further closes and individual allocation evidence remain required."
+      },
+      {
+        "name": "Jadwa GCC Diversified Private Credit Fund",
+        "type": "Regional blind-pool private-credit fund",
+        "date": "2026-01-14",
+        "amount": "300 million SAR",
+        "status": "First close announced; target size up to SAR 750m",
+        "state": "open_signal",
+        "href": "https://www.jadwa.com/en/node/27469",
+        "note": "Jadwa reports an initial close above SAR 300m and a target of up to SAR 750m. Retain the recorded SAR 300m as first-close commitments only; do not treat target capacity as committed or deployed capital."
+      }
+    ],
+    "open": true
+  },
+  {
+    "id": "gpf-mgr-0035",
+    "name": "Riyad Capital",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Private equity; venture capital; growth equity; pre-IPO opportunities",
+    "sourceLabel": "Riyad Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://www.riyadcapital.com/documents/671358/786882/pe.pdf/5119243e-c089-dcf7-6b66-04f9c83f041f?t=1741024770260",
+    "note": "The investment platform and named fund are established; verify fund legal terms, investor base, investment amount, ownership and closing before aggregation.",
+    "tags": [
+      "venture",
+      "growth",
+      "buyout",
+      "logistics",
+      "pre-ipo",
+      "saudi"
+    ],
+    "funds": [
+      {
+        "name": "Riyad Pre-IPO Opportunities Fund 1 (Ninja)",
+        "type": "Single-asset growth-equity private-equity fund",
+        "date": "",
+        "amount": "400 million SAR",
+        "status": "Fund close reported",
+        "state": "recorded",
+        "href": "https://www.riyadcapital.com/documents/671358/0/Riyad%2BCapital%2BMonthly%2BNewsletter%2B-%2B%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9%2B%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A%D8%A9%2B%D9%84%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%2B%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%2B%281%29.pdf/dd59b2d2-da27-5953-773e-0d7522abfcd9?t=1743074461243",
+        "note": "Riyad Capital reports a SAR 400m close and identifies the fund as a growth-equity vehicle backing Ninja Holding. Fund close date, legal vehicle, investor allocation, security terms and investment completion require direct documentation."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0036",
+    "name": "Sadin Investments",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Mid-market buyouts; growth investments; real estate investments pending further regulatory approval",
+    "sourceLabel": "Sadin Investments manager record, retrieved 2026-11-17",
+    "sourceHref": "https://sadininvest.com/en/sadin/",
+    "note": "The primary firm page establishes the investment mandate but no named private-equity fund or target-level transaction is added without legal-fund or transaction-specific evidence.",
+    "tags": [
+      "growth",
+      "buyout",
+      "real-estate",
+      "sme",
+      "saudi"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0037",
+    "name": "Digital Two Financial Company",
+    "where": "Saudi Arabia",
+    "strategies": "Private equity; growth equity; pre-IPO; private debt; single-asset private funds",
+    "sourceLabel": "Digital Two Financial Company manager record, retrieved 2026-11-17",
+    "sourceHref": "https://exchange.sa/about",
+    "note": "The platform establishes private-market strategy and regulated-manager identity, but no individual fund, transaction, ticket or ownership record is admitted without target-specific legal documentation.",
+    "tags": [
+      "growth",
+      "buyout",
+      "credit",
+      "pre-ipo",
+      "saudi"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0038",
+    "name": "Merak Capital",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Venture capital; private equity; private credit; real assets; special projects",
+    "sourceLabel": "Merak Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://merak.capital/venture-capital",
+    "note": "The primary manager source establishes strategy, legal-entity linkage and named fund names. It does not provide legal vehicle terms, closes, commitments, investors, target-level tickets, ownership or completion evidence.",
+    "tags": [
+      "venture",
+      "buyout",
+      "infrastructure",
+      "credit",
+      "technology",
+      "gaming",
+      "saudi"
+    ],
+    "funds": [
+      {
+        "name": "Merak Technology Venture Fund I (MTVF I)",
+        "type": "Early-stage technology venture fund",
+        "date": "",
+        "amount": "",
+        "status": "",
+        "state": "recorded",
+        "href": "https://merak.capital/venture-capital",
+        "note": "Primary manager material identifies the fund and its early-stage technology-venture mandate. Legal vehicle, launch/close, commitments, investors and investment-level facts are not disclosed in the retained source."
+      },
+      {
+        "name": "Merak Gaming Fund (MGF)",
+        "type": "Early-stage gaming venture fund",
+        "date": "",
+        "amount": "",
+        "status": "",
+        "state": "recorded",
+        "href": "https://merak.capital/venture-capital",
+        "note": "Primary manager material identifies the fund and its Saudi gaming-ecosystem venture mandate. Legal vehicle, launch/close, commitments, investors and investment-level facts are not disclosed in the retained source."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0039",
+    "name": "Pinnacle Capital",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Venture capital; strategic listed-equity stakes",
+    "sourceLabel": "Pinnacle Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://pinnacle.sa/about",
+    "note": "The primary firm page establishes the entity and venture-capital mandate. No named fund or portfolio event is added without vehicle-specific or transaction-specific evidence.",
+    "tags": [
+      "venture",
+      "saudi",
+      "pre-ipo"
+    ],
+    "funds": [
+      {
+        "name": "PC 2505-02 Nomu PE Fund",
+        "type": "Closed-ended listed-equity private fund",
+        "date": "2026-04-05",
+        "amount": "",
+        "status": "Shown as active on the manager portal. One line says SAR 500 million; the same page shows a total investment goal of SAR 100 million. The conflict is unresolved.",
+        "state": "open_signal",
+        "href": "https://portal.pinnacle.sa/?lang=en",
+        "note": "Minority stakes in Nomu-listed companies. Not a startup venture fund. A separate Pinnacle VC closed-ended fund is described as being established and is not yet a named vehicle."
+      }
+    ],
+    "open": true
+  },
+  {
+    "id": "gpf-mgr-0040",
+    "name": "Oud Capital",
+    "where": "Dammam, Saudi Arabia",
+    "strategies": "Real estate funds; Shariah-compliant investment funds; advisory",
+    "sourceLabel": "Oud Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://oudcapital.sa/en/corporate-overview",
+    "note": "Primary firm material establishes the regulated Saudi manager and real-estate fund-management strategy. A public issuer announcement names Oud as manager of a proposed Al Ramz real-estate fund, but the vehicle's legal formation and close re",
+    "tags": [
+      "real-estate",
+      "saudi"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0041",
+    "name": "Erad Partners Capital",
+    "where": "Riyadh, Saudi Arabia",
+    "strategies": "Shariah-compliant private credit; direct financing",
+    "sourceLabel": "Erad Partners Capital manager record, retrieved 2026-11-17",
+    "sourceHref": "https://eradcapital.com/en",
+    "note": "Primary manager material establishes the private-credit mandate. The official CMA SPE register identifies Erad Direct Financing Fund I, but the fund's legal terms, commitments, investors and individual financings require further verificatio",
+    "tags": [
+      "credit",
+      "saudi"
+    ],
+    "funds": [
+      {
+        "name": "Erad Direct Financing Fund I",
+        "type": "Saudi direct-financing private fund",
+        "date": "",
+        "amount": "",
+        "status": "",
+        "state": "recorded",
+        "href": "https://cma.gov.sa/en/Market/SPEs/Pages/default.aspx",
+        "note": "The official CMA SPE register identifies the fund and Erad as manager. Legal vehicle terms, activation, commitments, investors and loan-level capital deployment require verification."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0042",
+    "name": "National Investments Company",
+    "where": "Kuwait City, Kuwait",
+    "strategies": "Private markets; private equity; private credit; real estate; technology; healthcare; logistics",
+    "sourceLabel": "National Investments Company manager record, retrieved 2026-11-19",
+    "sourceHref": "https://cms.nic.com.kw/uploads/Updated_NIC_Company_Profile_Comp_1_e674c72713.pdf",
+    "note": "The manager-level private-markets strategy is evidenced. No legal private fund vehicle, close, commitments, investor allocation or target-level investment is admitted without separate attributable evidence.",
+    "tags": [
+      "buyout",
+      "credit",
+      "real-estate",
+      "technology",
+      "healthcare",
+      "logistics",
+      "kuwait"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0043",
+    "name": "Kuwait and Middle East Financial Investment Company",
+    "where": "Kuwait City, Kuwait",
+    "strategies": "Private-equity funds of funds; alternative investments; hedge funds; conventional and Islamic investment products",
+    "sourceLabel": "Kuwait and Middle East Financial Investment Company manager record, retrieved 2026-11-19",
+    "sourceHref": "https://kmefic.com/our-services/asset-management/",
+    "note": "The manager-level alternative/private-equity fund-of-funds strategy is evidenced. Its economic role in each vehicle, legal fund terms, commitments, investor allocation and target-level investment remain unverified.",
+    "tags": [
+      "buyout",
+      "kuwait"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0044",
+    "name": "QIC Asset Management",
+    "where": "Doha, Qatar",
+    "strategies": "Private equity; real estate; structured products; trade finance; hedge funds",
+    "sourceLabel": "QIC Asset Management manager record, retrieved 2026-11-19",
+    "sourceHref": "https://qic-am.com/offering/alternative-investments/",
+    "note": "The primary manager page establishes the QFCRA-listed entity's alternative-investment strategy. It does not establish legal vehicle, fund close, commitments, investor allocation, target ownership or completion.",
+    "tags": [
+      "buyout",
+      "real-estate",
+      "qatar"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0045",
+    "name": "Golden Gate Ventures MENA",
+    "where": "Doha, Qatar",
+    "strategies": "Venture capital; early-stage technology; MENA venture investing",
+    "sourceLabel": "Golden Gate Ventures MENA manager record, retrieved 2026-11-19",
+    "sourceHref": "https://www.qfcra.com/public_registers/search-registered-funds/",
+    "note": "The legal fund operator and named professional-investor fund are evidenced. Legal terms, close, commitments, investors, portfolio allocation, ownership and completion require separate verification.",
+    "tags": [
+      "venture",
+      "technology",
+      "qatar",
+      "mena"
+    ],
+    "funds": [
+      {
+        "name": "Golden Gate Ventures MENA Master Fund LP",
+        "type": "Exempt Professional Investor Fund",
+        "date": "2025-02-16",
+        "amount": "",
+        "status": "Registered; close not recorded",
+        "state": "recorded",
+        "href": "https://www.qfcra.com/public_registers/search-registered-funds/",
+        "note": "The QFCRA register identifies the legal fund name, type, registered status and Golden Gate Ventures MENA LLC as operator. Legal terms, close, commitments, investors and portfolio investments require verification."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0046",
+    "name": "Utopia Capital Management",
+    "where": "Doha, Qatar",
+    "strategies": "Early-stage venture capital; venture building; emerging-market technology startups",
+    "sourceLabel": "Utopia Capital Management manager record, retrieved 2026-11-19",
+    "sourceHref": "https://www.utopia-capital.co/community/steve-prawiromaruto",
+    "note": "The manager-level venture strategy and QFC legal identity are evidenced. The named fund vehicles, closes, commitments, investor allocations and individual investments are not admitted without direct supporting evidence.",
+    "tags": [
+      "venture",
+      "technology",
+      "qatar"
+    ],
+    "funds": [],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0047",
+    "name": "HMK Capital",
+    "where": "Doha, Qatar",
+    "strategies": "Real estate investment trusts; real-assets funds",
+    "sourceLabel": "HMK Capital manager record, retrieved RESEARCH_UNIVERSE_INCLUDED",
+    "sourceHref": "https://www.qfcra.com/public_registers/search-registered-funds/",
+    "note": "",
+    "tags": [
+      "infrastructure",
+      "real-estate",
+      "qatar"
+    ],
+    "funds": [
+      {
+        "name": "Salwa REIT Fund LLC",
+        "type": "Qatar real-estate investment trust",
+        "date": "2026-05-20",
+        "amount": "",
+        "status": "Registered; close not recorded",
+        "state": "recorded",
+        "href": "https://www.qfcra.com/public_registers/search-registered-funds/",
+        "note": "The QFCRA register identifies the legal fund name, REIT type, registered status and HMK Capital LLC as operator. Vehicle terms, close, commitments, investors and property-level investments require verification."
+      }
+    ],
+    "open": false
+  },
+  {
+    "id": "gpf-mgr-0048",
+    "name": "A’ayan Leasing and Investment",
+    "where": "Kuwait",
+    "strategies": "Income-producing real estate; real-estate fund; direct investments",
+    "sourceLabel": "A’ayan Leasing and Investment manager record, retrieved 2026-11-19",
+    "sourceHref": "https://www.aayan.com/%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%86%D9%80%D9%80%D8%A7/AwaedFund",
+    "note": "The real-assets manager/fund relationship and mandate are evidenced. Legal vehicle terms, subscriptions, commitments, investor allocation, property-level investments and ownership require separate verification.",
+    "tags": [
+      "infrastructure",
+      "real-estate",
+      "kuwait"
+    ],
+    "funds": [
+      {
+        "name": "Awa’ed Real Estate Fund",
+        "type": "Kuwait income-producing real-estate fund",
+        "date": "",
+        "amount": "",
+        "status": "Current subscription windows disclosed; legal terms and close not recorded",
+        "state": "open_signal",
+        "href": "https://www.aayan.com/%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%86%D9%80%D9%80%D8%A7/AwaedFund",
+        "note": "A’ayan’s official page describes investment in leasing, purchasing, selling and developing income-producing property. Legal vehicle, capital, investors and property-level investments require verification."
+      }
+    ],
+    "open": true
+  }
+]

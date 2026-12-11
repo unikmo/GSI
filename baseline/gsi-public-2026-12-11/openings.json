@@ -1,0 +1,66 @@
+{
+  "QIA": [
+    {
+      "date": "2026-11-03",
+      "entity": "QIA / Qai",
+      "target": "Drax Power Station AI data centre initial phase",
+      "kind": "PARTNERSHIP_SIGNAL",
+      "href": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/"
+    }
+  ],
+  "Mubadala": [
+    {
+      "date": "2026-09-11",
+      "entity": "Abu Dhabi Future Energy Company (Masdar)",
+      "target": "RWE offshore-wind partnership (indicative >\u20ac3bn)",
+      "kind": "MOU",
+      "href": "https://masdar.ae/en/news/newsroom/masdar-advances-uae-europe-energy-partnership-with-agreements-signed-during-germany"
+    },
+    {
+      "date": "2026-09-11",
+      "entity": "Masdar",
+      "target": "Luxcara German battery/offshore wind proposed partnership",
+      "kind": "MOU",
+      "href": "https://www.mynewsdesk.com/de/luxcara/pressreleases/masdar-and-luxcara-explore-joint-investment-of-more-than-euros-5bn-in-germanys-battery-storage-and-offshore-wind-sectors-3466560"
+    },
+    {
+      "date": "2026-02-12",
+      "entity": "Mubadala",
+      "target": "H&H Eden House Abu Dhabi development partnership",
+      "kind": "PARTNERSHIP_SIGNAL",
+      "href": "https://www.mubadala.com/en/news/hh-and-mubadala-partner-to-launch-eden-house-on-al-maryah-island-abu-dhabi"
+    },
+    {
+      "date": "2026-02-06",
+      "entity": "Masdar and RWE",
+      "target": "Germany BESS exploration MoU",
+      "kind": "MOU",
+      "href": "https://masdar.ae/en/news/newsroom/masdar-and-rwe-sign-agreement-to-support-energy-transformation-in-germany-and-europe"
+    },
+    {
+      "date": "2026-10-23",
+      "entity": "Mubadala Bio",
+      "target": "Life Sciences Innovation Programme with Khalifa University",
+      "kind": "PARTNERSHIP_SIGNAL",
+      "href": "https://menews247.com/mubadala-and-khalifa-university-launch-life-sciences-innovation-programme-to-advance-uae-healthcare-research/"
+    }
+  ],
+  "ADIA": [
+    {
+      "date": "2026-11-02",
+      "entity": "Unidentified wholly owned ADIA subsidiary",
+      "target": "Constellation Aviation JV launch and proposed aircraft seed portfolio",
+      "kind": "PARTNERSHIP_SIGNAL",
+      "href": "https://www.avolon.aero/news/avolon-constellation-aviation-launch"
+    }
+  ],
+  "PIF": [
+    {
+      "date": "2026-01-14",
+      "entity": "PIF",
+      "target": "Red Sea Aluminium initial partnership terms",
+      "kind": "PARTNERSHIP_SIGNAL",
+      "href": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-red-sea-aluminium-holdings-sign-initial-terms-to-develop-an-advanced-integrated-aluminum-complex-in-saudi-arabia/"
+    }
+  ]
+}
