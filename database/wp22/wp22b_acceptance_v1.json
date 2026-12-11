@@ -11,8 +11,8 @@
     "additional_relationships_staged": 23,
     "total_relationship_records": 30,
     "manager_candidate_links": 29,
-    "manager_equity_relationship_records": 1,
-    "decision_grade_promotions": 0
+    "decision_grade_promotions": 0,
+    "manager_capital_relationship_records": 1
   },
   "checks": [
     {
@@ -78,7 +78,8 @@
     "Thirty records include fund/vehicle records, one sovereign LP programme, one platform, one LP-programme aggregate and one LP-commitment aggregate; they are not 30 independently verified active funds.",
     "Current legal fund entities, LP identities/amounts, capital calls, deployed capital, remaining dry powder and current investment periods remain unknown unless explicitly stated.",
     "Some portfolio company relationships are manager/platform-level rather than attributable to a named fund.",
-    "The sequential QA pass was performed by the same model and is not independent."
+    "The sequential QA pass was performed by the same model and is not independent.",
+    "Mumtalakat's strategic investment in Tanami is recorded as a manager/platform capital relationship; the instrument is not publicly specified and is not classified as equity."
   ],
   "ci_evidence": {
     "status": "LATEST_BRANCH_COMMIT_RUN_PENDING",
