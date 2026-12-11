@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "work_package": "WP-22B",
-  "status": "BOUNDED_FUND_VEHICLE_RECONCILIATION_PARTIAL; 23_ADDITIONAL_RELATIONSHIP_RECORDS_STAGED_NOT_DEPLOYMENT_CERTIFIED",
+  "status": "BOUNDED_FUND_VEHICLE_RECONCILIATION_PARTIAL; 40_RELATIONSHIP_RECORDS_STAGED_NOT_DEPLOYMENT_CERTIFIED",
   "as_of": "2026-12-11",
   "rules": [
     "Fund size is not capital deployed or available dry powder.",
@@ -795,14 +795,465 @@
       "source_publication_date": "2025 financial statements",
       "source_checked": "2026-12-11",
       "notes": "Audited consolidated statements disclose KD 242,887 outstanding commitments to invest in private equity funds at 31 December 2025 (2024: KD 1,310,657). The note explicitly describes these as uncalled capital that may be called by fund managers under investment agreements. This is Kamco Group's aggregate LP obligation, not GP dry powder, not capital deployed, and not attributable to any named underlying fund."
+    },
+    {
+      "id": "WP22-FUND-031",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "TVM Capital Healthcare",
+      "manager_candidate_id": "WP22-MGR-001",
+      "fund_or_platform": "TVM Healthcare Afiyah Fund LP",
+      "jurisdiction": "Saudi Arabia / GCC",
+      "instrument": "Healthcare growth capital fund",
+      "announcement_date": "2024-05-28",
+      "status": "CLOSED; FUND_SIZE_CONFIRMED; INVESTING",
+      "fund_size_usd_millions": 250,
+      "capital_committed_usd_millions": 250,
+      "capital_deployed_usd_millions": null,
+      "sovereign_lps": [
+        {
+          "investor": "Jada Fund of Funds Company",
+          "parent": "Public Investment Fund (PIF)",
+          "relationship": "Lead investor / LP",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "other_lps": "Saudi, GCC and European investors; identities and allocations undisclosed",
+      "co_investment_mobilisation_usd_millions": [
+        400,
+        500
+      ],
+      "portfolio_companies": [
+        "Baraya Extended Care",
+        "DEBx Medical",
+        "neurocare Group"
+      ],
+      "source_url": "https://tvmcapitalhealthcare.com/article/tvm-capital-healthcare-announces-the-closing-of-its-saudi-arabia-focused-tvm-healthcare-afiyah-fund/",
+      "source_publication_date": "2024-05-28",
+      "source_checked": "2026-12-11",
+      "notes": "TVM reports approximately $250m raised/closed. The $400m–$500m figure is anticipated total mobilisation including expected co-investments, not fund size or closed commitments. Jada led the investor group; its individual amount is undisclosed."
+    },
+    {
+      "id": "WP22-FUND-032",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Olive Rock Partners",
+      "manager_candidate_id": "WP22-MGR-002",
+      "manager_legal_entity": "Olive Rock Partners (ADGM FSRA-regulated manager; precise contracting GP entity to confirm)",
+      "fund_or_platform": "Olive Rock Partners Fund I",
+      "jurisdiction": "ADGM / UAE / Saudi Arabia / GCC",
+      "instrument": "Regional private equity fund",
+      "announcement_date": "2021-11",
+      "status": "LAUNCHED; FOUR_PLATFORM_INVESTMENTS_REPORTED; FUND_SIZE_AND_CURRENT_STATUS_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "sovereign_lps": [
+        {
+          "investor": "Jada Fund of Funds Company",
+          "parent": "Public Investment Fund (PIF)",
+          "relationship": "Investment/backing announced; exact LP role and amount to verify",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "other_lps": [
+        {
+          "investor": "Saudi Venture Capital (SVC)",
+          "parent": "SME Bank / National Development Fund",
+          "relationship": "Fund investor",
+          "commitment_amount_usd_millions": 30
+        }
+      ],
+      "portfolio_companies": [
+        "UEMedical",
+        "The Dental Studio",
+        "Al Bustan Medical Centre",
+        "Leoron Institute"
+      ],
+      "source_url": "https://www.oliverockpartners.com/about-us",
+      "additional_source_urls": [
+        "https://www.spa.gov.sa/N2064704",
+        "https://www.oliverockpartners.com/news"
+      ],
+      "source_publication_date": "2024-03-13 (SVC investment announcement); manager page current",
+      "source_checked": "2026-12-11",
+      "notes": "Olive Rock says Fund I launched in November 2021 and lists four regional platform investments. SVC's $30m investment is confirmed by SPA. Jada backing is listed by Olive Rock but the exact commitment and legal LP role are not disclosed. No fund size or current investment period published."
+    },
+    {
+      "id": "WP22-FUND-033",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "MEVP",
+      "manager_candidate_id": "WP22-MGR-018",
+      "fund_or_platform": "Middle East Venture Fund IV (MEVF IV)",
+      "jurisdiction": "MENA / GCC / Levant / North Africa",
+      "instrument": "Regional venture capital fund",
+      "announcement_date": "2023-02-27",
+      "status": "FIRST_CLOSE_CONFIRMED; MANAGER_CURRENT_SIZE_AND_TARGET_DIFFER",
+      "target_fund_size_usd_millions": 150,
+      "first_close_commitments_usd_millions": 67,
+      "manager_current_reported_fund_size_usd_millions": 105,
+      "eib_database_reported_fund_size_usd_millions": 96,
+      "capital_deployed_usd_millions": null,
+      "sovereign_lps": [
+        {
+          "investor": "Dubai Future District Fund",
+          "relationship": "LP/backer",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "other_lps": [
+        {
+          "investor": "European Investment Bank",
+          "relationship": "Anchor LP",
+          "commitment_amount_usd_millions": 27
+        },
+        {
+          "investor": "Edmond de Rothschild Equity Partners",
+          "relationship": "LP",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Inveready",
+          "relationship": "LP",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Publicly listed European internet company",
+          "relationship": "LP; identity not disclosed",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "R Holding",
+          "relationship": "LP/backer",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Innovative Startups & SMEs Fund (ISSF)",
+          "relationship": "LP/backer",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "source_url": "https://mevp.com/news/mevp-launches-150m-middle-east-venture-fund-iv-mevf-iv",
+      "additional_source_urls": [
+        "https://mevp.com/funds",
+        "https://www.eib.org/en/products/equity/funds/middle-east-venture-fund-iv"
+      ],
+      "source_publication_date": "2023-02-27",
+      "source_checked": "2026-12-11",
+      "notes": "At launch MEVP announced a $150m target, $67m first close and $27m EIB commitment. MEVP's current fund page reports $105m fund size; EIB's project page reports $96m. These source values conflict and are retained separately pending GP confirmation; do not sum them. Manager page lists $105m current size and $300m currently managing across funds."
+    },
+    {
+      "id": "WP22-FUND-034",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Arzan Venture Capital",
+      "manager_candidate_id": "WP22-MGR-013",
+      "fund_or_platform": "AVC Fund I",
+      "jurisdiction": "Kuwait / MENA",
+      "instrument": "Early-stage venture capital fund",
+      "vintage_year": 2015,
+      "status": "HISTORICAL_FUND; CURRENT_STATUS_AND_SIZE_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "source_url": "https://arzan.com.kw/en/arzan-venture-capital/",
+      "source_publication_date": null,
+      "source_checked": "2026-12-11",
+      "notes": "Arzan Financial Group's official page identifies AVC Fund I as 2015 vintage. Fund size, LP schedule and remaining capital not disclosed."
+    },
+    {
+      "id": "WP22-FUND-035",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Arzan Venture Capital",
+      "manager_candidate_id": "WP22-MGR-013",
+      "fund_or_platform": "AVC Fund II",
+      "jurisdiction": "Kuwait / MENA",
+      "instrument": "Early-stage venture capital fund",
+      "vintage_year": 2019,
+      "status": "HISTORICAL_FUND; CURRENT_STATUS_AND_SIZE_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "source_url": "https://arzan.com.kw/en/arzan-venture-capital/",
+      "source_publication_date": null,
+      "source_checked": "2026-12-11",
+      "notes": "Arzan Financial Group's official page identifies AVC Fund II as 2019 vintage. Fund size, LP schedule and remaining capital not disclosed."
+    },
+    {
+      "id": "WP22-FUND-036",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Arzan Venture Capital",
+      "manager_candidate_id": "WP22-MGR-013",
+      "fund_or_platform": "AVC Fund III",
+      "jurisdiction": "Kuwait / MENA",
+      "instrument": "Early-stage venture capital fund",
+      "vintage_year": 2023,
+      "status": "LAUNCHED; CURRENT_STATUS_AND_SIZE_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "source_url": "https://arzan.com.kw/en/arzan-venture-capital/",
+      "source_publication_date": null,
+      "source_checked": "2026-12-11",
+      "notes": "Arzan Financial Group's official page identifies AVC Fund III as 2023 vintage. Manager states 45+ investments across three funds, but no individual fund sizes, LP schedule or available capital are disclosed."
+    },
+    {
+      "id": "WP22-FUND-037",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "STV",
+      "manager_candidate_id": "WP22-MGR-015",
+      "fund_or_platform": "STV Emerging Tech & AI Fund",
+      "jurisdiction": "Saudi Arabia / MENA",
+      "instrument": "Early-stage application-layer AI venture fund",
+      "status": "LAUNCHED; MULTIPLE_INSTITUTIONAL_COMMITMENTS_CONFIRMED; FUND_SIZE_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "other_lps": [
+        {
+          "investor": "Google",
+          "relationship": "First backer",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Saudi Awwal Bank (SAB)",
+          "relationship": "Strategic investor",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Arcapita",
+          "relationship": "Investor",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Regional semi-sovereign and endowment investors",
+          "relationship": "Investors; identities and amounts not disclosed",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "portfolio_companies": [
+        "Sawt",
+        "Clarity",
+        "Signit",
+        "Stream"
+      ],
+      "source_url": "https://stv.vc/blog/en/2026/5/18/stv-secures-strategic-commitment-from-sab-invest-for-its-emerging-tech-amp-ai-fund",
+      "additional_source_urls": [
+        "https://stv.vc/blog/en/arcapita-stv-ai-fund"
+      ],
+      "source_publication_date": "2026-05-21; 2026-09-08",
+      "source_checked": "2026-12-11",
+      "notes": "STV reports tens of millions in new commitments since launch, with Google as first backer, SAB joining in May 2026 and Arcapita investing in September 2026. Exact fund size, individual LP commitments and deployed amounts are undisclosed. STV's manager-wide $800m fund/AUM references must not be assigned to this AI vehicle."
+    },
+    {
+      "id": "WP22-FUND-038",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "500 Global",
+      "manager_candidate_id": "WP22-MGR-019",
+      "fund_or_platform": "500 Startups MENA Fund / 500 Falcons",
+      "jurisdiction": "MENA",
+      "instrument": "Early-stage venture capital fund",
+      "announcement_date": "2017-05-09",
+      "status": "FIRST_CLOSE_CONFIRMED; TARGET_SIZE_DISCLOSED; CURRENT_STATUS_HISTORICAL",
+      "target_fund_size_usd_millions": 30,
+      "first_close_commitments_usd_millions": 15,
+      "capital_deployed_usd_millions": null,
+      "other_lps": [
+        {
+          "investor": "Qatar Science and Technology Park",
+          "relationship": "LP at first close",
+          "commitment_amount_usd_millions": null
+        },
+        {
+          "investor": "Oman Investment Fund",
+          "relationship": "LP at first close",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "source_url": "https://500.co/content/announcing-500-falcons-first-closing-at-15m-out-of-30m-target",
+      "source_publication_date": "2017-05-09",
+      "source_checked": "2026-12-11",
+      "notes": "500 Global announced $15m first close against $30m target. QSTP and Oman Investment Fund named as LPs. Historical vehicle; current deployment and residual capital not established. 500 Global's five dedicated MENA funds and $85m+ ecosystem investment figure are not allocated to this fund."
+    },
+    {
+      "id": "WP22-FUND-039",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "500 Global",
+      "manager_candidate_id": "WP22-MGR-019",
+      "fund_or_platform": "Sanabil 500 MENA Seed Accelerator Fund",
+      "jurisdiction": "Saudi Arabia / MENA",
+      "instrument": "Seed-stage VC fund and accelerator programme",
+      "announcement_date": "2021",
+      "status": "FUND_AND_PARTNERSHIP_CONFIRMED; SIZE_AND_LP_ALLOCATION_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "other_lps": [
+        {
+          "investor": "Sanabil Investments",
+          "parent": "Public Investment Fund (PIF)",
+          "relationship": "Fund/programme partner; exact LP commitment role and amount not disclosed",
+          "commitment_amount_usd_millions": null
+        }
+      ],
+      "ticket_range_usd": [
+        100000,
+        400000
+      ],
+      "portfolio_companies": null,
+      "source_url": "https://500.co/mena",
+      "additional_source_urls": [
+        "https://events.500.co/b6sanabilinfosession"
+      ],
+      "source_publication_date": "2021 (regional headquarters and fund partnership announced)",
+      "source_checked": "2026-12-11",
+      "notes": "500 Global's regional page confirms a Sanabil 500 MENA Seed Accelerator and fund in partnership with Sanabil Investments. 500 Global event materials state $100k–$400k tickets. The partnership is not assumed to be a disclosed LP commitment; fund size, calls and deployed capital are unknown."
+    },
+    {
+      "id": "WP22-FUND-040",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "BECO Capital",
+      "manager_candidate_id": "WP22-MGR-040",
+      "fund_or_platform": "BECO Capital Fund IV",
+      "jurisdiction": "UAE / Saudi Arabia / Gulf",
+      "instrument": "Early-stage venture capital fund",
+      "status": "CURRENT_LIVE_FUND; FUND_SIZE_AND_LP_SCHEDULE_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "stage": "Inception to Series A",
+      "source_url": "https://www.becocapital.com/becos-investment-manifesto/",
+      "additional_source_urls": [
+        "https://www.becocapital.com/about/"
+      ],
+      "source_publication_date": "2025 (manifesto); current about page 2026",
+      "source_checked": "2026-12-11",
+      "notes": "BECO identifies Fund IV as its current early-stage live fund. Typical investment amounts: up to $2m pre-seed/seed and $10m–$15m at Series A. These are ticket/investment-size indications, not fund size. Manager reports more than $820m across five funds; this aggregate is not allocated to Fund IV."
+    },
+    {
+      "id": "WP22-FUND-041",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "BECO Capital",
+      "manager_candidate_id": "WP22-MGR-040",
+      "fund_or_platform": "BECO Growth Fund I",
+      "jurisdiction": "UAE / Saudi Arabia / Gulf",
+      "instrument": "Growth-stage private equity / venture growth fund",
+      "status": "CURRENT_LIVE_FUND; FUND_SIZE_AND_LP_SCHEDULE_UNDISCLOSED",
+      "fund_size_usd_millions": null,
+      "capital_committed_usd_millions": null,
+      "capital_deployed_usd_millions": null,
+      "stage": "Series B to pre-IPO",
+      "source_url": "https://www.becocapital.com/becos-investment-manifesto/",
+      "additional_source_urls": [
+        "https://www.becocapital.com/about/"
+      ],
+      "source_publication_date": "2025 (manifesto); current about page 2026",
+      "source_checked": "2026-12-11",
+      "notes": "BECO identifies Growth Fund I as its current growth-stage live fund. Typical investment sizes up to $25m at growth stage and $50m+ pre-IPO; these are ticket guidance, not fund size. Manager-wide $820m across five funds must not be attributed to this vehicle."
+    },
+    {
+      "id": "WP22-FUND-042",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Derayah Ventures / Derayah Financial",
+      "manager_candidate_id": "WP22-MGR-012",
+      "fund_or_platform": "Derayah Global Ventures Fund",
+      "jurisdiction": "Saudi Arabia / global venture",
+      "instrument": "Privately placed closed-end venture capital investment fund",
+      "launch_date": "2021-04-15",
+      "term_years": 8,
+      "extension_terms": "Two additional one-year extensions permitted subject to required notices/approvals",
+      "status": "HISTORICAL_VEHICLE; CURRENT_STATUS_TO_REFRESH",
+      "fund_size_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "source_url": "https://cma.gov.sa/en/Market/Prospectuses/Documents/Derayah_EN.pdf",
+      "source_publication_date": "2024 prospectus",
+      "source_checked": "2026-12-11",
+      "notes": "CMA prospectus identifies the vehicle as a privately placed closed-end VC fund investing in VC company shares and VC funds. Reported unit counts and NAV values are not interpreted as fund commitments or deployed capital."
+    },
+    {
+      "id": "WP22-FUND-043",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Derayah Ventures / Derayah Financial",
+      "manager_candidate_id": "WP22-MGR-012",
+      "fund_or_platform": "Derayah Ventures Asian Fund",
+      "jurisdiction": "Saudi Arabia / Asia",
+      "instrument": "Open-end private venture capital investment fund",
+      "launch_date": "2019-09-02",
+      "status": "HISTORICAL_VEHICLE; CURRENT_STATUS_TO_REFRESH",
+      "fund_size_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "portfolio_company": "GoTo (formerly Gojek holding company)",
+      "source_url": "https://cma.gov.sa/en/Market/Prospectuses/Documents/Derayah_EN.pdf",
+      "source_publication_date": "2024 prospectus",
+      "source_checked": "2026-12-11",
+      "notes": "CMA prospectus identifies an open-end private VC fund with a stated strategy of investing in the holding company owning Gojek (now GoTo). No fund size or current deployment status is inferred."
+    },
+    {
+      "id": "WP22-FUND-044",
+      "record_type": "LP_COMMITMENT",
+      "manager": "HOF Capital Management, LLC",
+      "manager_candidate_id": null,
+      "investor": "Derayah Financial Company",
+      "investor_candidate_id": "WP22-MGR-012",
+      "fund_or_platform": "HOF Capital Strategic Opportunities Fund II (Cayman), L.P.",
+      "jurisdiction": "Cayman / global",
+      "instrument": "Limited partner commitment to AI, enterprise software and frontier technology fund",
+      "announcement_date": "2026-08-28",
+      "status": "BINDING_COMMITMENT_ANNOUNCED; 40_PERCENT_CALLED_AT_CLOSE; REMAINDER_EXPECTED_OVER_24_MONTHS",
+      "target_fund_size_usd_millions": 1200,
+      "hard_cap_usd_millions": 1500,
+      "investor_commitment_sar_millions": 244,
+      "investor_commitment_usd_millions": 65,
+      "capital_called_at_close_sar_millions": 97.5,
+      "capital_called_at_close_usd_millions": 26,
+      "remaining_commitment_sar_millions": 146.5,
+      "remaining_draw_period_months": 24,
+      "portfolio_target_count": 15,
+      "source_url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details?anCat=1&anId=97848&locale=en",
+      "additional_source_urls": [
+        "https://ir.derayah.com/assets/files/Derayah%203Q2026_Earnings%20Presentation_vFinal.pdf"
+      ],
+      "source_publication_date": "2026-08-28; 3Q2026 investor presentation",
+      "source_checked": "2026-12-11",
+      "notes": "Saudi Exchange issuer notice states Derayah entered a binding commitment up to SAR 244m, 40% (SAR 97.5m) called at transaction closing on 28 August 2026, with remaining 60% expected over 24 months. Fund target SAR 4.5bn ($1.2bn), hard cap SAR 5.625bn ($1.5bn). This is Derayah as LP, not a Derayah-managed fund. HOF manager is not currently a candidate in the 141 GCC manager register."
+    },
+    {
+      "id": "WP22-FUND-045",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Derayah Financial Company",
+      "manager_candidate_id": "WP22-MGR-012",
+      "fund_or_platform": "Derayah AI Fund 2",
+      "jurisdiction": "Saudi Arabia / global technology",
+      "instrument": "AI and technology private investment fund",
+      "launch_date": "2026-Q3",
+      "status": "LAUNCHED_IN_2026; TARGET_RAISE_REPORTED; CLOSED_COMMITMENTS_AND_DEPLOYMENT_UNDISCLOSED",
+      "target_fund_size_sar_millions": 180,
+      "capital_committed_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "source_url": "https://ir.derayah.com/assets/files/Derayah%203Q2026_Earnings%20Presentation_vFinal.pdf",
+      "source_publication_date": "November 2026 (3Q2026 earnings presentation)",
+      "source_checked": "2026-12-11",
+      "notes": "Derayah's 3Q2026 investor presentation lists AI 2 Fund among funds launched YTD and gives target raise SAR 180m. Target raise is not treated as actual commitments or deployed capital."
+    },
+    {
+      "id": "WP22-FUND-046",
+      "record_type": "FUND_OR_VEHICLE",
+      "manager": "Derayah Financial Company",
+      "manager_candidate_id": "WP22-MGR-012",
+      "fund_or_platform": "Derayah Local VC Fund (planned)",
+      "jurisdiction": "Saudi Arabia",
+      "instrument": "Venture capital fund",
+      "expected_launch": "2026-Q4",
+      "status": "PLANNED_LAUNCH; NOT_CONFIRMED_LAUNCHED_AS_OF_2026-12-11",
+      "target_fund_size_sar_millions": 300,
+      "capital_committed_sar_millions": null,
+      "capital_deployed_sar_millions": null,
+      "source_url": "https://ir.derayah.com/assets/files/Derayah%203Q2026_Earnings%20Presentation_vFinal.pdf",
+      "source_publication_date": "November 2026 (3Q2026 earnings presentation)",
+      "source_checked": "2026-12-11",
+      "notes": "Derayah's 3Q2026 investor presentation places a local VC fund in the planned 4Q2026 launch pipeline with SAR 300m target raise. No later public launch confirmation found in this bounded check; do not treat as launched or committed."
     }
   ],
   "reconciliation_summary": {
     "prior_relationship_records": 7,
     "added_relationship_records": 13,
-    "total_relationship_records": 30,
-    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments. Audited uncalled LP commitments are recorded as obligations, not as deployable capital or GP dry powder. Strategic investments into a manager/platform are kept in manager_capital_relationships; where the instrument is undisclosed, do not classify as equity.",
-    "additional_relationship_records": 23,
+    "total_relationship_records": 46,
+    "evidence_rule": "Manager announcements, targets, first-close commitments, LP commitments, co-investments, and deployment are separate measures. Unknown amounts remain null. Platform-level capital is not allocated to underlying funds. Direct equity investments into a manager/platform are kept in manager_equity_relationships and are not treated as fund LP commitments. Audited uncalled LP commitments are recorded as obligations, not as deployable capital or GP dry powder. Strategic investments into a manager/platform are kept in manager_capital_relationships; where the instrument is undisclosed, do not classify as equity. Manager-wide AUM and fund aggregate AUM are not allocated to named funds; disclosed LP commitments and called tranches are separately typed. Pipeline funds remain planned until launch is verified.",
+    "additional_relationship_records": 39,
     "manager_capital_relationship_records": 1
   },
   "manager_capital_relationships": [
