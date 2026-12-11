@@ -13,7 +13,7 @@ function corrected(client,db){
  const positive=/investor.specific|individual.commitment|individual.allocation|(?:qia|pif|adia|mubadala|adq|kia|oia).specific/.test(scope+" "+basis);
  const blocked=/unsplit|unattributed|undisclosed|disposal|sale.proceeds|seller.consideration|ceiling|up to|non.binding|estimated|not.new.capital/.test(scope+" "+basis);
  const ticket=positive&&!blocked&&amount>0&&Number.isFinite(amount)&&norm(r.currency)===norm(client.currency)?{amount_millions:amount,currency:r.currency,comparison:amount>=client.amount_millions?"AT_LEAST_REQUEST":"BELOW_REQUEST",basis:r.amount_scope,status:r.transaction_status}:null;
- const geography=(client.countries??[]).length?((client.countries??[]).some(c=>norm(c)===norm(r.destination_country))?"MATCH":"OUTSIDE_OR_UNKNOWN"):"NOT_REQUESTED";
+ const destination=String(r.destination_country??"").trim();const geography=(client.countries??[]).length?(!destination?"UNKNOWN":((client.countries??[]).some(c=>norm(c)===norm(destination))?"MATCH":"OUTSIDE")):"NOT_REQUESTED";
  const instrument=x.fit.instrument_fit;
  const consortium=/\s(?:and|with|alongside)\s|[;/]/.test(entity);
  const score=x.score+(geography==="MATCH"?30:geography==="OUTSIDE_OR_UNKNOWN"?-25:0)+(instrument==="HISTORICAL_MATCH"?20:instrument==="HISTORICAL_DIFFERENCE"?-30:0)+(ticket?10:0)-(/mou|memorandum|preliminary|policy/.test(type)?20:0);
