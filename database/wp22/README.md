@@ -1,6 +1,6 @@
 # WP-22 — Regional PE/VC universe and integrated People Intelligence
 
-**Status:** IMPLEMENTATION_OPEN — seed reconciliation completed; universe coverage and role verification not certified  
+**Status:** WP-22A BOUNDED DISCOVERY COMPLETE — six-country scope, provenance, entity layers and explicit coverage gaps staged; legal-entity/current-mandate QA remains open  
 **Canonical branch:** `research/v9-8-historical-and-consortium-2026-11-15`  
 **Relationship to WP-21:** WP-22 is a parallel coverage and intelligence layer. It must not weaken, replace, or delay WP-21 commercial acceptance.
 
@@ -18,18 +18,57 @@ The system must be able to say that a sovereign investor is probably not the bes
 
 No separate people master is to be created. Preserve existing PI identifiers, institution label IDs, transaction IDs and unresolved/ambiguous exceptions. Append only; never renumber or merge on name similarity.
 
-## Current verified starting point
+## Current WP-22A discovery and verification position
 
-The current branch contains three staged WP-19A regional evidence files with **83 rows** and **8 distinct managers** represented in those transaction/portfolio evidence batches: Investcorp, Gulf Capital, Jadwa Investment, Shorooq, Arcapita, Fajr Capital, Aliph Capital and Raed Ventures.
+The canonical discovery register contains **141 candidate rows** across Saudi Arabia, UAE, Qatar, Kuwait, Bahrain and Oman. This is a bounded, source-attributed discovery universe, **not** a claim that 141 active independent PE/VC GPs have been verified.
 
-The original 12-manager discovery seed was: Investcorp, Gulf Capital, Jadwa Investment, Shorooq, Waha Capital, Arcapita, Global Ventures, Fajr Capital, BECO Capital, NBK Capital Partners, Aliph Capital and Raed Ventures.
+A separate regulatory register contains **48 manager/fund leads** (Saudi Arabia 14, Kuwait 15, Bahrain 9, UAE 10). These overlap with the 141 discovery rows and must not be added as if they were 48 new firms. They include investment companies and fund managers whose PE/VC mandate is not established by registration alone.
 
-The 12 were a seed list, **not a complete GCC universe**. WP-22A has now added a deduplicated discovery register of **122 candidate organisations** from 134 source mentions. This is deliberately broader than confirmed PE/VC GPs: it also contains sovereign/public LP programmes, government-backed platforms, corporate venture arms and regulated investment companies whose PE/VC strategy remains unverified. It is a discovery universe, not a claim that 122 active private-equity managers have been verified. Exact-name duplicates are merged; brand/legal-entity aliases remain open. Five priority official-source manager strategy profiles and seven fund/sovereign-LP relationship records have also been staged. The fund map explicitly separates announced fund size, commitments, deployment and sovereign LP attribution. The 83 staged WP-19A rows are not all completed transactions: they include announced, acquired/reported, portfolio-listed and historical evidence, and are not decision-grade by default.
+### Candidate layers
 
-Existing People Intelligence readback before WP-22C additions was 2,136 people and 2,554 role rows. **Current readback after WP-22C: 2,167 people and 2,607 role rows.** WP-22C has appended 31 new person identities and 53 role-evidence rows across Phaze Ventures, Rasmal Ventures, Jadwa Investment, Arcapita and Shorooq. Existing PI identifiers were reused for updated role evidence; new identities use PI-002137 through PI-002167. Newly added roster rows remain `CURRENT_ROSTER_DATE_UNCONFIRMED` (except Rasmal advisor, marked advisory roster date unconfirmed); they are not current-confirmed or approach-eligible, and contact permission remains `NOT_ESTABLISHED`.
-- Manager-specific role rows/unique names (label-exact matching): Investcorp 67/67; Gulf Capital 35/26; Jadwa Investment 39/20; Shorooq 41/28; Waha Capital 14/14; Arcapita 28/25; Global Ventures 6/6; Fajr Capital 4/4; BECO Capital 4/4; Aliph Capital 1/1; NBK Capital Partners 0/0; Raed Ventures 0/0.
-- These are recorded role-evidence rows, **not verified current decision-makers**. Many carry historical, announced or roster-not-current-confirmed temporal states.
-- People master identity status is predominantly review/seed status; contact permission is not established by mere inclusion.
+- 50 Saudi ecosystem fund/investor rows from the SVC/MAGNiTT FY2025 reports: PE fund panel, VC fund/accelerator panel and private-credit panel, plus separately classified direct-investor evidence.
+- 16 direct PE investor rows supported by SVC/MAGNiTT FY2025 Saudi PE active-investor evidence. Direct investors are not automatically third-party GPs.
+- 4 public/sovereign-backed capital providers retained in a separate layer.
+- 16 UAE manager/platform discovery leads; legal status, ownership and current mandate vary.
+- 9 Kuwait regulated investment-company candidates; fund-list presence does not establish PE/VC strategy.
+- 6 Qatar VC/Fund-of-Funds ecosystem leads; selection and LP commitments are not assumed.
+- 3 public LP/programme records, separate from private managers.
+- 7 Oman private manager/fund-vehicle records and 1 sovereign-backed public fund.
+- 12 Bahrain manager discovery leads.
+- 12 ADGM regulated fund-manager leads, including the additional legal entities and permissions verified during this pass.
+- Priority reconciliations add Gulf Capital, Waha Capital, the NBK Capital Partners predecessor/successor chain and BAMO Capital.
+
+### Material entity and ownership reconciliations
+
+- **NBK Capital Partners is not a current independent GP.** Janus Henderson completed its acquisition on 19 September 2024; the business was renamed **Janus Henderson Emerging Markets Private Investments Limited**. Current matching must use the successor; retain NBKCP as a historical predecessor.
+- **Waha Capital is not a sovereign fund.** ADX identifies it as an Abu Dhabi-listed investment management company and Mubadala as an anchor shareholder. The ownership percentage is not populated from the cited issuer profile.
+- **Gulf Capital** is confirmed by its official pages as an alternative investment manager spanning private equity, private debt and real estate. Its ADGM and DFSA legal entities must be mapped separately to funds and investments.
+- **Oman:** ITHCA's 2024 annual report records shareholdings in Oman Technology Fund Holding Company (78.6%), Phaze Ventures Fund I (21.7%), Cyfr Fund I (20%), Salica Oryx Fund (6.17%) and Jasoor Ventures (15.46%), all as of 31 December 2024. These are historical ownership facts, not guaranteed current stakes.
+- **Saudi Arabia:** the 2025 SVC reports distinguish fund managers from active PE investors and direct portfolio companies. The 48 direct investee companies in the PE report are not manager candidates.
+- **Qatar:** QIA's USD 3bn Fund of Funds programme and QDB's Q Fund/Q Capital are public LP/programme layers. Public pages do not establish every participating manager or each manager's QIA/QDB commitment.
+
+### Country coverage and confidence
+
+See `country_coverage_matrix_v1.json` for the six-country gap register and source index. See `manager_universe_reconciliation_v1.json` for row-level classification, source provenance, next action and PE/VC suitability eligibility. See `regulatory_manager_leads_v1.json` for the 48 regulatory leads.
+
+| Country | Discovery position | Main unresolved gap |
+|---|---|---|
+| Saudi Arabia | Strong discovery | CMA-licensed new managers, current fund vehicles and fund-level mandates |
+| UAE | Moderate discovery | Complete ADGM/DFSA pass and legal entity/vehicle reconciliation |
+| Kuwait | Moderate regulatory discovery | Separate PE/VC/private credit from ordinary investment and public-market funds |
+| Bahrain | Moderate but stale | Refresh CBB July 2025 register and validate current manager status |
+| Qatar | Limited manager identification | QIA/QDB selected GP identities and exact LP commitments |
+| Oman | Strong public/private partnership evidence | Refresh ITHCA ownership and map current fund deployments |
+
+### Verification limits
+
+- **121 of 141 candidate rows remain at discovery-candidate / legal-entity-not-verified status.**
+- A regulator entry verifies the named permission or fund-register entry only; it does not establish a PE/VC mandate, investment period, available capital or appetite.
+- Fund size, programme size, AUM and historic commitments are not current dry powder.
+- Current appetite remains `NOT_ESTABLISHED` unless evidenced independently.
+- No candidate is decision-grade solely because it appears in this register.
+- The exact 2025 SVC report publication dates and several candidate source dates are not captured; the source URLs are retained and date verification remains open.
+
 
 ## Work packages
 
@@ -104,10 +143,8 @@ Every recommendation must state why a sovereign is or is not suitable, why a PE/
 - Preserve source dates, URLs, evidence grade, conflicts, freshness and unknown values.
 
 ## Immediate execution order
-1. Reconcile all 12 seed managers against the current institution crosswalk and people-role evidence.
-2. Add Raed Ventures role/people coverage as a gap to investigate, not by guessing names.
-3. Validate temporal status and source freshness for all manager-specific people records.
-4. Build the six-country manager discovery and gap register.
-5. Map fund/vehicle and portfolio relationships.
-6. Implement integrated suitability outputs and test cases.
-7. Run WP-21 and WP-22 regression together without weakening either acceptance standard.
+1. Continue WP-22B: reconcile exact manager legal entities, fund vehicles, LPs, co-investors, capital commitments and deployments.
+2. Continue WP-22C: verify current manager teams and add portfolio-company executives to the shared PI master.
+3. Close the named regulatory and country gaps in the coverage matrix without restarting broad discovery.
+4. Complete WP-22D/E: integrated capital-suitability and commercial-partnership outputs, separately ranked.
+5. Run WP-21 and WP-22 regression together; preserve QIAGEN/QIA, stale-role and undisclosed-cheque negative controls.
