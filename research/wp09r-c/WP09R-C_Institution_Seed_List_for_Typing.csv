@@ -1,0 +1,342 @@
+Institution_Label,Occurrence_Count,Source,Suggested_Class
+Mubadala,169,investor_group,Parent
+QIA,128,investor_group,Parent
+PIF,107,investor_group,Parent
+Mubadala Investment Company,74,investing_entity,Parent
+Qatar Investment Authority,71,investing_entity,Review
+Public Investment Fund,55,investing_entity,Parent
+ADIA,51,investor_group,Parent
+ADQ,46,investor_group,Parent
+KIA,30,investor_group,Parent
+Other Gulf (IPIC),13,investor_group,Review
+Kuwait Fund for Arab Economic Development,12,investing_entity,Review
+KFAED (DEVELOPMENT_FINANCE_NOT_SWF),12,investor_group,Review
+Mubadala Development Company,11,investing_entity,Parent
+Qatar Holding,11,investing_entity,Subsidiary or Portfolio
+Mumtalakat,11,investor_group,Parent
+MGX,11,investor_group,Subsidiary or Portfolio
+Abu Dhabi Investment Authority,9,investing_entity,Review
+"International Petroleum Investment Company (IPIC, Abu Dhabi)",9,investing_entity,Review
+Masdar,8,investor_group,Subsidiary or Portfolio
+OIA,7,investor_group,Parent
+Kuwait Investment Authority,6,investing_entity,Review
+OIA / SGRF (Oman),6,investor_group,Parent
+Bahrain Mumtalakat Holding Company,5,investing_entity,Parent
+Kuwait Investment Office,5,investing_entity,Review
+Mubadala / Masdar,5,investor_group,Subsidiary or Portfolio
+Masdar / UAE,4,investor_group,Subsidiary or Portfolio
+Abu Dhabi Future Energy Company (Masdar),4,investing_entity,Subsidiary or Portfolio
+Unidentified wholly owned ADIA subsidiary,4,investing_entity,Parent
+Abu Dhabi Developmental Holding Company (ADQ),4,investing_entity,Parent
+Oman Investment Authority,4,investing_entity,Review
+Mumtalakat Holding Company,4,investing_entity,Parent
+QIAGEN,3,adviser_client,Parent
+SGRF (Oman),3,investor_group,Review
+Luxinva S.A. (wholly owned ADIA subsidiary),3,investing_entity,Parent
+Sanabil Investments,3,investing_entity,Subsidiary or Portfolio
+Wren House Infrastructure,3,investing_entity,Review
+Wholly owned ADIA subsidiary,3,investing_entity,Parent
+Oman India Joint Investment Fund I (50-50 joint venture of SGRF and State Bank of India),3,investing_entity,Review
+PIF / Sanabil,2,investor_group,Subsidiary or Portfolio
+"Qatar Investment Authority (with Challenger, see note)",2,investing_entity,Review
+Mubadala/Masdar,2,investor_group,Subsidiary or Portfolio
+QIA; Mubadala,2,investor_group,Parent
+"Kuwait Investment Office (KIO, London arm of the Kuwait government fund)",2,investing_entity,Review
+MGX Fund Management Limited,2,investing_entity,Subsidiary or Portfolio
+ADIA (entity not stated),2,investing_entity,Parent
+SURJ Sports Investment,2,investing_entity,Review
+Qatar Holding LLC,2,investing_entity,Subsidiary or Portfolio
+Wholly owned subsidiary of Abu Dhabi Investment Authority,2,investing_entity,Review
+Sanabil Investments (PIF wholly owned),2,investing_entity,Subsidiary or Portfolio
+Savvy Gaming Group (PIF-owned),2,investing_entity,Parent
+Mubadala Petroleum,2,investing_entity,Parent
+Global Power Generation (Naturgy 75% / KIA 25%),2,investing_entity,Parent
+Masdar / Infinity Power,2,investing_entity,Subsidiary or Portfolio
+Aldar and Mubadala joint venture,2,adviser_client,Parent
+Masdar via TERNA ENERGY,2,investing_entity,Subsidiary or Portfolio
+Masdar with Endesa,2,investing_entity,Subsidiary or Portfolio
+Abu Dhabi Developmental Holding Company PJSC,2,investing_entity,Review
+Saudi Power Procurement Company,2,adviser_client,Review
+Mubadala wholly owned subsidiary,2,adviser_client,Parent
+International Petroleum Investment Company,2,investing_entity,Review
+MGX (Mubadala/G42-backed vehicle),1,investing_entity,Subsidiary or Portfolio
+SALIC (PIF),1,investing_entity,Parent
+Innovation Development Oman (OIA),1,investing_entity,Parent
+Savvy Games Group / Scopely,1,investing_entity,Review
+ADQ Financial Services and subsidiaries,1,investing_entity,Parent
+ADIA subsidiary,1,investing_entity,Parent
+Platinum Invictus B 2025 RSC Ltd,1,investing_entity,Review
+Public Investment Fund / HUMAIN,1,investing_entity,Parent
+Platinum Lily B 2024 RSC Limited (wholly owned ADIA subsidiary),1,investing_entity,Parent
+Mubadala Energy,1,investing_entity,Parent
+Future Fund Oman (OIA domestic arm),1,investing_entity,Parent
+"Lunate (subsidiary of Chimera Investment; ADQ is an anchor client, not confirmed owner)",1,investing_entity,Parent
+Wholly owned ADIA subsidiary (with GIC affiliate),1,investing_entity,Parent
+Mumtalakat; CYVN Holdings (majority owned by Abu Dhabi government),1,investing_entity,Parent
+Alat (PIF company),1,investing_entity,Parent
+Neo Space Group (PIF-owned),1,investing_entity,Parent
+Mubadala Capital affiliate,1,investing_entity,Subsidiary or Portfolio
+Abu Dhabi Investment Authority wholly owned subsidiary,1,investing_entity,Review
+Investco Holding Company (wholly owned by QIA),1,investing_entity,Parent
+MGX (Abu Dhabi AI investment platform; trace Mubadala/G42 control),1,investing_entity,Subsidiary or Portfolio
+Ayar Third Investment Company (PIF affiliate),1,investing_entity,Parent
+ADQ Aviation and Aerospace Services LLC,1,investing_entity,Parent
+ADQ and Oman Investment Authority through ITHCA Group,1,investing_entity,Parent
+PIF wholly owned companies,1,investing_entity,Parent
+ADQ-led consortium,1,investing_entity,Parent
+Al-Rayyan Holding LLC (QIA subsidiary),1,investing_entity,Parent
+One Hundred and Five Investment Company (Mubadala-controlled),1,investing_entity,Parent
+Qatar Investment Authority / Ashmore Qatar Equity Fund,1,investing_entity,Review
+ADQ / PureHealth,1,investing_entity,Parent
+Jada Fund of Funds (PIF subsidiary),1,investing_entity,Parent
+ADQ group / pharma subsidiary,1,investing_entity,Parent
+Qatar Investment Authority and Esas Private Equity,1,investing_entity,Review
+Ayar Third Investment Company (PIF controlled),1,investing_entity,Parent
+PIF subsidiary towers vehicle / Zain KSA,1,investing_entity,Parent
+Mubadala Capital and Fortress management,1,investing_entity,Subsidiary or Portfolio
+Mubadala wholly owned subsidiary alongside KKR funds,1,investing_entity,Parent
+Mubadala Health and G42 Healthcare,1,investing_entity,Parent
+M42 (G42 Healthcare + Mubadala Health),1,investing_entity,Parent
+Savvy Games Group (PIF wholly owned),1,investing_entity,Parent
+"MGX, with AI Infrastructure Partnership (BlackRock, GIP, MGX, Microsoft, NVIDIA) and BlackRock GIP",1,investing_entity,Subsidiary or Portfolio
+Mubadala Investment Company / National Resilience,1,investing_entity,Parent
+Mubadala / Aldar Properties,1,investing_entity,Parent
+ADQ alongside Hunter Point Capital,1,investing_entity,Parent
+Mubadala Petroleum and Petrochemicals Holding / ADNOC,1,investing_entity,Parent
+Mubadala / Harvest Partners,1,investing_entity,Parent
+ADIA wholly owned subsidiary / Thoma Bravo,1,investing_entity,Parent
+Platinum Falcon B 2018 RSC Limited / ADIA,1,investing_entity,Parent
+PIF / Foxconn joint venture,1,investing_entity,Parent
+Mubadala Investment Company (wholly owned subsidiary),1,investing_entity,Parent
+ADIA (with GIC),1,investing_entity,Parent
+Mubadala alongside EQT X,1,investing_entity,Parent
+Mubadala (seller) / Aldar Investment Properties (buyer; partly Mubadala-held),1,investing_entity,Parent
+Public Investment Fund (state-transfer recipient),1,investing_entity,Parent
+ADQ / Abu Dhabi Power Corporation,1,investing_entity,Parent
+Qatar Investment Authority subsidiary,1,investing_entity,Review
+Mubadala Investment Company with GIP,1,investing_entity,Parent
+AD Ports Group / Noatum,1,investing_entity,Review
+PIF-owned Lifera,1,investing_entity,Parent
+Qatar Holding LLC (QIA wholly-owned subsidiary),1,investing_entity,Subsidiary or Portfolio
+PIF / Al Ittihad Club Company,1,investing_entity,Parent
+PIF / Al Ahli Club Company,1,investing_entity,Parent
+PIF / Al Nassr Club Company,1,investing_entity,Parent
+ADQ Abu Dhabi holding company,1,investing_entity,Parent
+PIF / Al Hilal Club Company,1,investing_entity,Parent
+MIC TI Holding Company 2 RSC Limited / Mubadala,1,investing_entity,Parent
+AD Ports Group (ADQ controlled),1,investing_entity,Parent
+ADQ Financing RSC Ltd / CYVN Holdings,1,investing_entity,Parent
+Qatar Investment Authority and Oman Investment Authority,1,investing_entity,Review
+Masdar / Mubadala,1,investor_group,Subsidiary or Portfolio
+PIF / Soudah Development,1,investor_group,Parent
+ADQ / L’IMAD,1,investor_group,Parent
+QIA / Goldman Sachs,1,investor_group,Parent
+L’IMAD / Azerbaijan Investment Holding,1,investor_group,Review
+PIF / SACE,1,investor_group,Parent
+UAE-linked corporate (sovereign status unverified),1,investor_group,Review
+ADQ via pharmaceutical group Acino,1,investing_entity,Parent
+EIIC / National Holding (private UAE investor),1,investor_group,Review
+QIA with Brookfield,1,investor_group,Parent
+QIA / Qai,1,investor_group,Parent
+Masdar (TAQA/Mubadala/ADNOC ownership),1,investor_group,Subsidiary or Portfolio
+Saudi Tabreed,1,adviser_client,Review
+PIF and consortium,1,adviser_client,Parent
+Mubadala Capital and TWG consortium,1,adviser_client,Subsidiary or Portfolio
+Masdar and PT PJB Investasi,1,adviser_client,Subsidiary or Portfolio
+Mubadala Capital,1,investor_group,Subsidiary or Portfolio
+Other Gulf (Abu Dhabi Investment Council),1,investor_group,Review
+Masdar (Abu Dhabi Future Energy Company),1,investor_group,Subsidiary or Portfolio
+Mubadala (with Alpha Dhabi; to rule on partner),1,investor_group,Parent
+PIF / QIA / L'imad (Abu Dhabi); to rule,1,investor_group,Parent
+"PIF (via HUMAIN, a PIF portfolio company; to rule)",1,investor_group,Parent
+MGX (with AIP; KIA is a reported AIP backer),1,investor_group,Subsidiary or Portfolio
+Mumtalakat (with CYVN Holdings),1,investor_group,Parent
+Mubadala/Masdar/TAQA,1,investor_group,Subsidiary or Portfolio
+MGX / Mubadala-linked,1,investor_group,Subsidiary or Portfolio
+ADQ / OIA,1,investor_group,Parent
+QIA / OIA,1,investor_group,Parent
+Mubadala / Aldar,1,investor_group,Parent
+PIF / Savvy,1,investor_group,Parent
+EIA,1,investor_group,Review
+DisruptAD,1,investor_group,Review
+Mubadala / ADQ,1,investor_group,Parent
+ADQ-linked (to rule),1,investor_group,Parent
+Blue Bolt A 2015 Limited (ADIA subsidiary),1,investing_entity,Parent
+Abu Dhabi Investment Authority (with PSP and NIIF),1,investing_entity,Review
+"Abu Dhabi Investment Authority (through Luxinva S.A., wholly owned)",1,investing_entity,Review
+Abu Dhabi Investment Authority (with NIIF),1,investing_entity,Review
+Mubadala Capital (bidder vehicle MC Pomona Bidco),1,investing_entity,Subsidiary or Portfolio
+ATIC Second International (Mubadala vehicle),1,investing_entity,Parent
+Luxinva S.A. (ADIA subsidiary),1,investing_entity,Parent
+Al-Rayyan Holding LLC / QIA,1,adviser_client,Parent
+Ayar Third Investment Company (PIF wholly owned),1,investing_entity,Parent
+Scopely (Savvy Games Group),1,investing_entity,Review
+HUMAIN (PIF portfolio company),1,investing_entity,Parent
+"Mubadala Investment Company, in a joint venture with Alpha Dhabi",1,investing_entity,Parent
+"PIF, Qatar Investment Authority and L'imad Holding, as non-voting equity backers of Paramount Skydance",1,investing_entity,Parent
+HUMAIN,1,investing_entity,Review
+Qatar Investment Authority (limited partner in OQCI Fund LP; ORIX the other LP),1,investing_entity,Review
+Mubadala Capital funds (entity to confirm),1,investing_entity,Subsidiary or Portfolio
+Wholly owned ADIA subsidiary (not named),1,investing_entity,Parent
+ADQ and E-Vision consortium,1,adviser_client,Parent
+Abu Dhabi Power Corporation (ADPower),1,adviser_client,Review
+ADB; EBRD; First Abu Dhabi Bank; IFC; Natixis,1,adviser_client,Review
+Bahrain Mumtalakat Holding Company with Sentinel Real Estate Investment Corporation,1,investing_entity,Parent
+Kuwait Investment Office via Kokmeeuw Onroerend Goed BV,1,investing_entity,Review
+Oman India Joint Investment Fund I (SGRF and State Bank of India),1,investing_entity,Review
+Wholly owned subsidiary of Abu Dhabi Investment Authority (subsidiary not named),1,investing_entity,Review
+Mubadala affiliate,1,investing_entity,Parent
+ATIC International Investment Company LLC (wholly owned subsidiary of Advanced Technology Investment Company LLC),1,investing_entity,Review
+Oman Investment Fund / State General Reserve Fund (historical vehicle identification to reconcile),1,investing_entity,Review
+Katara Hospitality (Qatar Investment Authority hospitality unit),1,investing_entity,Review
+Platinum Compass B 2018 RSC Limited (ADIA subsidiary),1,investing_entity,Parent
+Bellshill Investment Co (Qatar Holding subsidiary),1,investing_entity,Subsidiary or Portfolio
+Qatar Holding LLC (QIA subsidiary),1,investing_entity,Subsidiary or Portfolio
+Advanced Technology Investment Company (ATIC),1,investing_entity,Review
+Qatar Holding LLC (wholly owned QIA subsidiary),1,investing_entity,Subsidiary or Portfolio
+Kuwait Investment Authority (later Wren House Infrastructure LP holder),1,investing_entity,Review
+LP investors to Speedinvest MEA-focused fund; specific commitment vehicle not given,1,investing_entity,Review
+Apollo Global Management investing INTO Mubadala Capital,1,investing_entity,Subsidiary or Portfolio
+Sela Company (PIF subsidiary),1,investing_entity,Parent
+Emirates International Investment Company,1,investing_entity,Review
+Unidentified affiliates of QIA and Brookfield,1,investing_entity,Parent
+Mubadala Investment Company (existing shareholder; new allocation unknown),1,investing_entity,Parent
+Qai via Brookfield-Qai AI infrastructure venture,1,investing_entity,Review
+ADIA or related funds (exact vehicle not traced),1,investing_entity,Parent
+Other Gulf (Aabar),1,investor_group,Review
+Qatar Investment Authority (investor vehicle not disclosed),1,investing_entity,Review
+Wholly owned subsidiary of Abu Dhabi Investment Authority (unnamed),1,investing_entity,Review
+Luxinva S.A.; ATIC Second International Investment Company LLC; QIA indirect co-investment (vehicle unnamed),1,investing_entity,Parent
+QIA (participation vehicle undisclosed),1,investing_entity,Parent
+MC Pomona Bidco controlled by Mubadala Capital,1,investing_entity,Subsidiary or Portfolio
+QIA and COFIDES; planned Portobello-managed vehicle,1,investing_entity,Parent
+Public Investment Fund (through a wholly owned special-purpose vehicle),1,investing_entity,Parent
+Abu Dhabi Investment Authority (with TPG Capital Asia),1,investing_entity,Review
+AD Ports Group PJSC; acquired business to sit in Noatum Logistics,1,investing_entity,Review
+Masdar and Cepsa,1,investing_entity,Subsidiary or Portfolio
+Masdar via Masdar Tribe Energy Holdings Limited,1,investing_entity,Subsidiary or Portfolio
+Tawrid Company for Financing Solutions,1,investing_entity,Review
+Mubadala Capital (JV manager),1,investing_entity,Subsidiary or Portfolio
+Doha Investment (government-launched platform),1,investing_entity,Review
+The Helicopter Company,1,investing_entity,Review
+Unidentified ADIA subsidiary,1,investing_entity,Parent
+Wren House Infrastructure Management,1,investing_entity,Review
+NMDC Infra,1,investing_entity,Review
+Mubadala Capital (investment funds/affiliates),1,investing_entity,Subsidiary or Portfolio
+SALIC,1,investing_entity,Review
+Aldar–Mubadala 2024 JV,1,investing_entity,Parent
+Mubadala Investment Company (MENA VC fund),1,investing_entity,Parent
+Aldar–Mubadala joint venture,1,investing_entity,Parent
+"Oak-Eagle AcquireCo, Inc.",1,investing_entity,Review
+Masdar and RWE,1,investing_entity,Subsidiary or Portfolio
+KIA and Wren House Infrastructure LP,1,investing_entity,Parent
+SALIC through Olam Agri,1,investing_entity,Review
+Qatar Holding (investment arm of QIA),1,investing_entity,Subsidiary or Portfolio
+"Aabar Investments PJSC (listed, owned by IPIC)",1,investing_entity,Review
+Abu Dhabi Investment Council (reported; one source says Abu Dhabi Investment Company),1,investing_entity,Review
+Delta Two (Luxembourg vehicle reported as Qatari state-linked),1,investing_entity,Review
+Mubadala Development Company (Abu Dhabi),1,investing_entity,Parent
+"International Petroleum Investment Company (IPIC, Abu Dhabi), jointly with OMV",1,investing_entity,Review
+Kuwaiti state-owned institutions (reported; the KIO is not named in the snippet seen),1,investing_entity,Review
+"Kuwait Investment Office (KIO, London arm of the Kuwait Investment Authority)",1,investing_entity,Review
+Qatar Investment Authority (wholly owned subsidiary),1,investing_entity,Review
+Zain Saudi Arabia,1,adviser_client,Review
+UAE government,1,investor_group,Review
+Qatar Investment Authority (with Crown Acquisitions),1,investing_entity,Review
+Aabar Petroleum Investments Company PJSC,1,investing_entity,Review
+Other Gulf (ATIC),1,investor_group,Review
+Qatar Investment Authority (reported as Qatar Investment Company in one source),1,investing_entity,Review
+L'IMAD / ADQ via AD Ports Group,1,investor_group,Parent
+ADIA; Mubadala; QIA,1,investor_group,Parent
+Government of Kuwait (before the KIA existed; reported as the Kuwait Investment Authority in later sources),1,investing_entity,Parent
+Public Investment Fund (in a consortium with GIC and institutional investors),1,investing_entity,Parent
+"Qatar Investment Authority (through a joint venture with BRF, OneFoods Holdings)",1,investing_entity,Review
+The Saudi Company for Gulf Food Investments (PIF subsidiary),1,investing_entity,Parent
+Qatar Investment Authority (Qatar Holding),1,investing_entity,Subsidiary or Portfolio
+HIP Company Limited (wholly owned by ADIA),1,investing_entity,Parent
+"State General Reserve Fund (Oman), later via African Acquisition Sarl",1,investing_entity,Review
+State General Reserve Fund (Oman),1,investing_entity,Review
+Public Investment Fund (with SAGIA side agreement),1,investing_entity,Parent
+"State General Reserve Fund (Oman), with State Bank of India",1,investing_entity,Review
+Qatar Holding (unit),1,investing_entity,Subsidiary or Portfolio
+Mumtalakat Holding Company (with Fajr Capital and Blackstone Tactical Opportunities funds),1,investing_entity,Parent
+Tawreed Investments Limited (wholly owned ADIA subsidiary),1,investing_entity,Parent
+Mubadala Development Company (with Trafigura),1,investing_entity,Parent
+Oman Investment Fund (reported as the Sultanate of Oman sovereign fund),1,investing_entity,Review
+"Abu Dhabi Investment Authority (through Infinity Investments S.A., wholly owned)",1,investing_entity,Review
+"Kuwait Investment Authority (reported, with GIC)",1,investing_entity,Review
+Abu Dhabi Investment Authority (through Tawreed Investments),1,investing_entity,Review
+Kuwait Investment Authority (via Wren House),1,investing_entity,Review
+ADQ / Abu Dhabi National Exhibitions Company,1,investing_entity,Parent
+DisruptAD (Abu Dhabi investment platform),1,investing_entity,Review
+Wren House Infrastructure LP,1,investing_entity,Review
+Public Investment Fund (13F reporting manager),1,investing_entity,Parent
+ADQ consolidated group,1,investing_entity,Parent
+Mubadala Investment Company / Mubadala Capital as BDT co-investor,1,investing_entity,Subsidiary or Portfolio
+Masdar–Taaleri Generation (MTG),1,investing_entity,Subsidiary or Portfolio
+ADIA wholly-owned subsidiary; Private Equities Department,1,investing_entity,Parent
+Masdar and EDF,1,investing_entity,Subsidiary or Portfolio
+PIF holdings in NCB/Samba,1,investing_entity,Parent
+ACWA Power and Badeel (PIF portfolio companies),1,investing_entity,Parent
+Innovative Energy Holding Ltd (PIF 32.5% stake),1,investing_entity,Parent
+Mubadala/Mamoura/other affiliates,1,investing_entity,Parent
+PIF / Innovative Energy Holding Ltd,1,investing_entity,Parent
+Public Investment Fund / SALIC,1,investing_entity,Parent
+Mubadala Disruptive Investments,1,investing_entity,Parent
+Soudah Development Company,1,investing_entity,Review
+Mubadala portfolio company G42,1,investing_entity,Parent
+Mubadala Investment Company alongside Vista Equity Partners,1,investing_entity,Parent
+ADQ and E20 Investment,1,investing_entity,Parent
+Mubadala with BlackRock Real Assets-led consortium,1,investing_entity,Parent
+ADQ with e& E-Vision consortium,1,investing_entity,Parent
+Oman Investment Authority (former SGRF holding),1,investing_entity,Review
+"Saudi Real Estate Refinance Company (SRC), wholly owned PIF subsidiary",1,investing_entity,Parent
+ADQ (jointly with Alpha Dhabi Holding),1,investing_entity,Parent
+QIA-related company (exact investing vehicle not named),1,investing_entity,Parent
+Masdar / Uzbekistan Sherabad solar,1,investing_entity,Subsidiary or Portfolio
+Aldar Properties / ADQ consortium (70% / 30%),1,investing_entity,Parent
+Qatar Holding LLC (QIA affiliate),1,investing_entity,Subsidiary or Portfolio
+Masdar / PT PJBI,1,investing_entity,Subsidiary or Portfolio
+QIA Singapore advisory subsidiary,1,investing_entity,Parent
+Emirates Investment Authority,1,investing_entity,Review
+Mamoura Diversified Global Holding PJSC,1,investing_entity,Review
+DisruptAD (Mubadala venture platform),1,investing_entity,Parent
+Mubadala Investment Company affiliate,1,investing_entity,Parent
+NCUK Investment Limited / PIF-controlled acquisition structure,1,investing_entity,Parent
+Mubadala Investment Company / Barings Mubadala Enterprise,1,investing_entity,Parent
+Masdar / PT PJBI JV,1,investing_entity,Subsidiary or Portfolio
+Al-Rayyan Holding LLC,1,investing_entity,Review
+Mubadala Investment Company PJSC,1,investing_entity,Parent
+Aerospace Holding Company LLC,1,investing_entity,Review
+ZonesCorp / Abu Dhabi Ports,1,investing_entity,Review
+ADQ / ADNOC,1,investing_entity,Parent
+ADPower → TAQA (ADQ group),1,investing_entity,Parent
+Cruise Saudi,1,investing_entity,Review
+ADQ / Abu Dhabi Ports,1,investing_entity,Parent
+"Platinum Owl C 2018 RSC Limited, trustee of Platinum Jasmine A 2018 Trust (ADIA)",1,investing_entity,Parent
+MIC Redwood 1 RSC Limited (Mubadala),1,investing_entity,Parent
+Saudi Arabian Monetary Authority / Public Investment Fund,1,investing_entity,Parent
+ADQ / Falcon Edge Capital (manager),1,investing_entity,Parent
+ADQ / National Petroleum Construction Company,1,investing_entity,Parent
+Abu Dhabi Developmental Holding Company / ADQ,1,investing_entity,Parent
+Qatar Investment Authority / Brookfield Property Partners,1,investing_entity,Review
+Al Ajial Holding (reported KIA-affiliated),1,investing_entity,Parent
+Mubadala; ADQ; ADNOC,1,investing_entity,Parent
+Mubadala Health,1,investing_entity,Parent
+Unidentified QIA subsidiary,1,investing_entity,Parent
+Masdar and PT PJB,1,investing_entity,Subsidiary or Portfolio
+Masdar / TAQA / EDF / JinkoPower,1,investing_entity,Subsidiary or Portfolio
+Nur Navoi Solar FE LLC / Masdar,1,investing_entity,Subsidiary or Portfolio
+QIA Florence Holdings LLC,1,investing_entity,Parent
+Kuwait Investment Authority / Wren House,1,investing_entity,Review
+Alpha Oryx Limited (ADQ subsidiary),1,investing_entity,Parent
+Mubadala Investment Company (GHO-led consortium),1,investing_entity,Parent
+ADQ / Aldar Properties,1,investing_entity,Parent
+ADQ and Abu Dhabi Pension Fund jointly,1,investing_entity,Parent
+Platinum Owl C 2018 RSC Limited trustee Platinum Jasmine A 2018 Trust,1,investing_entity,Review
+MIC Redwood 1 RSC Limited,1,investing_entity,Review
+Masdar / Nur Navoi Solar FE LLC,1,investing_entity,Subsidiary or Portfolio
+Abu Dhabi Developmental Holding,1,investing_entity,Review
+Saudi Agricultural and Livestock Investment Company (SALIC),1,investing_entity,Review
+Qatar Investment Authority / Credit Suisse Asset Management,1,investing_entity,Review
+Jada Fund of Funds,1,investing_entity,Review
