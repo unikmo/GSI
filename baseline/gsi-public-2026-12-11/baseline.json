@@ -1,7 +1,7 @@
 {
   "id": "gsi-public-2026-12-11",
   "dated": "2026-12-11",
-  "role": "This extract is the only baseline the brief reads. The Google workbook is a failed mirror. GitHub is not connected, so it is not a second baseline.",
+  "role": "This extract is the baseline the brief reads. It includes the people master, the role evidence and the linkage. A row in those files is not a current decision-maker unless a source says so. The Google workbook is not a second baseline.",
   "files": [
     {
       "path": "src/lib/graph.json",
@@ -32,6 +32,21 @@
       "path": "src/lib/targets.json",
       "sha256": "465c3555a7315ce69e26aa81598f87e33089868d26eabd4304ea0a7aa885ff88",
       "bytes": 66554
+    },
+    {
+      "path": "data/people/People_Intelligence_Master.csv",
+      "sha256": "474cbc8dd5005a9b12f3f427b459eb414bbadfe18acdce777ac5944aef281bac",
+      "bytes": 308954
+    },
+    {
+      "path": "data/people/People_Role_Evidence.csv",
+      "sha256": "f427c22fd94db84cfa9740ef9e7cfe2e2d260904541f4e4a24a16e048d96a0da",
+      "bytes": 613401
+    },
+    {
+      "path": "data/people/People_to_Institution_Linkage.csv",
+      "sha256": "e2799fa12831b5ba9f8ec2b5e5e6b79fbf54b4f6b0a6384310f7b27d2deda3b4",
+      "bytes": 244711
     }
   ]
 }
