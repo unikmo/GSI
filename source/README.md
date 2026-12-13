@@ -15,4 +15,5 @@ The transaction master is `master/GSI_Research_Master.csv`. It is the v9.8 file:
 | `proposals/` | Proposed rows from 1950 onward. Not in the master. Not decision-grade |
 | `fund-profiles/` | Draft profiles |
 
-A people row is not a current decision-maker unless a source says so. `baseline/gsi-public-2026-12-11/` is the extract the brief reads. It is not a second master.
+The verification queue was closed on 13 December 2026. See `monitor/CLOSE_2026-12-13.md`. Closed does not mean confirmed. `monitor/check_sources.py` checks the stored source pages once a day.
+
